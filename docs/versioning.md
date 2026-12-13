@@ -46,4 +46,4 @@ Apps and Features shows the mapped number. A pre-release therefore puts its full
 
 The app goes to the Microsoft Store only from the final 1.x releases, not for release candidates. MSIX package
 versions are four numbers without a pre-release label, so a Store build of `1.x.y` will use a numeric version such as
-`1.x.y.0`.
+`1.x.y.0`. `installer/msix/New-Msix.ps1` builds it (see docs/msix.md).

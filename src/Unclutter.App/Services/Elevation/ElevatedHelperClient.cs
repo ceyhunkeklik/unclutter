@@ -5,6 +5,7 @@ using System.IO.Pipes;
 using System.Security.AccessControl;
 using System.Security.Principal;
 using Microsoft.Extensions.Logging;
+using Unclutter.App.Helpers;
 using Unclutter.Core;
 using Unclutter.Core.Apps;
 using Unclutter.Core.Cleanup;
@@ -161,7 +162,10 @@ public sealed class ElevatedHelperClient(UnclutterOptions options, ILogger<Eleva
     /// <summary>Starts this program as the helper; Windows shows the UAC prompt.</summary>
     private static Process StartHelper(string pipeName)
     {
-        var program = Environment.ProcessPath ?? throw new InvalidOperationException("The program path is not known.");
+        // A packaged copy (Microsoft Store) starts through its execution alias; see PackageIdentity.ExecutionAlias.
+        var program = PackageIdentity.ExecutionAlias
+            ?? Environment.ProcessPath
+            ?? throw new InvalidOperationException("The program path is not known.");
         try
         {
             return Process.Start(new ProcessStartInfo(program, $"{ElevatedHelperServer.Switch} {pipeName} {Environment.ProcessId}")
