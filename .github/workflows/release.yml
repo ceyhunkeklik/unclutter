@@ -100,5 +100,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $flags = if ($env:PRERELEASE -eq 'True') { @('--prerelease', '--latest=false') } else { @('--latest') }
+          # @(...) keeps a single flag an array; without it PowerShell unrolls it to a string and @flags passes each character.
+          $flags = @(if ($env:PRERELEASE -eq 'True') { '--prerelease'; '--latest=false' } else { '--latest' })
           gh release create '${{ github.ref_name }}' (Get-ChildItem dist/*.zip, dist/*.msi, dist/SHA256SUMS.txt).FullName --title "Unclutter $env:VERSION" --notes-file notes.md --verify-tag @flags
