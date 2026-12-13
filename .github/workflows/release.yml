@@ -6,6 +6,9 @@ on:
 
 permissions:
   contents: write
+  # Build provenance attestations are signed with the workflow's OIDC identity.
+  id-token: write
+  attestations: write
 
 jobs:
   release:
@@ -73,7 +76,24 @@ jobs:
           if ($end -lt 0) { $end = $lines.Length }
           $notes = $lines[($start + 1)..($end - 1)] -join "`n"
           $notes += "`n`nThe app is not code-signed yet, so Windows SmartScreen may warn before the first start: choose **More info**, then **Run anyway**."
+          $notes += "`n`n**Verify your download:** ``SHA256SUMS.txt`` lists the SHA-256 hash of every file, and each file has a build provenance attestation proving it was built from this repository by GitHub Actions: ``gh attestation verify <file> --repo $env:GITHUB_REPOSITORY``."
           Set-Content -Path notes.md -Value $notes.Trim()
+
+      - name: SHA-256 checksums
+        shell: pwsh
+        run: |
+          # The format of sha256sum, so that `sha256sum -c SHA256SUMS.txt` works.
+          $files = Get-ChildItem dist/*.zip, dist/*.msi | Sort-Object Name
+          $lines = foreach ($f in $files) { "$((Get-FileHash $f.FullName -Algorithm SHA256).Hash.ToLowerInvariant())  $($f.Name)" }
+          [IO.File]::WriteAllText("$PWD/dist/SHA256SUMS.txt", ($lines -join "`n") + "`n")
+          Get-Content dist/SHA256SUMS.txt
+
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: |
+            dist/*.zip
+            dist/*.msi
 
       - name: Create the GitHub release
         shell: pwsh
@@ -81,4 +101,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $flags = if ($env:PRERELEASE -eq 'True') { @('--prerelease', '--latest=false') } else { @('--latest') }
-          gh release create '${{ github.ref_name }}' (Get-ChildItem dist/*.zip, dist/*.msi).FullName --title "Unclutter $env:VERSION" --notes-file notes.md --verify-tag @flags
+          gh release create '${{ github.ref_name }}' (Get-ChildItem dist/*.zip, dist/*.msi, dist/SHA256SUMS.txt).FullName --title "Unclutter $env:VERSION" --notes-file notes.md --verify-tag @flags

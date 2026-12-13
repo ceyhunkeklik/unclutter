@@ -91,6 +91,9 @@ Get the latest version from [Releases](https://github.com/ceyhunkeklik/unclutter
 - **Release candidates** such as `1.0.0-rc.1` are published as pre-releases.
 - **Unsigned builds:** the builds are not code-signed yet, so Windows SmartScreen may warn before the first start.
   Choose **More info**, then **Run anyway**.
+- **Verify a download:** each release has a `SHA256SUMS.txt` (check it with `sha256sum -c SHA256SUMS.txt`, or
+  `Get-FileHash <file>` in PowerShell), and every file has a build provenance attestation that proves it was built
+  from this repository by GitHub Actions: `gh attestation verify <file> --repo ceyhunkeklik/unclutter`.
 - **Your data:** settings, logs and registry backups are kept in `%LocalAppData%\Unclutter`. Uninstalling
   Unclutter keeps them.
 
