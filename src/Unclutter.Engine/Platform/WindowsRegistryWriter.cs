@@ -14,6 +14,23 @@ public sealed class WindowsRegistryWriter : IRegistryWriter
 {
     private static readonly TimeSpan ExportTimeout = TimeSpan.FromSeconds(60);
 
+    public bool KeyExists(RegistryLocation key)
+    {
+        var hive = key.Root == RegistryRoot.LocalMachine ? RegistryHive.LocalMachine : RegistryHive.CurrentUser;
+        var view = key.Bitness == RegistryBitness.Bit32 ? RegistryView.Registry32 : RegistryView.Registry64;
+        try
+        {
+            using var baseKey = RegistryKey.OpenBaseKey(hive, view);
+            using var subKey = baseKey.OpenSubKey(key.Path);
+            return subKey is not null;
+        }
+        catch (Exception ex) when (ex is UnauthorizedAccessException or SecurityException)
+        {
+            // It may exist but not be readable; the export and removal report what is wrong.
+            return true;
+        }
+    }
+
     public void Export(RegistryLocation key, string file)
     {
         Directory.CreateDirectory(Path.GetDirectoryName(file)!);
