@@ -41,6 +41,8 @@ The installer maps the version to a numeric Windows Installer version that keeps
 Microsoft Store, for final 1.x releases only) needs a four-number version with no pre-release label. See
 docs/versioning.md.
 
+After a final release, `installer/winget/New-WingetManifest.ps1` writes its winget manifest (see docs/winget.md).
+
 ## Workflow
 
 Unclutter uses [GitHub Flow](https://docs.github.com/get-started/using-github/github-flow):
