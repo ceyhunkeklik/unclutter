@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0-rc.3] - 2026-12-13
+
+The third release candidate. It fixes a false failure when cleaning related registry keys and adds a Microsoft Store
+package build.
+
 ### Added
 
 - A Microsoft Store package (MSIX) can be built for final releases. A Store copy is updated by the Store, so it
@@ -87,6 +92,7 @@ The first release candidate.
   Settings checks on demand. Pre-releases are not offered.
 - **Privacy:** no telemetry. The only network connection is the optional update check, which you can turn off in Settings.
 
-[Unreleased]: https://github.com/ceyhunkeklik/unclutter/compare/v1.0.0-rc.2...HEAD
+[Unreleased]: https://github.com/ceyhunkeklik/unclutter/compare/v1.0.0-rc.3...HEAD
+[1.0.0-rc.3]: https://github.com/ceyhunkeklik/unclutter/compare/v1.0.0-rc.2...v1.0.0-rc.3
 [1.0.0-rc.2]: https://github.com/ceyhunkeklik/unclutter/compare/v1.0.0-rc.1...v1.0.0-rc.2
 [1.0.0-rc.1]: https://github.com/ceyhunkeklik/unclutter/releases/tag/v1.0.0-rc.1

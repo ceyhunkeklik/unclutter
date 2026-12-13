@@ -13,7 +13,7 @@
       The one place the version is set, in Semantic Versioning 2.0.0 (see docs/versioning.md). The SDK derives the
       numeric AssemblyVersion and FileVersion (1.0.0.0) from it; the app and its logs show the full string.
     -->
-    <Version>1.0.0-rc.2</Version>
+    <Version>1.0.0-rc.3</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <Copyright>Copyright (c) 2026 Unclutter contributors</Copyright>
   </PropertyGroup>
