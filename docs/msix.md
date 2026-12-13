@@ -30,13 +30,13 @@ number to be zero and no pre-release label, so only final releases can be submit
 
 ## Before the first submission
 
-1. Reserve the name **Unclutter** in [Partner Center](https://partner.microsoft.com/dashboard) (a developer account
-   is needed).
-2. Copy the values under **Product identity** into `src/Unclutter.App/Package.appxmanifest`: `Identity` `Name` and
-   `Publisher`, and `PublisherDisplayName`. The values in the repository are placeholders, and the Store rejects a
-   package whose identity does not match.
-3. Build the packages for the final release and upload the `.msixbundle`.
-4. Fill in the listing. The privacy policy URL is `PRIVACY.md` in the repository.
+The name **Unclutter** is reserved in Partner Center, and `src/Unclutter.App/Package.appxmanifest` carries its
+**Product identity** values: `Identity` `Name` and `Publisher`, and `PublisherDisplayName`. The Store rejects a
+package whose identity differs, so change them only if the reserved name changes. They are not secrets: every package
+contains them. Keep secrets such as submission API client secrets out of the repository.
+
+1. Build the packages for the final release and upload the `.msixbundle`.
+2. Fill in the listing. The privacy policy URL is `PRIVACY.md` in the repository.
 
 ## Try the package on a PC
 
@@ -47,7 +47,7 @@ An unsigned package does not install by double-click. To try it, register the ex
 Expand-Archive ./dist/Unclutter-<version>-win-x64.msix ./unpacked
 Add-AppxPackage -Register ./unpacked/AppxManifest.xml
 # Remove it again with:
-Get-AppxPackage CeyhunKeklik.Unclutter | Remove-AppxPackage
+Get-AppxPackage 49092CeyhunKEKLK.Unclutter | Remove-AppxPackage
 ```
 
 Check that the app starts, that uninstalling an app for all users shows the UAC prompt and works, that removing a

@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  The package manifest for the Microsoft Store build. The Identity and PublisherDisplayName values are placeholders:
-  before the first submission, replace them with the values from Partner Center (Product identity). See docs/msix.md.
+  The package manifest for the Microsoft Store build. The Identity and PublisherDisplayName values are the ones Partner
+  Center shows under Product identity for the reserved name; the Store rejects a package whose identity differs.
+  They are public: they are in every package. See docs/msix.md.
 -->
 <Package
   xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
@@ -11,11 +12,11 @@
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   IgnorableNamespaces="uap uap5 desktop6 rescap">
 
-  <Identity Name="CeyhunKeklik.Unclutter" Publisher="CN=Ceyhun Keklik" Version="1.0.0.0" />
+  <Identity Name="49092CeyhunKEKLK.Unclutter" Publisher="CN=3C8FC390-6755-447A-9BA2-8270846A596C" Version="1.0.0.0" />
 
   <Properties>
     <DisplayName>Unclutter</DisplayName>
-    <PublisherDisplayName>Ceyhun Keklik</PublisherDisplayName>
+    <PublisherDisplayName>Ceyhun KEKLİK</PublisherDisplayName>
     <Logo>Assets\Package\StoreLogo.png</Logo>
     <!-- Unclutter removes other apps' registry keys and files, so its writes must reach the real registry and disk. -->
     <desktop6:RegistryWriteVirtualization>disabled</desktop6:RegistryWriteVirtualization>
