@@ -1,0 +1,23 @@
+version: 2
+updates:
+  # NuGet packages; versions live in Directory.Packages.props (central package management).
+  - package-ecosystem: nuget
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: "chore(repo)"
+    groups:
+      nuget:
+        update-types: [minor, patch]
+
+  # Actions used by the workflows in .github/workflows.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: "ci(repo)"
+    groups:
+      actions:
+        update-types: [minor, patch]
