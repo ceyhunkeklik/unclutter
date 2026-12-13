@@ -1,0 +1,17 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="ARM64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/Unclutter.App/Unclutter.App.csproj">
+      <Platform Solution="*|x64" Project="x64" />
+      <Platform Solution="*|ARM64" Project="ARM64" />
+    </Project>
+    <Project Path="src/Unclutter.Core/Unclutter.Core.csproj" />
+    <Project Path="src/Unclutter.Engine/Unclutter.Engine.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Unclutter.Engine.Tests/Unclutter.Engine.Tests.csproj" />
+  </Folder>
+</Solution>

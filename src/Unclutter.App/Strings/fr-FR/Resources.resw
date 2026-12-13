@@ -1,0 +1,1114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Application name shown in the window title and taskbar.</comment>
+  </data>
+  <data name="AppTitleBar.Title" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Text in the custom title bar.</comment>
+  </data>
+  <data name="AppTitleBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Accessible name of the custom title bar.</comment>
+  </data>
+  <data name="AppList_Title.Text" xml:space="preserve">
+    <value>Applications installées</value>
+    <comment>Heading of the installed apps list.</comment>
+  </data>
+  <data name="AppList_Search.PlaceholderText" xml:space="preserve">
+    <value>Rechercher</value>
+    <comment>Placeholder of the search box.</comment>
+  </data>
+  <data name="AppList_Search.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Rechercher des applications</value>
+    <comment>Accessible name of the search box.</comment>
+  </data>
+  <data name="AppList_Sort.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Trier par</value>
+    <comment>Accessible name of the sort menu.</comment>
+  </data>
+  <data name="AppList_Sort.PlaceholderText" xml:space="preserve">
+    <value>Trier par</value>
+    <comment>Placeholder of the sort menu.</comment>
+  </data>
+  <data name="AppList_SortName.Content" xml:space="preserve">
+    <value>Nom</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortSize.Content" xml:space="preserve">
+    <value>Taille</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortDate.Content" xml:space="preserve">
+    <value>Date d’installation</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_ShowProtected.Content" xml:space="preserve">
+    <value>Afficher les composants système</value>
+    <comment>Check box that also lists protected apps such as runtimes and drivers.</comment>
+  </data>
+  <data name="AppList_Error.Title" xml:space="preserve">
+    <value>Impossible de lire les applications installées</value>
+    <comment>Title of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Error.Message" xml:space="preserve">
+    <value>Consultez le journal pour en savoir plus, puis réessayez.</value>
+    <comment>Message of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Retry.Content" xml:space="preserve">
+    <value>Réessayer</value>
+    <comment>Button that reloads the app list after an error.</comment>
+  </data>
+  <data name="AppList_ColumnName.Text" xml:space="preserve">
+    <value>Nom</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnVersion.Text" xml:space="preserve">
+    <value>Version</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnSize.Text" xml:space="preserve">
+    <value>Taille</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnDate.Text" xml:space="preserve">
+    <value>Installée le</value>
+    <comment>Column header for the install date.</comment>
+  </data>
+  <data name="AppList_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Applications installées</value>
+    <comment>Accessible name of the app list.</comment>
+  </data>
+  <data name="AppList_Loading.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Chargement des applications installées</value>
+    <comment>Accessible name of the loading indicator.</comment>
+  </data>
+  <data name="AppList_Empty.Text" xml:space="preserve">
+    <value>Aucune application ne correspond à votre recherche.</value>
+    <comment>Shown when the list is empty.</comment>
+  </data>
+  <data name="Home_DropZone.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Zone de dépôt : faites glisser une application ici pour la désinstaller</value>
+    <comment>Accessible name of the drop area.</comment>
+  </data>
+  <data name="Home_DropTitle.Text" xml:space="preserve">
+    <value>Faites glisser une application ici pour la désinstaller</value>
+    <comment>Main text of the drop area.</comment>
+  </data>
+  <data name="Home_DropHint.Text" xml:space="preserve">
+    <value>Son programme, un raccourci vers celui-ci ou son dossier d’installation</value>
+    <comment>Hint below the main text of the drop area.</comment>
+  </data>
+  <data name="Home_Choose.Content" xml:space="preserve">
+    <value>Choisir un autre</value>
+    <comment>Button that opens a file picker for a program or shortcut.</comment>
+  </data>
+  <data name="Match_FailedTitle" xml:space="preserve">
+    <value>Aucune application trouvée</value>
+    <comment>Title shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_NoMatch" xml:space="preserve">
+    <value>Cet élément n’appartient à aucune application installée. Essayez le programme principal de l’application, un raccourci vers celui-ci ou son dossier d’installation, ou parcourez les applications installées.</value>
+    <comment>Shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_ShortcutNotResolved" xml:space="preserve">
+    <value>Ce raccourci est illisible ou ne pointe vers aucun programme.</value>
+    <comment>Shown when a dropped shortcut can't be resolved.</comment>
+  </data>
+  <data name="Match_Unsupported" xml:space="preserve">
+    <value>Déposez un programme (.exe), un raccourci (.lnk) ou un dossier.</value>
+    <comment>Shown when the dropped item is not supported.</comment>
+  </data>
+  <data name="Match_ProtectedTitle" xml:space="preserve">
+    <value>Application protégée</value>
+    <comment>Title shown when the dropped item belongs to a protected app.</comment>
+  </data>
+  <data name="Match_Protected" xml:space="preserve">
+    <value>{0} est protégée. Unclutter ne supprime pas les composants système, les runtimes, les pilotes ni les applications que vous avez protégées dans les Paramètres.</value>
+    <comment>Shown when the dropped item belongs to a protected app. {0} is the app name.</comment>
+  </data>
+  <data name="Match_ErrorTitle" xml:space="preserve">
+    <value>Un problème est survenu</value>
+    <comment>Title of an unexpected error.</comment>
+  </data>
+  <data name="Match_Error" xml:space="preserve">
+    <value>La recherche de l’application a échoué. Consultez le journal pour en savoir plus.</value>
+    <comment>Shown when matching fails unexpectedly.</comment>
+  </data>
+  <data name="Home_StopWaiting.Content" xml:space="preserve">
+    <value>Ne plus attendre</value>
+    <comment>Button that stops waiting for an app's uninstaller.</comment>
+  </data>
+  <data name="Home_UninstallProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Désinstallation en cours</value>
+    <comment>Accessible name of the progress ring while an uninstaller runs.</comment>
+  </data>
+  <data name="Uninstall_ConfirmTitle" xml:space="preserve">
+    <value>Désinstaller {0} ?</value>
+    <comment>Title of the uninstall confirmation. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_ConfirmMessage" xml:space="preserve">
+    <value>Unclutter va lancer le programme de désinstallation de l’application. Suivez ses étapes ; Unclutter attend qu’il se termine.</value>
+    <comment>Body of the uninstall confirmation.</comment>
+  </data>
+  <data name="Uninstall_ConfirmButton" xml:space="preserve">
+    <value>Désinstaller</value>
+    <comment>Confirms uninstalling.</comment>
+  </data>
+  <data name="Uninstall_CancelButton" xml:space="preserve">
+    <value>Annuler</value>
+    <comment>Closes the confirmation without uninstalling.</comment>
+  </data>
+  <data name="Uninstall_Running" xml:space="preserve">
+    <value>En attente de la fin du programme de désinstallation de {0}…</value>
+    <comment>Shown while the uninstaller runs. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RemovedTitle" xml:space="preserve">
+    <value>Désinstallée</value>
+    <comment>Title when the app was removed.</comment>
+  </data>
+  <data name="Uninstall_Removed" xml:space="preserve">
+    <value>{0} a été désinstallée.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NotRemovedTitle" xml:space="preserve">
+    <value>Toujours installée</value>
+    <comment>Title when the app is still installed after its uninstaller ran.</comment>
+  </data>
+  <data name="Uninstall_NotRemoved" xml:space="preserve">
+    <value>Le programme de désinstallation s’est terminé, mais {0} est toujours installée. Il a peut-être été annulé.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_StoppedTitle" xml:space="preserve">
+    <value>Attente arrêtée</value>
+    <comment>Title when Unclutter stopped waiting for the uninstaller.</comment>
+  </data>
+  <data name="Uninstall_Stopped" xml:space="preserve">
+    <value>Unclutter n’attend plus le programme de désinstallation de {0}. Il est peut-être encore en cours d’exécution.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_TimedOut" xml:space="preserve">
+    <value>Le programme de désinstallation de {0} ne s’est pas terminé à temps. Il est peut-être encore en cours d’exécution.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_FailedTitle" xml:space="preserve">
+    <value>Désinstallation impossible</value>
+    <comment>Title when the uninstaller could not run.</comment>
+  </data>
+  <data name="Uninstall_Failed" xml:space="preserve">
+    <value>Le programme de désinstallation de {0} n’a pas pu être lancé.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NoUninstaller" xml:space="preserve">
+    <value>{0} n’a pas de programme de désinstallation.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_DryRunTitle" xml:space="preserve">
+    <value>Simulation</value>
+    <comment>Title when nothing was run because of dry-run mode.</comment>
+  </data>
+  <data name="Uninstall_DryRun" xml:space="preserve">
+    <value>Simulation : le programme de désinstallation de {0} n’a pas été lancé.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RestartRequired" xml:space="preserve">
+    <value>Redémarrez Windows pour terminer.</value>
+    <comment>Appended when the uninstaller asks for a restart.</comment>
+  </data>
+  <data name="Uninstall_Error" xml:space="preserve">
+    <value>La désinstallation a échoué. Consultez le journal pour en savoir plus.</value>
+    <comment>Shown when uninstalling fails unexpectedly.</comment>
+  </data>
+  <data name="Leftovers_Title" xml:space="preserve">
+    <value>Restes de {0}</value>
+    <comment>Title of the leftovers screen. {0} is the app name.</comment>
+  </data>
+  <data name="Leftovers_Hint" xml:space="preserve">
+    <value>Vérifiez ce que l’application a laissé derrière elle. Les éléments trouvés avec une confiance élevée sont sélectionnés.</value>
+    <comment>Hint above the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Restes</value>
+    <comment>Accessible name of the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_Scanning.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Recherche des restes</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Leftovers_ScanningText.Text" xml:space="preserve">
+    <value>Recherche des restes…</value>
+    <comment>Shown while scanning.</comment>
+  </data>
+  <data name="Leftovers_Empty.Text" xml:space="preserve">
+    <value>Rien n’a été laissé derrière.</value>
+    <comment>Shown when no leftovers were found.</comment>
+  </data>
+  <data name="Leftovers_Error.Title" xml:space="preserve">
+    <value>Un problème est survenu</value>
+    <comment>Title of the scan error.</comment>
+  </data>
+  <data name="Leftovers_Error.Message" xml:space="preserve">
+    <value>La recherche des restes a échoué. Consultez le journal pour en savoir plus.</value>
+    <comment>Shown when scanning fails.</comment>
+  </data>
+  <data name="Leftovers_Done.Content" xml:space="preserve">
+    <value>Terminé</value>
+    <comment>Button that returns to the home screen.</comment>
+  </data>
+  <data name="Leftovers_GroupFiles" xml:space="preserve">
+    <value>Dossiers et fichiers</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupShortcuts" xml:space="preserve">
+    <value>Raccourcis</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupRegistry" xml:space="preserve">
+    <value>Registre</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceHigh" xml:space="preserve">
+    <value>Élevée</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceMedium" xml:space="preserve">
+    <value>Moyenne</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceLow" xml:space="preserve">
+    <value>Faible</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ReasonInstallFolder" xml:space="preserve">
+    <value>Le dossier d’installation de l’application</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterApp" xml:space="preserve">
+    <value>Porte le nom de l’application</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterAppVersion" xml:space="preserve">
+    <value>Porte le nom de l’application et une version</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonPublisherFolder" xml:space="preserve">
+    <value>Le dossier de l’éditeur ; aucune autre application de cet éditeur n’est installée</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonShortcutToApp" xml:space="preserve">
+    <value>Raccourci vers l’application</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenShortcut" xml:space="preserve">
+    <value>Raccourci portant le nom de l’application ; sa cible n’existe plus</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonUninstallEntry" xml:space="preserve">
+    <value>L’entrée de désinstallation de l’application</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Processes_RunningTitle" xml:space="preserve">
+    <value>{0} est en cours d’exécution</value>
+    <comment>Title when the app has running processes. {0} is the app name.</comment>
+  </data>
+  <data name="Processes_RunningMessage" xml:space="preserve">
+    <value>Fermez-la avant de la désinstaller, après avoir enregistré votre travail. Il sera demandé à ces programmes de se fermer :</value>
+    <comment>Body of the running-app dialog; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_CloseButton" xml:space="preserve">
+    <value>Fermer les applications</value>
+    <comment>Asks the running programs to close.</comment>
+  </data>
+  <data name="Processes_StillRunningTitle" xml:space="preserve">
+    <value>Certains programmes sont encore ouverts</value>
+    <comment>Title when programs did not close.</comment>
+  </data>
+  <data name="Processes_ForceMessage" xml:space="preserve">
+    <value>Ces programmes ne se sont pas fermés. Forcer la fermeture les arrête immédiatement : tout travail non enregistré sera perdu.</value>
+    <comment>Warning before force closing; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_ForceButton" xml:space="preserve">
+    <value>Forcer la fermeture</value>
+    <comment>Ends the programs at once.</comment>
+  </data>
+  <data name="Processes_CouldNotClose" xml:space="preserve">
+    <value>Ces programmes n’ont pas pu être fermés, l’application n’a donc pas été désinstallée. Fermez-les et réessayez.</value>
+    <comment>Shown when programs survive force closing; a list follows.</comment>
+  </data>
+  <data name="Processes_OkButton" xml:space="preserve">
+    <value>OK</value>
+    <comment>Closes an information dialog.</comment>
+  </data>
+  <data name="Leftovers_Remove.Content" xml:space="preserve">
+    <value>Supprimer la sélection</value>
+    <comment>Removes the selected leftovers.</comment>
+  </data>
+  <data name="Cleanup_ConfirmButton" xml:space="preserve">
+    <value>Supprimer</value>
+    <comment>Confirms the cleanup.</comment>
+  </data>
+  <data name="Cleanup_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Suppression des restes</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Cleanup_ProgressText.Text" xml:space="preserve">
+    <value>Suppression des restes…</value>
+    <comment>Shown while removing.</comment>
+  </data>
+  <data name="Cleanup_DoneTitle" xml:space="preserve">
+    <value>Nettoyage terminé</value>
+    <comment>Title after a successful cleanup.</comment>
+  </data>
+  <data name="Cleanup_PartlyDoneTitle" xml:space="preserve">
+    <value>Nettoyage partiel</value>
+    <comment>Title when some items could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailedTitle" xml:space="preserve">
+    <value>Échec du nettoyage</value>
+    <comment>Title when the cleanup failed.</comment>
+  </data>
+  <data name="Cleanup_DryRunTitle" xml:space="preserve">
+    <value>Simulation</value>
+    <comment>Title after a dry run.</comment>
+  </data>
+  <data name="Cleanup_Error" xml:space="preserve">
+    <value>La suppression des restes a échoué. Consultez le journal pour en savoir plus.</value>
+    <comment>Shown when the cleanup fails unexpectedly.</comment>
+  </data>
+  <data name="Cleanup_OpenBackup.Content" xml:space="preserve">
+    <value>Ouvrir le dossier des sauvegardes du Registre</value>
+    <comment>Opens the folder with the .reg backups.</comment>
+  </data>
+  <data name="Cleanup_Failures.Title" xml:space="preserve">
+    <value>Certains éléments n’ont pas pu être supprimés</value>
+    <comment>Title of the list of items that could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureInUse" xml:space="preserve">
+    <value>utilisé par un autre programme</value>
+    <comment>Why an item could not be removed; followed by file names.</comment>
+  </data>
+  <data name="Cleanup_FailureAccessDenied" xml:space="preserve">
+    <value>accès refusé</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureBackupFailed" xml:space="preserve">
+    <value>n’a pas pu être sauvegardé, il a donc été conservé</value>
+    <comment>Why a registry key was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureProtected" xml:space="preserve">
+    <value>protégé ; jamais supprimé</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureOther" xml:space="preserve">
+    <value>n’a pas pu être supprimé</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Paramètres</value>
+    <comment>Accessible name of the settings button.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Paramètres</value>
+    <comment>Tooltip of the settings button.</comment>
+  </data>
+  <data name="Home_DryRun.Title" xml:space="preserve">
+    <value>La simulation est activée</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Home_DryRun.Message" xml:space="preserve">
+    <value>Les programmes de désinstallation ne sont pas lancés et rien n’est supprimé. Désactivez-la dans les Paramètres.</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Settings_Title.Text" xml:space="preserve">
+    <value>Paramètres</value>
+    <comment>Settings page title.</comment>
+  </data>
+  <data name="Settings_Appearance.Text" xml:space="preserve">
+    <value>Apparence</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Theme.Text" xml:space="preserve">
+    <value>Thème</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_ThemeHint.Text" xml:space="preserve">
+    <value>Clair, sombre ou identique à Windows</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Thème</value>
+    <comment>Accessible name of the theme box.</comment>
+  </data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve">
+    <value>Utiliser le paramètre Windows</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve">
+    <value>Clair</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve">
+    <value>Sombre</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_Safety.Text" xml:space="preserve">
+    <value>Sécurité</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_DryRun.Text" xml:space="preserve">
+    <value>Simulation</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_DryRunHint.Text" xml:space="preserve">
+    <value>Montre ce qui se passerait sans lancer de programme de désinstallation ni rien supprimer.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_DryRunSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Simulation</value>
+    <comment>Accessible name of the dry-run switch.</comment>
+  </data>
+  <data name="Settings_SafetyNote.Text" xml:space="preserve">
+    <value>Quels que soient vos choix ici, les composants système, les runtimes, les pilotes et les dossiers système partagés ne sont jamais proposés à la suppression, et rien n’est supprimé sans votre confirmation.</value>
+    <comment>Explains the fixed safety rules.</comment>
+  </data>
+  <data name="Settings_Files.Text" xml:space="preserve">
+    <value>Journaux et sauvegardes</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_OpenLogs.Content" xml:space="preserve">
+    <value>Ouvrir le dossier des journaux</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_OpenBackups.Content" xml:space="preserve">
+    <value>Ouvrir le dossier des sauvegardes du Registre</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_About.Text" xml:space="preserve">
+    <value>À propos</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Version.Text" xml:space="preserve">
+    <value>Version</value>
+    <comment>Label before the version number.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFiles" xml:space="preserve">
+    <value>Les fichiers et dossiers sont déplacés vers la Corbeille.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFilesDeleted" xml:space="preserve">
+    <value>Les fichiers et dossiers sont supprimés définitivement et ne pourront pas être restaurés, car la Corbeille est désactivée dans les Paramètres.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeys" xml:space="preserve">
+    <value>Les clés du Registre sont sauvegardées dans des fichiers .reg avant d’être supprimées.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeysNoBackup" xml:space="preserve">
+    <value>Les clés du Registre sont supprimées sans sauvegarde, car les sauvegardes du Registre sont désactivées dans les Paramètres.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_RestoreFiles" xml:space="preserve">
+    <value>Les fichiers et dossiers peuvent être restaurés depuis la Corbeille.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_FilesDeleted" xml:space="preserve">
+    <value>Les fichiers et dossiers ont été supprimés définitivement.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_RestoreKeys" xml:space="preserve">
+    <value>Les clés du Registre peuvent être restaurées depuis leur sauvegarde.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_KeysNotBackedUp" xml:space="preserve">
+    <value>Les clés du Registre n’ont pas été sauvegardées.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Settings_RecycleBin.Text" xml:space="preserve">
+    <value>Déplacer les fichiers supprimés vers la Corbeille</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_RecycleBinHint.Text" xml:space="preserve">
+    <value>Les fichiers et dossiers que vous supprimez peuvent être restaurés depuis la Corbeille.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_RecycleBinSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Déplacer les fichiers supprimés vers la Corbeille</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Title" xml:space="preserve">
+    <value>Les fichiers supprimés le sont définitivement</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Message" xml:space="preserve">
+    <value>Les fichiers et dossiers que vous supprimez ne peuvent pas être restaurés.</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmTitle" xml:space="preserve">
+    <value>Supprimer les fichiers définitivement ?</value>
+    <comment>Title of the warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmMessage" xml:space="preserve">
+    <value>Les fichiers et dossiers que vous supprimez seront supprimés définitivement au lieu d’aller dans la Corbeille. Vous ne pourrez pas les restaurer.</value>
+    <comment>Warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_Backup.Text" xml:space="preserve">
+    <value>Sauvegarder les clés du Registre avant de les supprimer</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_BackupHint.Text" xml:space="preserve">
+    <value>Chaque clé est d’abord enregistrée dans un fichier .reg, pour pouvoir être restaurée.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_BackupSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sauvegarder les clés du Registre avant de les supprimer</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_BackupOff.Title" xml:space="preserve">
+    <value>Les clés du Registre sont supprimées sans sauvegarde</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupOff.Message" xml:space="preserve">
+    <value>Les clés du Registre que vous supprimez ne peuvent pas être restaurées.</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupConfirmTitle" xml:space="preserve">
+    <value>Supprimer les clés du Registre sans sauvegarde ?</value>
+    <comment>Title of the warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_BackupConfirmMessage" xml:space="preserve">
+    <value>Les clés du Registre que vous supprimez ne seront pas d’abord enregistrées dans des fichiers .reg. Vous ne pourrez pas les restaurer.</value>
+    <comment>Warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_TurnOffButton" xml:space="preserve">
+    <value>Désactiver</value>
+    <comment>Button that confirms turning off a safety setting.</comment>
+  </data>
+  <data name="Settings_KeepOnButton" xml:space="preserve">
+    <value>Laisser activé</value>
+    <comment>Button that keeps a safety setting on.</comment>
+  </data>
+  <data name="Settings_Protected.Text" xml:space="preserve">
+    <value>Applications protégées</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_ProtectedHint.Text" xml:space="preserve">
+    <value>Unclutter ne désinstalle jamais une application dont le nom contient l’un de ces noms. Les composants système, les runtimes Microsoft, les éléments de Windows et les pilotes sont toujours protégés et ne figurent pas ici.</value>
+    <comment>Explains the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.PlaceholderText" xml:space="preserve">
+    <value>Nom de l’application, ou une partie</value>
+    <comment>Placeholder of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Nom de l’application à protéger</value>
+    <comment>Accessible name of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedAdd.Content" xml:space="preserve">
+    <value>Protéger</value>
+    <comment>Button that adds a protected app.</comment>
+  </data>
+  <data name="Settings_ProtectedEmpty.Text" xml:space="preserve">
+    <value>Vous n’avez encore protégé aucune application.</value>
+    <comment>Shown when the protected apps list is empty.</comment>
+  </data>
+  <data name="Settings_ProtectedList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Applications protégées</value>
+    <comment>Accessible name of the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedRemove" xml:space="preserve">
+    <value>Ne plus protéger {0}</value>
+    <comment>Accessible name and tooltip of the remove button. {0} is the name.</comment>
+  </data>
+  <data name="Cleanup_FailureList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Éléments qui n’ont pas pu être supprimés</value>
+    <comment>Accessible name of the list of failed items.</comment>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Un problème est survenu</value>
+    <comment>Title of the dialog shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Unclutter a rencontré un problème inattendu. Les détails ont été enregistrés dans le journal. Vous pouvez continuer à utiliser l’application ; si quelque chose semble anormal, redémarrez-la.</value>
+    <comment>Shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_OpenLogs" xml:space="preserve">
+    <value>Ouvrir le dossier des journaux</value>
+    <comment>Button in the error dialog.</comment>
+  </data>
+  <data name="Error_Continue" xml:space="preserve">
+    <value>Continuer</value>
+    <comment>Button that closes the error dialog.</comment>
+  </data>
+  <data name="AppList_Count_One" xml:space="preserve">
+    <value>{0} application</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Count_Other" xml:space="preserve">
+    <value>{0} applications</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="Leftovers_Selection_One" xml:space="preserve">
+    <value>{0} sur {1} sélectionné · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Leftovers_Selection_Other" xml:space="preserve">
+    <value>{0} sur {1} sélectionnés · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_One" xml:space="preserve">
+    <value>Supprimer {0} élément ?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_Other" xml:space="preserve">
+    <value>Supprimer {0} éléments ?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_Done_One" xml:space="preserve">
+    <value>{0} élément supprimé · {1}.</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_Done_Other" xml:space="preserve">
+    <value>{0} éléments supprimés · {1}.</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_DryRun_One" xml:space="preserve">
+    <value>Simulation : {0} élément aurait été supprimé. Rien n’a été modifié.</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Cleanup_DryRun_Other" xml:space="preserve">
+    <value>Simulation : {0} éléments auraient été supprimés. Rien n’a été modifié.</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Settings_Language.Text" xml:space="preserve">
+    <value>Langue</value>
+    <comment>Settings row title.</comment>
+  </data>
+  <data name="Settings_LanguageHint.Text" xml:space="preserve">
+    <value>La langue d’Unclutter</value>
+    <comment>Settings row description.</comment>
+  </data>
+  <data name="Settings_LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Langue</value>
+    <comment>Accessible name of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageSystem" xml:space="preserve">
+    <value>Utiliser le paramètre Windows</value>
+    <comment>First item of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Title" xml:space="preserve">
+    <value>Redémarrez pour changer de langue</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Message" xml:space="preserve">
+    <value>La nouvelle langue sera utilisée après le redémarrage d’Unclutter.</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_RestartButton.Content" xml:space="preserve">
+    <value>Redémarrer maintenant</value>
+    <comment>Button that restarts the app.</comment>
+  </data>
+  <data name="AppList_Kind.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Type d’application</value>
+    <comment>Accessible name of the app type filter.</comment>
+  </data>
+  <data name="AppList_KindAll.Content" xml:space="preserve">
+    <value>Toutes les applications</value>
+    <comment>App type filter: every app.</comment>
+  </data>
+  <data name="AppList_KindDesktop.Content" xml:space="preserve">
+    <value>Applications de bureau</value>
+    <comment>App type filter: classic desktop apps.</comment>
+  </data>
+  <data name="AppList_KindStore.Content" xml:space="preserve">
+    <value>Applications du Store</value>
+    <comment>App type filter: Microsoft Store and other app packages.</comment>
+  </data>
+  <data name="Uninstall_ConfirmPackageMessage" xml:space="preserve">
+    <value>Windows va supprimer l’application et ses données pour votre compte. Unclutter recherche ensuite ce qui reste.</value>
+    <comment>Confirmation text before Windows removes an app package.</comment>
+  </data>
+  <data name="Uninstall_RunningPackage" xml:space="preserve">
+    <value>Suppression de {0}…</value>
+    <comment>Shown while Windows removes an app package; {0} is the app.</comment>
+  </data>
+  <data name="Uninstall_DryRunPackage" xml:space="preserve">
+    <value>Simulation : {0} n’a pas été supprimée.</value>
+    <comment>{0} is the app.</comment>
+  </data>
+  <data name="Uninstall_PackageFailed" xml:space="preserve">
+    <value>Windows n’a pas pu supprimer {0}.</value>
+    <comment>{0} is the app; the reason from Windows follows.</comment>
+  </data>
+  <data name="Leftovers_ReasonPackageData" xml:space="preserve">
+    <value>Le dossier de données de l’application</value>
+    <comment>Why a folder was found: the data folder of a removed app package.</comment>
+  </data>
+  <data name="AppList_SelectMode.Content" xml:space="preserve">
+    <value>Sélectionner des applications</value>
+    <comment>Toggle button that lets the user check several apps to uninstall at once.</comment>
+  </data>
+  <data name="AppList_UninstallChecked.Content" xml:space="preserve">
+    <value>Désinstaller la sélection</value>
+    <comment>Button that uninstalls every checked app.</comment>
+  </data>
+  <data name="AppList_Checked_One" xml:space="preserve">
+    <value>{0} application sélectionnée</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Checked_Other" xml:space="preserve">
+    <value>{0} applications sélectionnées</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_One" xml:space="preserve">
+    <value>Désinstaller {0} application ?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_Other" xml:space="preserve">
+    <value>Désinstaller {0} applications ?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmMessage" xml:space="preserve">
+    <value>Leurs programmes de désinstallation s’exécutent l’un après l’autre, et certains peuvent vous poser des questions. Unclutter recherche ensuite ce qui reste.</value>
+    <comment>Confirmation text before several apps are uninstalled; the app names follow.</comment>
+  </data>
+  <data name="Batch_Title.Text" xml:space="preserve">
+    <value>Désinstallation des applications</value>
+    <comment>Title of the page that uninstalls several apps.</comment>
+  </data>
+  <data name="Batch_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Applications à désinstaller</value>
+    <comment>Accessible name of the list of apps being uninstalled.</comment>
+  </data>
+  <data name="Batch_Progress" xml:space="preserve">
+    <value>Désinstallation de l’application {0} sur {1}…</value>
+    <comment>{0} is the position of the current app, {1} the number of apps.</comment>
+  </data>
+  <data name="Batch_Summary" xml:space="preserve">
+    <value>Supprimées : {0}. Non supprimées : {1}.</value>
+    <comment>Shown when the batch is finished; {0} and {1} are numbers of apps.</comment>
+  </data>
+  <data name="Batch_Stop.Content" xml:space="preserve">
+    <value>Arrêter</value>
+    <comment>Stops waiting for the current uninstaller and skips the apps not started yet.</comment>
+  </data>
+  <data name="Batch_Review.Content" xml:space="preserve">
+    <value>Examiner les restes</value>
+    <comment>Opens the combined list of what the removed apps left behind.</comment>
+  </data>
+  <data name="Batch_StatusWaiting" xml:space="preserve">
+    <value>En attente</value>
+    <comment>Status of an app that has not been uninstalled yet.</comment>
+  </data>
+  <data name="Batch_StatusRunning" xml:space="preserve">
+    <value>Désinstallation…</value>
+    <comment>Status of the app being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusRemoved" xml:space="preserve">
+    <value>Supprimée</value>
+    <comment>Status of an app that was uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusNotRemoved" xml:space="preserve">
+    <value>Toujours installée. La désinstallation a peut-être été annulée.</value>
+    <comment>Status of an app whose uninstaller finished without removing it.</comment>
+  </data>
+  <data name="Batch_StatusCancelled" xml:space="preserve">
+    <value>Attente arrêtée. Le programme de désinstallation est peut-être encore en cours.</value>
+    <comment>Status after the user stopped the batch while this app was being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusTimedOut" xml:space="preserve">
+    <value>Le programme de désinstallation n’a pas terminé à temps. Il est peut-être encore en cours.</value>
+    <comment>Status of an app whose uninstaller took too long.</comment>
+  </data>
+  <data name="Batch_StatusFailed" xml:space="preserve">
+    <value>Impossible de désinstaller.</value>
+    <comment>Status of an app that could not be uninstalled; a reason from Windows may follow.</comment>
+  </data>
+  <data name="Batch_StatusNoUninstaller" xml:space="preserve">
+    <value>Aucun programme de désinstallation.</value>
+    <comment>Status of an app that has no uninstaller.</comment>
+  </data>
+  <data name="Batch_StatusDryRun" xml:space="preserve">
+    <value>Simulation : non supprimée.</value>
+    <comment>Status of an app in dry-run mode.</comment>
+  </data>
+  <data name="Batch_StatusProtected" xml:space="preserve">
+    <value>Protégée, donc non désinstallée.</value>
+    <comment>Status of a protected app.</comment>
+  </data>
+  <data name="Batch_StatusSkipped" xml:space="preserve">
+    <value>Ignorée.</value>
+    <comment>Status of an app that was not started: the batch was stopped or the app was not closed.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_One" xml:space="preserve">
+    <value>Restes de {0} application</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_Other" xml:space="preserve">
+    <value>Restes de {0} applications</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Settings_Quiet.Text" xml:space="preserve">
+    <value>Désinstallation silencieuse</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_QuietHint.Text" xml:space="preserve">
+    <value>Désinstaller sans les fenêtres du programme de désinstallation quand Unclutter sait comment faire. Si une désinstallation silencieuse ne supprime pas une application, vous pouvez réessayer avec la fenêtre du programme de désinstallation.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_QuietSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Désinstallation silencieuse</value>
+    <comment>Accessible name of the quiet uninstall switch.</comment>
+  </data>
+  <data name="Uninstall_ConfirmQuietMessage" xml:space="preserve">
+    <value>Unclutter va désinstaller l’application en silence, sans les fenêtres du programme de désinstallation, puis rechercher ce qui reste.</value>
+    <comment>Confirmation text when the uninstaller will run quietly.</comment>
+  </data>
+  <data name="Uninstall_RunningQuiet" xml:space="preserve">
+    <value>Désinstallation silencieuse de {0}…</value>
+    <comment>Shown while an uninstaller runs quietly; {0} is the app.</comment>
+  </data>
+  <data name="Home_Orphans.Content" xml:space="preserve">
+    <value>Chercher les restes</value>
+    <comment>Button that looks for what apps that are no longer installed left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansTitle" xml:space="preserve">
+    <value>Restes d’applications supprimées</value>
+    <comment>Title of the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansHint" xml:space="preserve">
+    <value>Ces éléments n’appartiennent à aucune application installée. Rien n’est sélectionné : cochez seulement ce dont vous êtes sûr de ne plus avoir besoin.</value>
+    <comment>Hint above the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_ReasonMissingTarget" xml:space="preserve">
+    <value>Raccourci dont la cible n’existe plus</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyFolder" xml:space="preserve">
+    <value>Dossier vide qu’aucune application installée n’utilise</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyKey" xml:space="preserve">
+    <value>Clé de Registre vide qu’aucune application installée n’utilise</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNoOwner" xml:space="preserve">
+    <value>Aucune application installée n’utilise ce dossier, et il ne contient aucun programme</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenUninstallEntry" xml:space="preserve">
+    <value>Entrée de désinstallation dont le programme de désinstallation et le dossier n’existent plus</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonOrphanedPackageData" xml:space="preserve">
+    <value>Données d’un package d’application qui n’est plus installé</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Uninstall_RetryTitle" xml:space="preserve">
+    <value>{0} est toujours installé</value>
+    <comment>Title when a quiet uninstall did not remove the app. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryMessage" xml:space="preserve">
+    <value>La désinstallation silencieuse n’a pas supprimé {0}. Voulez-vous relancer son programme de désinstallation avec sa fenêtre, pour voir ses questions et y répondre ?</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryButton" xml:space="preserve">
+    <value>Essayer avec la fenêtre du programme de désinstallation</value>
+    <comment>Button that runs the uninstaller again with its window.</comment>
+  </data>
+  <data name="Uninstall_ElevationDeclined" xml:space="preserve">
+    <value>{0} n’a pas été désinstallé, car l’autorisation d’administrateur n’a pas été accordée.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Batch_StatusElevationDeclined" xml:space="preserve">
+    <value>Non supprimé : l’autorisation d’administrateur n’a pas été accordée.</value>
+    <comment>Status of an app in a batch uninstall.</comment>
+  </data>
+  <data name="Cleanup_FailureElevationDeclined" xml:space="preserve">
+    <value>l’autorisation d’administrateur n’a pas été accordée</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="AppDetails_Panel.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Détails de l'application</value>
+    <comment>Accessible name of the side panel that shows an app's details.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Fermer</value>
+    <comment>Accessible name of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Fermer</value>
+    <comment>Tooltip of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Hint.Text" xml:space="preserve">
+    <value>Voici ce qu'Unclutter a trouvé pour cette application sur ce PC. Après la désinstallation, vous choisissez ce qui sera supprimé.</value>
+    <comment>Explains the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Empty.Text" xml:space="preserve">
+    <value>Rien n'a été trouvé pour cette application.</value>
+    <comment>Shown when nothing was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Uninstall.Content" xml:space="preserve">
+    <value>Désinstaller</value>
+    <comment>Button in the side panel that uninstalls the app.</comment>
+  </data>
+  <data name="AppDetails_Cancel.Content" xml:space="preserve">
+    <value>Annuler</value>
+    <comment>Button in the side panel that closes it without uninstalling.</comment>
+  </data>
+  <data name="AppDetails_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Fichiers et entrées de cette application</value>
+    <comment>Accessible name of the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Total_One" xml:space="preserve">
+    <value>{0} élément · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_Total_Other" xml:space="preserve">
+    <value>{0} éléments · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_GroupApp" xml:space="preserve">
+    <value>Application</value>
+    <comment>Group header in the app details panel for the app itself.</comment>
+  </data>
+  <data name="AppDetails_AppSize" xml:space="preserve">
+    <value>Taille indiquée par son programme d'installation</value>
+    <comment>Explains that the size shown for the app comes from its installer.</comment>
+  </data>
+  <data name="Onboarding_Progress" xml:space="preserve">
+    <value>Étape {0} sur {1}</value>
+    <comment>Step counter of the first-run tour; {0} is the current step, {1} the number of steps.</comment>
+  </data>
+  <data name="Onboarding_Skip.Content" xml:space="preserve">
+    <value>Passer</value>
+    <comment>Button that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Next" xml:space="preserve">
+    <value>Suivant</value>
+    <comment>Button that shows the next step of the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Done" xml:space="preserve">
+    <value>Terminé</value>
+    <comment>Button on the last step that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_List_Title" xml:space="preserve">
+    <value>Vos applications installées</value>
+    <comment>Text of the first-run tour: list title.</comment>
+  </data>
+  <data name="Onboarding_List_Body" xml:space="preserve">
+    <value>Tout ce qui est installé sur ce PC figure ici. Cliquez sur une application pour voir ce qu'elle a sur votre PC, puis désinstallez-la depuis le panneau latéral.</value>
+    <comment>Text of the first-run tour: list body.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Title" xml:space="preserve">
+    <value>D'autres façons de trouver une application</value>
+    <comment>Text of the first-run tour: buttons title.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Body" xml:space="preserve">
+    <value>Faites glisser un programme, un raccourci ou un dossier d'installation sur la fenêtre, ou parcourez-le. Vous pouvez aussi chercher ce que les applications déjà supprimées ont laissé.</value>
+    <comment>Text of the first-run tour: buttons body.</comment>
+  </data>
+  <data name="Onboarding_Safety_Title" xml:space="preserve">
+    <value>Sûr par défaut</value>
+    <comment>Text of the first-run tour: safety title.</comment>
+  </data>
+  <data name="Onboarding_Safety_Body" xml:space="preserve">
+    <value>Rien n'est supprimé sans votre confirmation, et les fichiers supprimés vont dans la Corbeille. Vous pouvez modifier cela, et plus, dans les Paramètres.</value>
+    <comment>Text of the first-run tour: safety body.</comment>
+  </data>
+  <data name="Update_Bar.Title" xml:space="preserve">
+    <value>Mise à jour disponible</value>
+    <comment>Title of the bar shown when a newer version is available.</comment>
+  </data>
+  <data name="Update_Available" xml:space="preserve">
+    <value>Unclutter {0} est disponible. Vous avez la version {1}.</value>
+    <comment>Update bar text and Settings status. {0} is the new version, {1} the running one.</comment>
+  </data>
+  <data name="Update_Install.Content" xml:space="preserve">
+    <value>Télécharger et installer</value>
+    <comment>Button in the update bar; downloads and starts the installer.</comment>
+  </data>
+  <data name="Update_ReleasePage.Content" xml:space="preserve">
+    <value>Voir les nouveautés</value>
+    <comment>Link in the update bar to the release page on GitHub.</comment>
+  </data>
+  <data name="Update_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Téléchargement de la mise à jour</value>
+    <comment>Accessible name of the download progress bar.</comment>
+  </data>
+  <data name="Update_Downloading" xml:space="preserve">
+    <value>Téléchargement d’Unclutter {0}…</value>
+    <comment>Update bar text while downloading. {0} is the new version.</comment>
+  </data>
+  <data name="Update_InstallFailed" xml:space="preserve">
+    <value>La mise à jour n’a pas pu être téléchargée ou lancée. Réessayez plus tard ou téléchargez-la depuis la page de la version.</value>
+    <comment>Update bar text when the download or installer failed.</comment>
+  </data>
+  <data name="Update_Checking" xml:space="preserve">
+    <value>Recherche de mises à jour…</value>
+    <comment>Settings status while checking for updates.</comment>
+  </data>
+  <data name="Update_UpToDate" xml:space="preserve">
+    <value>Unclutter est à jour.</value>
+    <comment>Settings status when no newer version exists.</comment>
+  </data>
+  <data name="Update_CheckFailed" xml:space="preserve">
+    <value>Impossible de rechercher les mises à jour. Vérifiez votre connexion Internet et réessayez.</value>
+    <comment>Settings status when the update check failed.</comment>
+  </data>
+  <data name="Settings_Updates.Text" xml:space="preserve">
+    <value>Rechercher les mises à jour</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_UpdatesHint.Text" xml:space="preserve">
+    <value>Au démarrage, Unclutter demande à GitHub si une version plus récente existe. Rien n’est téléchargé ni installé sans votre accord.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_UpdatesSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Rechercher les mises à jour</value>
+    <comment>Accessible name of the update check switch.</comment>
+  </data>
+  <data name="Settings_CheckNow.Content" xml:space="preserve">
+    <value>Rechercher maintenant</value>
+    <comment>Button.</comment>
+  </data>
+</root>

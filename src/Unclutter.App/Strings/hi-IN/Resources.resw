@@ -1,0 +1,1114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Application name shown in the window title and taskbar.</comment>
+  </data>
+  <data name="AppTitleBar.Title" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Text in the custom title bar.</comment>
+  </data>
+  <data name="AppTitleBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Accessible name of the custom title bar.</comment>
+  </data>
+  <data name="AppList_Title.Text" xml:space="preserve">
+    <value>इंस्टॉल किए गए ऐप</value>
+    <comment>Heading of the installed apps list.</comment>
+  </data>
+  <data name="AppList_Search.PlaceholderText" xml:space="preserve">
+    <value>खोजें</value>
+    <comment>Placeholder of the search box.</comment>
+  </data>
+  <data name="AppList_Search.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ऐप खोजें</value>
+    <comment>Accessible name of the search box.</comment>
+  </data>
+  <data name="AppList_Sort.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>क्रमबद्ध करें</value>
+    <comment>Accessible name of the sort menu.</comment>
+  </data>
+  <data name="AppList_Sort.PlaceholderText" xml:space="preserve">
+    <value>क्रमबद्ध करें</value>
+    <comment>Placeholder of the sort menu.</comment>
+  </data>
+  <data name="AppList_SortName.Content" xml:space="preserve">
+    <value>नाम</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortSize.Content" xml:space="preserve">
+    <value>आकार</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortDate.Content" xml:space="preserve">
+    <value>इंस्टॉल की तारीख़</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_ShowProtected.Content" xml:space="preserve">
+    <value>सिस्टम घटक दिखाएँ</value>
+    <comment>Check box that also lists protected apps such as runtimes and drivers.</comment>
+  </data>
+  <data name="AppList_Error.Title" xml:space="preserve">
+    <value>इंस्टॉल किए गए ऐप नहीं पढ़े जा सके</value>
+    <comment>Title of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Error.Message" xml:space="preserve">
+    <value>ब्योरे के लिए लॉग देखें, फिर दोबारा कोशिश करें।</value>
+    <comment>Message of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Retry.Content" xml:space="preserve">
+    <value>दोबारा कोशिश करें</value>
+    <comment>Button that reloads the app list after an error.</comment>
+  </data>
+  <data name="AppList_ColumnName.Text" xml:space="preserve">
+    <value>नाम</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnVersion.Text" xml:space="preserve">
+    <value>संस्करण</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnSize.Text" xml:space="preserve">
+    <value>आकार</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnDate.Text" xml:space="preserve">
+    <value>इंस्टॉल किया गया</value>
+    <comment>Column header for the install date.</comment>
+  </data>
+  <data name="AppList_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>इंस्टॉल किए गए ऐप</value>
+    <comment>Accessible name of the app list.</comment>
+  </data>
+  <data name="AppList_Loading.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>इंस्टॉल किए गए ऐप लोड हो रहे हैं</value>
+    <comment>Accessible name of the loading indicator.</comment>
+  </data>
+  <data name="AppList_Empty.Text" xml:space="preserve">
+    <value>आपकी खोज से कोई ऐप मेल नहीं खाता।</value>
+    <comment>Shown when the list is empty.</comment>
+  </data>
+  <data name="Home_DropZone.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ड्रॉप क्षेत्र: अनइंस्टॉल करने के लिए ऐप को यहाँ खींचें</value>
+    <comment>Accessible name of the drop area.</comment>
+  </data>
+  <data name="Home_DropTitle.Text" xml:space="preserve">
+    <value>अनइंस्टॉल करने के लिए ऐप को यहाँ खींचें</value>
+    <comment>Main text of the drop area.</comment>
+  </data>
+  <data name="Home_DropHint.Text" xml:space="preserve">
+    <value>उसका प्रोग्राम, उसका शॉर्टकट या उसका इंस्टॉल फ़ोल्डर</value>
+    <comment>Hint below the main text of the drop area.</comment>
+  </data>
+  <data name="Home_Choose.Content" xml:space="preserve">
+    <value>कोई और चुनें</value>
+    <comment>Button that opens a file picker for a program or shortcut.</comment>
+  </data>
+  <data name="Match_FailedTitle" xml:space="preserve">
+    <value>कोई ऐप नहीं मिला</value>
+    <comment>Title shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_NoMatch" xml:space="preserve">
+    <value>यह किसी इंस्टॉल किए गए ऐप का हिस्सा नहीं है। ऐप का मुख्य प्रोग्राम, उसका शॉर्टकट या उसका इंस्टॉल फ़ोल्डर आज़माएँ, या इंस्टॉल किए गए ऐप ब्राउज़ करें।</value>
+    <comment>Shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_ShortcutNotResolved" xml:space="preserve">
+    <value>यह शॉर्टकट पढ़ा नहीं जा सकता या किसी प्रोग्राम की ओर इशारा नहीं करता।</value>
+    <comment>Shown when a dropped shortcut can't be resolved.</comment>
+  </data>
+  <data name="Match_Unsupported" xml:space="preserve">
+    <value>कोई प्रोग्राम (.exe), शॉर्टकट (.lnk) या फ़ोल्डर छोड़ें।</value>
+    <comment>Shown when the dropped item is not supported.</comment>
+  </data>
+  <data name="Match_ProtectedTitle" xml:space="preserve">
+    <value>सुरक्षित ऐप</value>
+    <comment>Title shown when the dropped item belongs to a protected app.</comment>
+  </data>
+  <data name="Match_Protected" xml:space="preserve">
+    <value>{0} सुरक्षित है। Unclutter सिस्टम घटकों, रनटाइम, ड्राइवर या सेटिंग में सुरक्षित किए गए ऐप नहीं हटाता।</value>
+    <comment>Shown when the dropped item belongs to a protected app. {0} is the app name.</comment>
+  </data>
+  <data name="Match_ErrorTitle" xml:space="preserve">
+    <value>कुछ गड़बड़ हो गई</value>
+    <comment>Title of an unexpected error.</comment>
+  </data>
+  <data name="Match_Error" xml:space="preserve">
+    <value>ऐप खोजने में विफल। ब्योरे के लिए लॉग देखें।</value>
+    <comment>Shown when matching fails unexpectedly.</comment>
+  </data>
+  <data name="Home_StopWaiting.Content" xml:space="preserve">
+    <value>इंतज़ार बंद करें</value>
+    <comment>Button that stops waiting for an app's uninstaller.</comment>
+  </data>
+  <data name="Home_UninstallProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>अनइंस्टॉल हो रहा है</value>
+    <comment>Accessible name of the progress ring while an uninstaller runs.</comment>
+  </data>
+  <data name="Uninstall_ConfirmTitle" xml:space="preserve">
+    <value>{0} अनइंस्टॉल करें?</value>
+    <comment>Title of the uninstall confirmation. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_ConfirmMessage" xml:space="preserve">
+    <value>Unclutter ऐप का अपना अनइंस्टॉलर शुरू करेगा। उसके चरणों का पालन करें; Unclutter उसके पूरा होने तक इंतज़ार करता है।</value>
+    <comment>Body of the uninstall confirmation.</comment>
+  </data>
+  <data name="Uninstall_ConfirmButton" xml:space="preserve">
+    <value>अनइंस्टॉल करें</value>
+    <comment>Confirms uninstalling.</comment>
+  </data>
+  <data name="Uninstall_CancelButton" xml:space="preserve">
+    <value>रद्द करें</value>
+    <comment>Closes the confirmation without uninstalling.</comment>
+  </data>
+  <data name="Uninstall_Running" xml:space="preserve">
+    <value>{0} के अनइंस्टॉलर के पूरा होने का इंतज़ार है…</value>
+    <comment>Shown while the uninstaller runs. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RemovedTitle" xml:space="preserve">
+    <value>अनइंस्टॉल हो गया</value>
+    <comment>Title when the app was removed.</comment>
+  </data>
+  <data name="Uninstall_Removed" xml:space="preserve">
+    <value>{0} अनइंस्टॉल हो गया।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NotRemovedTitle" xml:space="preserve">
+    <value>अब भी इंस्टॉल है</value>
+    <comment>Title when the app is still installed after its uninstaller ran.</comment>
+  </data>
+  <data name="Uninstall_NotRemoved" xml:space="preserve">
+    <value>अनइंस्टॉलर पूरा हो गया, लेकिन {0} अब भी इंस्टॉल है। हो सकता है इसे रद्द कर दिया गया हो।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_StoppedTitle" xml:space="preserve">
+    <value>इंतज़ार बंद किया गया</value>
+    <comment>Title when Unclutter stopped waiting for the uninstaller.</comment>
+  </data>
+  <data name="Uninstall_Stopped" xml:space="preserve">
+    <value>Unclutter ने {0} के अनइंस्टॉलर का इंतज़ार बंद कर दिया। हो सकता है वह अब भी चल रहा हो।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_TimedOut" xml:space="preserve">
+    <value>{0} का अनइंस्टॉलर समय पर पूरा नहीं हुआ। हो सकता है वह अब भी चल रहा हो।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_FailedTitle" xml:space="preserve">
+    <value>अनइंस्टॉल नहीं किया जा सका</value>
+    <comment>Title when the uninstaller could not run.</comment>
+  </data>
+  <data name="Uninstall_Failed" xml:space="preserve">
+    <value>{0} का अनइंस्टॉलर शुरू नहीं किया जा सका।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NoUninstaller" xml:space="preserve">
+    <value>{0} का कोई अनइंस्टॉलर नहीं है।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_DryRunTitle" xml:space="preserve">
+    <value>ट्रायल रन</value>
+    <comment>Title when nothing was run because of dry-run mode.</comment>
+  </data>
+  <data name="Uninstall_DryRun" xml:space="preserve">
+    <value>ट्रायल रन: {0} का अनइंस्टॉलर शुरू नहीं किया गया।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RestartRequired" xml:space="preserve">
+    <value>पूरा करने के लिए Windows रीस्टार्ट करें।</value>
+    <comment>Appended when the uninstaller asks for a restart.</comment>
+  </data>
+  <data name="Uninstall_Error" xml:space="preserve">
+    <value>अनइंस्टॉल करने में विफल। ब्योरे के लिए लॉग देखें।</value>
+    <comment>Shown when uninstalling fails unexpectedly.</comment>
+  </data>
+  <data name="Leftovers_Title" xml:space="preserve">
+    <value>{0} के बचे हुए अवशेष</value>
+    <comment>Title of the leftovers screen. {0} is the app name.</comment>
+  </data>
+  <data name="Leftovers_Hint" xml:space="preserve">
+    <value>देखें कि ऐप ने क्या छोड़ा है। उच्च विश्वसनीयता से मिले आइटम चुने हुए हैं।</value>
+    <comment>Hint above the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>बचे हुए अवशेष</value>
+    <comment>Accessible name of the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_Scanning.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>बचे हुए अवशेष खोजे जा रहे हैं</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Leftovers_ScanningText.Text" xml:space="preserve">
+    <value>बचे हुए अवशेष खोजे जा रहे हैं…</value>
+    <comment>Shown while scanning.</comment>
+  </data>
+  <data name="Leftovers_Empty.Text" xml:space="preserve">
+    <value>कुछ भी नहीं बचा।</value>
+    <comment>Shown when no leftovers were found.</comment>
+  </data>
+  <data name="Leftovers_Error.Title" xml:space="preserve">
+    <value>कुछ गड़बड़ हो गई</value>
+    <comment>Title of the scan error.</comment>
+  </data>
+  <data name="Leftovers_Error.Message" xml:space="preserve">
+    <value>बचे हुए अवशेष खोजने में विफल। ब्योरे के लिए लॉग देखें।</value>
+    <comment>Shown when scanning fails.</comment>
+  </data>
+  <data name="Leftovers_Done.Content" xml:space="preserve">
+    <value>हो गया</value>
+    <comment>Button that returns to the home screen.</comment>
+  </data>
+  <data name="Leftovers_GroupFiles" xml:space="preserve">
+    <value>फ़ोल्डर और फ़ाइलें</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupShortcuts" xml:space="preserve">
+    <value>शॉर्टकट</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupRegistry" xml:space="preserve">
+    <value>रजिस्ट्री</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceHigh" xml:space="preserve">
+    <value>उच्च</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceMedium" xml:space="preserve">
+    <value>मध्यम</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceLow" xml:space="preserve">
+    <value>कम</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ReasonInstallFolder" xml:space="preserve">
+    <value>ऐप का इंस्टॉल फ़ोल्डर</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterApp" xml:space="preserve">
+    <value>ऐप के नाम पर</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterAppVersion" xml:space="preserve">
+    <value>ऐप और संस्करण के नाम पर</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonPublisherFolder" xml:space="preserve">
+    <value>प्रकाशक का फ़ोल्डर; इस प्रकाशक का कोई और ऐप इंस्टॉल नहीं है</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonShortcutToApp" xml:space="preserve">
+    <value>ऐप का शॉर्टकट</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenShortcut" xml:space="preserve">
+    <value>ऐप के नाम का शॉर्टकट; उसका लक्ष्य अब मौजूद नहीं है</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonUninstallEntry" xml:space="preserve">
+    <value>ऐप की अनइंस्टॉल प्रविष्टि</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Processes_RunningTitle" xml:space="preserve">
+    <value>{0} चल रहा है</value>
+    <comment>Title when the app has running processes. {0} is the app name.</comment>
+  </data>
+  <data name="Processes_RunningMessage" xml:space="preserve">
+    <value>अनइंस्टॉल करने से पहले इसे बंद करें। पहले अपना काम सहेजें। इन प्रोग्राम से बंद होने को कहा जाएगा:</value>
+    <comment>Body of the running-app dialog; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_CloseButton" xml:space="preserve">
+    <value>ऐप बंद करें</value>
+    <comment>Asks the running programs to close.</comment>
+  </data>
+  <data name="Processes_StillRunningTitle" xml:space="preserve">
+    <value>कुछ प्रोग्राम अब भी चल रहे हैं</value>
+    <comment>Title when programs did not close.</comment>
+  </data>
+  <data name="Processes_ForceMessage" xml:space="preserve">
+    <value>ये प्रोग्राम बंद नहीं हुए। ज़बरदस्ती बंद करने से वे तुरंत समाप्त हो जाते हैं: उनमें बिना सहेजा काम खो जाएगा।</value>
+    <comment>Warning before force closing; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_ForceButton" xml:space="preserve">
+    <value>ज़बरदस्ती बंद करें</value>
+    <comment>Ends the programs at once.</comment>
+  </data>
+  <data name="Processes_CouldNotClose" xml:space="preserve">
+    <value>ये प्रोग्राम बंद नहीं किए जा सके, इसलिए ऐप अनइंस्टॉल नहीं हुआ। इन्हें बंद करें और दोबारा कोशिश करें।</value>
+    <comment>Shown when programs survive force closing; a list follows.</comment>
+  </data>
+  <data name="Processes_OkButton" xml:space="preserve">
+    <value>ठीक है</value>
+    <comment>Closes an information dialog.</comment>
+  </data>
+  <data name="Leftovers_Remove.Content" xml:space="preserve">
+    <value>चुने हुए हटाएँ</value>
+    <comment>Removes the selected leftovers.</comment>
+  </data>
+  <data name="Cleanup_ConfirmButton" xml:space="preserve">
+    <value>हटाएँ</value>
+    <comment>Confirms the cleanup.</comment>
+  </data>
+  <data name="Cleanup_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>बचे हुए अवशेष हटाए जा रहे हैं</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Cleanup_ProgressText.Text" xml:space="preserve">
+    <value>बचे हुए अवशेष हटाए जा रहे हैं…</value>
+    <comment>Shown while removing.</comment>
+  </data>
+  <data name="Cleanup_DoneTitle" xml:space="preserve">
+    <value>सफ़ाई हो गई</value>
+    <comment>Title after a successful cleanup.</comment>
+  </data>
+  <data name="Cleanup_PartlyDoneTitle" xml:space="preserve">
+    <value>आंशिक सफ़ाई हुई</value>
+    <comment>Title when some items could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailedTitle" xml:space="preserve">
+    <value>सफ़ाई विफल रही</value>
+    <comment>Title when the cleanup failed.</comment>
+  </data>
+  <data name="Cleanup_DryRunTitle" xml:space="preserve">
+    <value>ट्रायल रन</value>
+    <comment>Title after a dry run.</comment>
+  </data>
+  <data name="Cleanup_Error" xml:space="preserve">
+    <value>बचे हुए अवशेष हटाने में विफल। ब्योरे के लिए लॉग देखें।</value>
+    <comment>Shown when the cleanup fails unexpectedly.</comment>
+  </data>
+  <data name="Cleanup_OpenBackup.Content" xml:space="preserve">
+    <value>रजिस्ट्री बैकअप फ़ोल्डर खोलें</value>
+    <comment>Opens the folder with the .reg backups.</comment>
+  </data>
+  <data name="Cleanup_Failures.Title" xml:space="preserve">
+    <value>कुछ आइटम हटाए नहीं जा सके</value>
+    <comment>Title of the list of items that could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureInUse" xml:space="preserve">
+    <value>किसी दूसरे प्रोग्राम द्वारा उपयोग में</value>
+    <comment>Why an item could not be removed; followed by file names.</comment>
+  </data>
+  <data name="Cleanup_FailureAccessDenied" xml:space="preserve">
+    <value>पहुँच अस्वीकृत</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureBackupFailed" xml:space="preserve">
+    <value>बैकअप नहीं लिया जा सका, इसलिए रखा गया</value>
+    <comment>Why a registry key was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureProtected" xml:space="preserve">
+    <value>सुरक्षित; कभी नहीं हटाया जाता</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureOther" xml:space="preserve">
+    <value>हटाया नहीं जा सका</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>सेटिंग</value>
+    <comment>Accessible name of the settings button.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>सेटिंग</value>
+    <comment>Tooltip of the settings button.</comment>
+  </data>
+  <data name="Home_DryRun.Title" xml:space="preserve">
+    <value>ट्रायल रन चालू है</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Home_DryRun.Message" xml:space="preserve">
+    <value>अनइंस्टॉलर शुरू नहीं किए जाते और कुछ भी नहीं हटाया जाता। इसे सेटिंग में बंद करें।</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Settings_Title.Text" xml:space="preserve">
+    <value>सेटिंग</value>
+    <comment>Settings page title.</comment>
+  </data>
+  <data name="Settings_Appearance.Text" xml:space="preserve">
+    <value>दिखावट</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Theme.Text" xml:space="preserve">
+    <value>थीम</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_ThemeHint.Text" xml:space="preserve">
+    <value>हल्की, गहरी, या Windows जैसी</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>थीम</value>
+    <comment>Accessible name of the theme box.</comment>
+  </data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve">
+    <value>Windows की सेटिंग का उपयोग करें</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve">
+    <value>हल्की</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve">
+    <value>गहरी</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_Safety.Text" xml:space="preserve">
+    <value>सुरक्षा</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_DryRun.Text" xml:space="preserve">
+    <value>ट्रायल रन</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_DryRunHint.Text" xml:space="preserve">
+    <value>अनइंस्टॉलर शुरू किए बिना या कुछ हटाए बिना दिखाएँ कि क्या होगा।</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_DryRunSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ट्रायल रन</value>
+    <comment>Accessible name of the dry-run switch.</comment>
+  </data>
+  <data name="Settings_SafetyNote.Text" xml:space="preserve">
+    <value>आप यहाँ कुछ भी चुनें, सिस्टम घटक, रनटाइम, ड्राइवर और साझा सिस्टम फ़ोल्डर हटाने के लिए कभी नहीं सुझाए जाते, और आपकी पुष्टि के बिना कुछ भी नहीं हटाया जाता।</value>
+    <comment>Explains the fixed safety rules.</comment>
+  </data>
+  <data name="Settings_Files.Text" xml:space="preserve">
+    <value>लॉग और बैकअप</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_OpenLogs.Content" xml:space="preserve">
+    <value>लॉग फ़ोल्डर खोलें</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_OpenBackups.Content" xml:space="preserve">
+    <value>रजिस्ट्री बैकअप फ़ोल्डर खोलें</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_About.Text" xml:space="preserve">
+    <value>इसके बारे में</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Version.Text" xml:space="preserve">
+    <value>संस्करण</value>
+    <comment>Label before the version number.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFiles" xml:space="preserve">
+    <value>फ़ाइलें और फ़ोल्डर रीसायकल बिन में भेजे जाते हैं।</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFilesDeleted" xml:space="preserve">
+    <value>फ़ाइलें और फ़ोल्डर हमेशा के लिए हटा दिए जाते हैं और वापस नहीं लाए जा सकते, क्योंकि सेटिंग में रीसायकल बिन बंद है।</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeys" xml:space="preserve">
+    <value>रजिस्ट्री कुंजियाँ हटाने से पहले .reg फ़ाइलों के रूप में बैकअप ली जाती हैं।</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeysNoBackup" xml:space="preserve">
+    <value>रजिस्ट्री कुंजियाँ बिना बैकअप के हटाई जाती हैं, क्योंकि सेटिंग में रजिस्ट्री बैकअप बंद है।</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_RestoreFiles" xml:space="preserve">
+    <value>फ़ाइलें और फ़ोल्डर रीसायकल बिन से वापस लाए जा सकते हैं।</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_FilesDeleted" xml:space="preserve">
+    <value>फ़ाइलें और फ़ोल्डर हमेशा के लिए हटा दिए गए।</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_RestoreKeys" xml:space="preserve">
+    <value>रजिस्ट्री कुंजियाँ उनके बैकअप से वापस लाई जा सकती हैं।</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_KeysNotBackedUp" xml:space="preserve">
+    <value>रजिस्ट्री कुंजियों का बैकअप नहीं लिया गया।</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Settings_RecycleBin.Text" xml:space="preserve">
+    <value>हटाई गई फ़ाइलें रीसायकल बिन में भेजें</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_RecycleBinHint.Text" xml:space="preserve">
+    <value>आपके हटाए फ़ाइलें और फ़ोल्डर रीसायकल बिन से वापस लाए जा सकते हैं।</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_RecycleBinSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>हटाई गई फ़ाइलें रीसायकल बिन में भेजें</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Title" xml:space="preserve">
+    <value>हटाई गई फ़ाइलें हमेशा के लिए मिटा दी जाती हैं</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Message" xml:space="preserve">
+    <value>आपके हटाए फ़ाइलें और फ़ोल्डर वापस नहीं लाए जा सकते।</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmTitle" xml:space="preserve">
+    <value>फ़ाइलें हमेशा के लिए मिटाएँ?</value>
+    <comment>Title of the warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmMessage" xml:space="preserve">
+    <value>आपके हटाए फ़ाइलें और फ़ोल्डर रीसायकल बिन में जाने के बजाय हमेशा के लिए मिटा दिए जाएँगे। आप उन्हें वापस नहीं ला पाएँगे।</value>
+    <comment>Warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_Backup.Text" xml:space="preserve">
+    <value>हटाने से पहले रजिस्ट्री कुंजियों का बैकअप लें</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_BackupHint.Text" xml:space="preserve">
+    <value>हर कुंजी पहले .reg फ़ाइल के रूप में सहेजी जाती है, ताकि उसे वापस लाया जा सके।</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_BackupSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>हटाने से पहले रजिस्ट्री कुंजियों का बैकअप लें</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_BackupOff.Title" xml:space="preserve">
+    <value>रजिस्ट्री कुंजियाँ बिना बैकअप के हटाई जाती हैं</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupOff.Message" xml:space="preserve">
+    <value>आपकी हटाई रजिस्ट्री कुंजियाँ वापस नहीं लाई जा सकतीं।</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupConfirmTitle" xml:space="preserve">
+    <value>रजिस्ट्री कुंजियाँ बिना बैकअप के हटाएँ?</value>
+    <comment>Title of the warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_BackupConfirmMessage" xml:space="preserve">
+    <value>आपकी हटाई रजिस्ट्री कुंजियाँ पहले .reg फ़ाइलों के रूप में नहीं सहेजी जाएँगी। आप उन्हें वापस नहीं ला पाएँगे।</value>
+    <comment>Warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_TurnOffButton" xml:space="preserve">
+    <value>बंद करें</value>
+    <comment>Button that confirms turning off a safety setting.</comment>
+  </data>
+  <data name="Settings_KeepOnButton" xml:space="preserve">
+    <value>चालू रखें</value>
+    <comment>Button that keeps a safety setting on.</comment>
+  </data>
+  <data name="Settings_Protected.Text" xml:space="preserve">
+    <value>सुरक्षित ऐप</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_ProtectedHint.Text" xml:space="preserve">
+    <value>Unclutter ऐसे किसी ऐप को कभी अनइंस्टॉल नहीं करता जिसके नाम में इनमें से कोई नाम हो। सिस्टम घटक, Microsoft रनटाइम, Windows के हिस्से और ड्राइवर हमेशा सुरक्षित रहते हैं और यहाँ सूचीबद्ध नहीं होते।</value>
+    <comment>Explains the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.PlaceholderText" xml:space="preserve">
+    <value>ऐप का नाम, जैसे उसका कोई हिस्सा</value>
+    <comment>Placeholder of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>सुरक्षित करने के लिए ऐप का नाम</value>
+    <comment>Accessible name of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedAdd.Content" xml:space="preserve">
+    <value>सुरक्षित करें</value>
+    <comment>Button that adds a protected app.</comment>
+  </data>
+  <data name="Settings_ProtectedEmpty.Text" xml:space="preserve">
+    <value>आपने अभी तक कोई ऐप सुरक्षित नहीं किया है।</value>
+    <comment>Shown when the protected apps list is empty.</comment>
+  </data>
+  <data name="Settings_ProtectedList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>सुरक्षित ऐप</value>
+    <comment>Accessible name of the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedRemove" xml:space="preserve">
+    <value>{0} को सुरक्षित रखना बंद करें</value>
+    <comment>Accessible name and tooltip of the remove button. {0} is the name.</comment>
+  </data>
+  <data name="Cleanup_FailureList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>जो आइटम हटाए नहीं जा सके</value>
+    <comment>Accessible name of the list of failed items.</comment>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>कुछ गड़बड़ हो गई</value>
+    <comment>Title of the dialog shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Unclutter को एक अप्रत्याशित समस्या मिली। ब्योरा लॉग में सहेजा गया है। आप ऐप का उपयोग जारी रख सकते हैं; कुछ गलत लगे तो उसे रीस्टार्ट करें।</value>
+    <comment>Shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_OpenLogs" xml:space="preserve">
+    <value>लॉग फ़ोल्डर खोलें</value>
+    <comment>Button in the error dialog.</comment>
+  </data>
+  <data name="Error_Continue" xml:space="preserve">
+    <value>जारी रखें</value>
+    <comment>Button that closes the error dialog.</comment>
+  </data>
+  <data name="AppList_Count_One" xml:space="preserve">
+    <value>{0} ऐप</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Count_Other" xml:space="preserve">
+    <value>{0} ऐप</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="Leftovers_Selection_One" xml:space="preserve">
+    <value>{1} में से {0} चुने गए · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Leftovers_Selection_Other" xml:space="preserve">
+    <value>{1} में से {0} चुने गए · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_One" xml:space="preserve">
+    <value>{0} आइटम हटाएँ?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_Other" xml:space="preserve">
+    <value>{0} आइटम हटाएँ?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_Done_One" xml:space="preserve">
+    <value>{0} आइटम हटाया गया · {1}।</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_Done_Other" xml:space="preserve">
+    <value>{0} आइटम हटाए गए · {1}।</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_DryRun_One" xml:space="preserve">
+    <value>ट्रायल रन: {0} आइटम हटाया जाता। कुछ भी नहीं बदला गया।</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Cleanup_DryRun_Other" xml:space="preserve">
+    <value>ट्रायल रन: {0} आइटम हटाए जाते। कुछ भी नहीं बदला गया।</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Settings_Language.Text" xml:space="preserve">
+    <value>भाषा</value>
+    <comment>Settings row title.</comment>
+  </data>
+  <data name="Settings_LanguageHint.Text" xml:space="preserve">
+    <value>Unclutter की भाषा</value>
+    <comment>Settings row description.</comment>
+  </data>
+  <data name="Settings_LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>भाषा</value>
+    <comment>Accessible name of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageSystem" xml:space="preserve">
+    <value>Windows की सेटिंग का उपयोग करें</value>
+    <comment>First item of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Title" xml:space="preserve">
+    <value>भाषा बदलने के लिए रीस्टार्ट करें</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Message" xml:space="preserve">
+    <value>Unclutter के रीस्टार्ट होने के बाद नई भाषा इस्तेमाल होगी।</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_RestartButton.Content" xml:space="preserve">
+    <value>अभी रीस्टार्ट करें</value>
+    <comment>Button that restarts the app.</comment>
+  </data>
+  <data name="AppList_Kind.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ऐप का प्रकार</value>
+    <comment>Accessible name of the app type filter.</comment>
+  </data>
+  <data name="AppList_KindAll.Content" xml:space="preserve">
+    <value>सभी ऐप</value>
+    <comment>App type filter: every app.</comment>
+  </data>
+  <data name="AppList_KindDesktop.Content" xml:space="preserve">
+    <value>डेस्कटॉप ऐप</value>
+    <comment>App type filter: classic desktop apps.</comment>
+  </data>
+  <data name="AppList_KindStore.Content" xml:space="preserve">
+    <value>Store ऐप</value>
+    <comment>App type filter: Microsoft Store and other app packages.</comment>
+  </data>
+  <data name="Uninstall_ConfirmPackageMessage" xml:space="preserve">
+    <value>Windows आपके खाते के लिए ऐप और उसका डेटा हटा देगा। फिर Unclutter बचे हुए अवशेष खोजता है।</value>
+    <comment>Confirmation text before Windows removes an app package.</comment>
+  </data>
+  <data name="Uninstall_RunningPackage" xml:space="preserve">
+    <value>{0} हटाया जा रहा है…</value>
+    <comment>Shown while Windows removes an app package; {0} is the app.</comment>
+  </data>
+  <data name="Uninstall_DryRunPackage" xml:space="preserve">
+    <value>ट्रायल रन: {0} नहीं हटाया गया।</value>
+    <comment>{0} is the app.</comment>
+  </data>
+  <data name="Uninstall_PackageFailed" xml:space="preserve">
+    <value>Windows {0} को हटा नहीं सका।</value>
+    <comment>{0} is the app; the reason from Windows follows.</comment>
+  </data>
+  <data name="Leftovers_ReasonPackageData" xml:space="preserve">
+    <value>ऐप का डेटा फ़ोल्डर</value>
+    <comment>Why a folder was found: the data folder of a removed app package.</comment>
+  </data>
+  <data name="AppList_SelectMode.Content" xml:space="preserve">
+    <value>ऐप चुनें</value>
+    <comment>Toggle button that lets the user check several apps to uninstall at once.</comment>
+  </data>
+  <data name="AppList_UninstallChecked.Content" xml:space="preserve">
+    <value>चुने हुए अनइंस्टॉल करें</value>
+    <comment>Button that uninstalls every checked app.</comment>
+  </data>
+  <data name="AppList_Checked_One" xml:space="preserve">
+    <value>{0} ऐप चुना गया</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Checked_Other" xml:space="preserve">
+    <value>{0} ऐप चुने गए</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_One" xml:space="preserve">
+    <value>{0} ऐप अनइंस्टॉल करें?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_Other" xml:space="preserve">
+    <value>{0} ऐप अनइंस्टॉल करें?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmMessage" xml:space="preserve">
+    <value>उनके अनइंस्टॉलर एक के बाद एक चलते हैं, और कुछ आपसे सवाल पूछ सकते हैं। फिर Unclutter खोजता है कि उन्होंने क्या छोड़ा।</value>
+    <comment>Confirmation text before several apps are uninstalled; the app names follow.</comment>
+  </data>
+  <data name="Batch_Title.Text" xml:space="preserve">
+    <value>ऐप अनइंस्टॉल हो रहे हैं</value>
+    <comment>Title of the page that uninstalls several apps.</comment>
+  </data>
+  <data name="Batch_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>अनइंस्टॉल करने वाले ऐप</value>
+    <comment>Accessible name of the list of apps being uninstalled.</comment>
+  </data>
+  <data name="Batch_Progress" xml:space="preserve">
+    <value>{1} में से ऐप {0} अनइंस्टॉल हो रहा है…</value>
+    <comment>{0} is the position of the current app, {1} the number of apps.</comment>
+  </data>
+  <data name="Batch_Summary" xml:space="preserve">
+    <value>हटाए गए: {0}. नहीं हटाए गए: {1}.</value>
+    <comment>Shown when the batch is finished; {0} and {1} are numbers of apps.</comment>
+  </data>
+  <data name="Batch_Stop.Content" xml:space="preserve">
+    <value>रोकें</value>
+    <comment>Stops waiting for the current uninstaller and skips the apps not started yet.</comment>
+  </data>
+  <data name="Batch_Review.Content" xml:space="preserve">
+    <value>बचे हुए अवशेष देखें</value>
+    <comment>Opens the combined list of what the removed apps left behind.</comment>
+  </data>
+  <data name="Batch_StatusWaiting" xml:space="preserve">
+    <value>प्रतीक्षा में</value>
+    <comment>Status of an app that has not been uninstalled yet.</comment>
+  </data>
+  <data name="Batch_StatusRunning" xml:space="preserve">
+    <value>अनइंस्टॉल हो रहा है…</value>
+    <comment>Status of the app being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusRemoved" xml:space="preserve">
+    <value>हटाया गया</value>
+    <comment>Status of an app that was uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusNotRemoved" xml:space="preserve">
+    <value>अब भी इंस्टॉल है। हो सकता है अनइंस्टॉलर रद्द हो गया हो।</value>
+    <comment>Status of an app whose uninstaller finished without removing it.</comment>
+  </data>
+  <data name="Batch_StatusCancelled" xml:space="preserve">
+    <value>इंतज़ार बंद किया गया। हो सकता है अनइंस्टॉलर अब भी चल रहा हो।</value>
+    <comment>Status after the user stopped the batch while this app was being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusTimedOut" xml:space="preserve">
+    <value>अनइंस्टॉलर समय पर पूरा नहीं हुआ। हो सकता है वह अब भी चल रहा हो।</value>
+    <comment>Status of an app whose uninstaller took too long.</comment>
+  </data>
+  <data name="Batch_StatusFailed" xml:space="preserve">
+    <value>अनइंस्टॉल नहीं किया जा सका।</value>
+    <comment>Status of an app that could not be uninstalled; a reason from Windows may follow.</comment>
+  </data>
+  <data name="Batch_StatusNoUninstaller" xml:space="preserve">
+    <value>कोई अनइंस्टॉलर नहीं मिला।</value>
+    <comment>Status of an app that has no uninstaller.</comment>
+  </data>
+  <data name="Batch_StatusDryRun" xml:space="preserve">
+    <value>ट्रायल रन: नहीं हटाया गया।</value>
+    <comment>Status of an app in dry-run mode.</comment>
+  </data>
+  <data name="Batch_StatusProtected" xml:space="preserve">
+    <value>सुरक्षित है, इसलिए अनइंस्टॉल नहीं किया गया।</value>
+    <comment>Status of a protected app.</comment>
+  </data>
+  <data name="Batch_StatusSkipped" xml:space="preserve">
+    <value>छोड़ दिया गया।</value>
+    <comment>Status of an app that was not started: the batch was stopped or the app was not closed.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_One" xml:space="preserve">
+    <value>{0} ऐप के बचे हुए अवशेष</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_Other" xml:space="preserve">
+    <value>{0} ऐप के बचे हुए अवशेष</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Settings_Quiet.Text" xml:space="preserve">
+    <value>शांत अनइंस्टॉल</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_QuietHint.Text" xml:space="preserve">
+    <value>जब Unclutter को तरीका पता हो, तब अनइंस्टॉलर की अपनी विंडो के बिना अनइंस्टॉल करें। अगर शांत अनइंस्टॉल से ऐप नहीं हटता, तो आप अनइंस्टॉलर की विंडो के साथ दोबारा कोशिश कर सकते हैं।</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_QuietSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>शांत अनइंस्टॉल</value>
+    <comment>Accessible name of the quiet uninstall switch.</comment>
+  </data>
+  <data name="Uninstall_ConfirmQuietMessage" xml:space="preserve">
+    <value>Unclutter ऐप को अनइंस्टॉलर की अपनी विंडो के बिना चुपचाप अनइंस्टॉल करेगा, फिर बचे हुए अवशेष खोजेगा।</value>
+    <comment>Confirmation text when the uninstaller will run quietly.</comment>
+  </data>
+  <data name="Uninstall_RunningQuiet" xml:space="preserve">
+    <value>{0} को चुपचाप अनइंस्टॉल किया जा रहा है…</value>
+    <comment>Shown while an uninstaller runs quietly; {0} is the app.</comment>
+  </data>
+  <data name="Home_Orphans.Content" xml:space="preserve">
+    <value>बचे अवशेष खोजें</value>
+    <comment>Button that looks for what apps that are no longer installed left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansTitle" xml:space="preserve">
+    <value>हटाए गए ऐप के बचे हुए अवशेष</value>
+    <comment>Title of the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansHint" xml:space="preserve">
+    <value>ये आइटम किसी इंस्टॉल किए गए ऐप के नहीं हैं। कुछ भी चुना हुआ नहीं है: केवल वही चुनें जिसके बारे में आपको यकीन है कि अब ज़रूरत नहीं।</value>
+    <comment>Hint above the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_ReasonMissingTarget" xml:space="preserve">
+    <value>ऐसा शॉर्टकट जिसका लक्ष्य अब मौजूद नहीं</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyFolder" xml:space="preserve">
+    <value>ख़ाली फ़ोल्डर जिसे कोई इंस्टॉल किया गया ऐप उपयोग नहीं करता</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyKey" xml:space="preserve">
+    <value>ख़ाली रजिस्ट्री कुंजी जिसे कोई इंस्टॉल किया गया ऐप उपयोग नहीं करता</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNoOwner" xml:space="preserve">
+    <value>कोई इंस्टॉल किया गया ऐप इस फ़ोल्डर का उपयोग नहीं करता, और इसमें कोई प्रोग्राम नहीं है</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenUninstallEntry" xml:space="preserve">
+    <value>ऐसी अनइंस्टॉल प्रविष्टि जिसका अनइंस्टॉलर और फ़ोल्डर मौजूद नहीं</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonOrphanedPackageData" xml:space="preserve">
+    <value>ऐसे ऐप पैकेज का डेटा जो अब इंस्टॉल नहीं है</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Uninstall_RetryTitle" xml:space="preserve">
+    <value>{0} अब भी इंस्टॉल है</value>
+    <comment>Title when a quiet uninstall did not remove the app. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryMessage" xml:space="preserve">
+    <value>शांत अनइंस्टॉल से {0} नहीं हटा। क्या आप उसका अनइंस्टॉलर विंडो के साथ दोबारा चलाना चाहते हैं, ताकि आप उसके सवाल देख और उनके जवाब दे सकें?</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryButton" xml:space="preserve">
+    <value>अनइंस्टॉलर की विंडो के साथ कोशिश करें</value>
+    <comment>Button that runs the uninstaller again with its window.</comment>
+  </data>
+  <data name="Uninstall_ElevationDeclined" xml:space="preserve">
+    <value>{0} अनइंस्टॉल नहीं हुआ, क्योंकि व्यवस्थापक की अनुमति नहीं दी गई।</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Batch_StatusElevationDeclined" xml:space="preserve">
+    <value>नहीं हटाया गया: व्यवस्थापक की अनुमति नहीं दी गई।</value>
+    <comment>Status of an app in a batch uninstall.</comment>
+  </data>
+  <data name="Cleanup_FailureElevationDeclined" xml:space="preserve">
+    <value>व्यवस्थापक की अनुमति नहीं दी गई</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="AppDetails_Panel.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ऐप का ब्योरा</value>
+    <comment>Accessible name of the side panel that shows an app's details.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>बंद करें</value>
+    <comment>Accessible name of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>बंद करें</value>
+    <comment>Tooltip of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Hint.Text" xml:space="preserve">
+    <value>इस PC पर इस ऐप के लिए Unclutter को यह मिला है। अनइंस्टॉल के बाद आप चुनते हैं कि क्या हटाना है।</value>
+    <comment>Explains the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Empty.Text" xml:space="preserve">
+    <value>इस ऐप के लिए कुछ नहीं मिला।</value>
+    <comment>Shown when nothing was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Uninstall.Content" xml:space="preserve">
+    <value>अनइंस्टॉल करें</value>
+    <comment>Button in the side panel that uninstalls the app.</comment>
+  </data>
+  <data name="AppDetails_Cancel.Content" xml:space="preserve">
+    <value>रद्द करें</value>
+    <comment>Button in the side panel that closes it without uninstalling.</comment>
+  </data>
+  <data name="AppDetails_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>इस ऐप की फ़ाइलें और प्रविष्टियाँ</value>
+    <comment>Accessible name of the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Total_One" xml:space="preserve">
+    <value>{0} आइटम · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_Total_Other" xml:space="preserve">
+    <value>{0} आइटम · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_GroupApp" xml:space="preserve">
+    <value>ऐप</value>
+    <comment>Group header in the app details panel for the app itself.</comment>
+  </data>
+  <data name="AppDetails_AppSize" xml:space="preserve">
+    <value>इंस्टॉलर द्वारा बताया गया आकार</value>
+    <comment>Explains that the size shown for the app comes from its installer.</comment>
+  </data>
+  <data name="Onboarding_Progress" xml:space="preserve">
+    <value>चरण {0} / {1}</value>
+    <comment>Step counter of the first-run tour; {0} is the current step, {1} the number of steps.</comment>
+  </data>
+  <data name="Onboarding_Skip.Content" xml:space="preserve">
+    <value>छोड़ें</value>
+    <comment>Button that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Next" xml:space="preserve">
+    <value>आगे</value>
+    <comment>Button that shows the next step of the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Done" xml:space="preserve">
+    <value>पूरा हुआ</value>
+    <comment>Button on the last step that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_List_Title" xml:space="preserve">
+    <value>आपके इंस्टॉल किए गए ऐप</value>
+    <comment>Text of the first-run tour: list title.</comment>
+  </data>
+  <data name="Onboarding_List_Body" xml:space="preserve">
+    <value>इस पीसी पर इंस्टॉल की गई हर चीज़ यहाँ सूचीबद्ध है। किसी ऐप पर क्लिक करके देखें कि उसने आपके पीसी पर क्या रखा है, और साइड पैनल से उसे अनइंस्टॉल करें।</value>
+    <comment>Text of the first-run tour: list body.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Title" xml:space="preserve">
+    <value>ऐप खोजने के अन्य तरीके</value>
+    <comment>Text of the first-run tour: buttons title.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Body" xml:space="preserve">
+    <value>किसी प्रोग्राम, शॉर्टकट या इंस्टॉल फ़ोल्डर को विंडो पर खींचें, या उसे ब्राउज़ करें। आप उन ऐप्स के बचे हुए अवशेष भी खोज सकते हैं जिन्हें आप पहले हटा चुके हैं।</value>
+    <comment>Text of the first-run tour: buttons body.</comment>
+  </data>
+  <data name="Onboarding_Safety_Title" xml:space="preserve">
+    <value>डिफ़ॉल्ट रूप से सुरक्षित</value>
+    <comment>Text of the first-run tour: safety title.</comment>
+  </data>
+  <data name="Onboarding_Safety_Body" xml:space="preserve">
+    <value>आपकी पुष्टि के बिना कुछ भी नहीं हटाया जाता, और हटाई गई फ़ाइलें रीसायकल बिन में जाती हैं। आप इसे और बहुत कुछ सेटिंग में बदल सकते हैं।</value>
+    <comment>Text of the first-run tour: safety body.</comment>
+  </data>
+  <data name="Update_Bar.Title" xml:space="preserve">
+    <value>अपडेट उपलब्ध है</value>
+    <comment>Title of the bar shown when a newer version is available.</comment>
+  </data>
+  <data name="Update_Available" xml:space="preserve">
+    <value>Unclutter {0} उपलब्ध है। आपके पास {1} है।</value>
+    <comment>Update bar text and Settings status. {0} is the new version, {1} the running one.</comment>
+  </data>
+  <data name="Update_Install.Content" xml:space="preserve">
+    <value>डाउनलोड और इंस्टॉल करें</value>
+    <comment>Button in the update bar; downloads and starts the installer.</comment>
+  </data>
+  <data name="Update_ReleasePage.Content" xml:space="preserve">
+    <value>नया क्या है देखें</value>
+    <comment>Link in the update bar to the release page on GitHub.</comment>
+  </data>
+  <data name="Update_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>अपडेट डाउनलोड हो रहा है</value>
+    <comment>Accessible name of the download progress bar.</comment>
+  </data>
+  <data name="Update_Downloading" xml:space="preserve">
+    <value>Unclutter {0} डाउनलोड हो रहा है…</value>
+    <comment>Update bar text while downloading. {0} is the new version.</comment>
+  </data>
+  <data name="Update_InstallFailed" xml:space="preserve">
+    <value>अपडेट डाउनलोड या शुरू नहीं किया जा सका। बाद में फिर से कोशिश करें, या रिलीज़ पेज से डाउनलोड करें।</value>
+    <comment>Update bar text when the download or installer failed.</comment>
+  </data>
+  <data name="Update_Checking" xml:space="preserve">
+    <value>अपडेट की जाँच हो रही है…</value>
+    <comment>Settings status while checking for updates.</comment>
+  </data>
+  <data name="Update_UpToDate" xml:space="preserve">
+    <value>Unclutter अप टू डेट है।</value>
+    <comment>Settings status when no newer version exists.</comment>
+  </data>
+  <data name="Update_CheckFailed" xml:space="preserve">
+    <value>अपडेट की जाँच नहीं हो सकी। अपना इंटरनेट कनेक्शन जाँचें और फिर से कोशिश करें।</value>
+    <comment>Settings status when the update check failed.</comment>
+  </data>
+  <data name="Settings_Updates.Text" xml:space="preserve">
+    <value>अपडेट की जाँच करें</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_UpdatesHint.Text" xml:space="preserve">
+    <value>शुरू होने पर, Unclutter GitHub से पूछता है कि क्या कोई नया संस्करण है। जब तक आप न चुनें, कुछ भी डाउनलोड या इंस्टॉल नहीं होता।</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_UpdatesSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>अपडेट की जाँच करें</value>
+    <comment>Accessible name of the update check switch.</comment>
+  </data>
+  <data name="Settings_CheckNow.Content" xml:space="preserve">
+    <value>अभी जाँचें</value>
+    <comment>Button.</comment>
+  </data>
+</root>

@@ -1,0 +1,1114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Application name shown in the window title and taskbar.</comment>
+  </data>
+  <data name="AppTitleBar.Title" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Text in the custom title bar.</comment>
+  </data>
+  <data name="AppTitleBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Accessible name of the custom title bar.</comment>
+  </data>
+  <data name="AppList_Title.Text" xml:space="preserve">
+    <value>Asennetut sovellukset</value>
+    <comment>Heading of the installed apps list.</comment>
+  </data>
+  <data name="AppList_Search.PlaceholderText" xml:space="preserve">
+    <value>Haku</value>
+    <comment>Placeholder of the search box.</comment>
+  </data>
+  <data name="AppList_Search.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Hae sovelluksia</value>
+    <comment>Accessible name of the search box.</comment>
+  </data>
+  <data name="AppList_Sort.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Lajitteluperuste</value>
+    <comment>Accessible name of the sort menu.</comment>
+  </data>
+  <data name="AppList_Sort.PlaceholderText" xml:space="preserve">
+    <value>Lajitteluperuste</value>
+    <comment>Placeholder of the sort menu.</comment>
+  </data>
+  <data name="AppList_SortName.Content" xml:space="preserve">
+    <value>Nimi</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortSize.Content" xml:space="preserve">
+    <value>Koko</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortDate.Content" xml:space="preserve">
+    <value>Asennuspäivä</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_ShowProtected.Content" xml:space="preserve">
+    <value>Näytä järjestelmän osat</value>
+    <comment>Check box that also lists protected apps such as runtimes and drivers.</comment>
+  </data>
+  <data name="AppList_Error.Title" xml:space="preserve">
+    <value>Asennettuja sovelluksia ei voitu lukea</value>
+    <comment>Title of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Error.Message" xml:space="preserve">
+    <value>Katso lisätiedot lokista ja yritä sitten uudelleen.</value>
+    <comment>Message of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Retry.Content" xml:space="preserve">
+    <value>Yritä uudelleen</value>
+    <comment>Button that reloads the app list after an error.</comment>
+  </data>
+  <data name="AppList_ColumnName.Text" xml:space="preserve">
+    <value>Nimi</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnVersion.Text" xml:space="preserve">
+    <value>Versio</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnSize.Text" xml:space="preserve">
+    <value>Koko</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnDate.Text" xml:space="preserve">
+    <value>Asennettu</value>
+    <comment>Column header for the install date.</comment>
+  </data>
+  <data name="AppList_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Asennetut sovellukset</value>
+    <comment>Accessible name of the app list.</comment>
+  </data>
+  <data name="AppList_Loading.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ladataan asennettuja sovelluksia</value>
+    <comment>Accessible name of the loading indicator.</comment>
+  </data>
+  <data name="AppList_Empty.Text" xml:space="preserve">
+    <value>Mikään sovellus ei vastaa hakua.</value>
+    <comment>Shown when the list is empty.</comment>
+  </data>
+  <data name="Home_DropZone.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Pudotusalue: vedä sovellus tähän poistaaksesi sen</value>
+    <comment>Accessible name of the drop area.</comment>
+  </data>
+  <data name="Home_DropTitle.Text" xml:space="preserve">
+    <value>Vedä sovellus tähän poistaaksesi sen</value>
+    <comment>Main text of the drop area.</comment>
+  </data>
+  <data name="Home_DropHint.Text" xml:space="preserve">
+    <value>Sen ohjelma, sen pikakuvake tai sen asennuskansio</value>
+    <comment>Hint below the main text of the drop area.</comment>
+  </data>
+  <data name="Home_Choose.Content" xml:space="preserve">
+    <value>Valitse muu</value>
+    <comment>Button that opens a file picker for a program or shortcut.</comment>
+  </data>
+  <data name="Match_FailedTitle" xml:space="preserve">
+    <value>Sovellusta ei löytynyt</value>
+    <comment>Title shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_NoMatch" xml:space="preserve">
+    <value>Tämä ei kuulu mihinkään asennettuun sovellukseen. Kokeile sovelluksen pääohjelmaa, sen pikakuvaketta tai asennuskansiota, tai selaa asennettuja sovelluksia.</value>
+    <comment>Shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_ShortcutNotResolved" xml:space="preserve">
+    <value>Tätä pikakuvaketta ei voi lukea, tai se ei osoita ohjelmaan.</value>
+    <comment>Shown when a dropped shortcut can't be resolved.</comment>
+  </data>
+  <data name="Match_Unsupported" xml:space="preserve">
+    <value>Pudota ohjelma (.exe), pikakuvake (.lnk) tai kansio.</value>
+    <comment>Shown when the dropped item is not supported.</comment>
+  </data>
+  <data name="Match_ProtectedTitle" xml:space="preserve">
+    <value>Suojattu sovellus</value>
+    <comment>Title shown when the dropped item belongs to a protected app.</comment>
+  </data>
+  <data name="Match_Protected" xml:space="preserve">
+    <value>{0} on suojattu. Unclutter ei poista järjestelmän osia, ajonaikaisia komponentteja, ohjaimia eikä Asetuksissa suojaamiasi sovelluksia.</value>
+    <comment>Shown when the dropped item belongs to a protected app. {0} is the app name.</comment>
+  </data>
+  <data name="Match_ErrorTitle" xml:space="preserve">
+    <value>Jokin meni pieleen</value>
+    <comment>Title of an unexpected error.</comment>
+  </data>
+  <data name="Match_Error" xml:space="preserve">
+    <value>Sovelluksen etsiminen epäonnistui. Katso lisätiedot lokista.</value>
+    <comment>Shown when matching fails unexpectedly.</comment>
+  </data>
+  <data name="Home_StopWaiting.Content" xml:space="preserve">
+    <value>Lopeta odottaminen</value>
+    <comment>Button that stops waiting for an app's uninstaller.</comment>
+  </data>
+  <data name="Home_UninstallProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Poistetaan asennusta</value>
+    <comment>Accessible name of the progress ring while an uninstaller runs.</comment>
+  </data>
+  <data name="Uninstall_ConfirmTitle" xml:space="preserve">
+    <value>Poistetaanko sovelluksen {0} asennus?</value>
+    <comment>Title of the uninstall confirmation. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_ConfirmMessage" xml:space="preserve">
+    <value>Unclutter käynnistää sovelluksen oman asennuksenpoisto-ohjelman. Seuraa sen vaiheita; Unclutter odottaa, kunnes se on valmis.</value>
+    <comment>Body of the uninstall confirmation.</comment>
+  </data>
+  <data name="Uninstall_ConfirmButton" xml:space="preserve">
+    <value>Poista asennus</value>
+    <comment>Confirms uninstalling.</comment>
+  </data>
+  <data name="Uninstall_CancelButton" xml:space="preserve">
+    <value>Peruuta</value>
+    <comment>Closes the confirmation without uninstalling.</comment>
+  </data>
+  <data name="Uninstall_Running" xml:space="preserve">
+    <value>Odotetaan, että sovelluksen {0} asennuksenpoisto-ohjelma valmistuu…</value>
+    <comment>Shown while the uninstaller runs. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RemovedTitle" xml:space="preserve">
+    <value>Asennus poistettu</value>
+    <comment>Title when the app was removed.</comment>
+  </data>
+  <data name="Uninstall_Removed" xml:space="preserve">
+    <value>Sovelluksen {0} asennus poistettiin.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NotRemovedTitle" xml:space="preserve">
+    <value>Edelleen asennettuna</value>
+    <comment>Title when the app is still installed after its uninstaller ran.</comment>
+  </data>
+  <data name="Uninstall_NotRemoved" xml:space="preserve">
+    <value>Asennuksenpoisto-ohjelma valmistui, mutta {0} on edelleen asennettuna. Se on saatettu peruuttaa.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_StoppedTitle" xml:space="preserve">
+    <value>Odottaminen lopetettu</value>
+    <comment>Title when Unclutter stopped waiting for the uninstaller.</comment>
+  </data>
+  <data name="Uninstall_Stopped" xml:space="preserve">
+    <value>Unclutter lopetti sovelluksen {0} asennuksenpoisto-ohjelman odottamisen. Se voi olla vielä käynnissä.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_TimedOut" xml:space="preserve">
+    <value>Sovelluksen {0} asennuksenpoisto-ohjelma ei valmistunut ajoissa. Se voi olla vielä käynnissä.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_FailedTitle" xml:space="preserve">
+    <value>Asennusta ei voitu poistaa</value>
+    <comment>Title when the uninstaller could not run.</comment>
+  </data>
+  <data name="Uninstall_Failed" xml:space="preserve">
+    <value>Sovelluksen {0} asennuksenpoisto-ohjelmaa ei voitu käynnistää.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NoUninstaller" xml:space="preserve">
+    <value>Sovelluksella {0} ei ole asennuksenpoisto-ohjelmaa.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_DryRunTitle" xml:space="preserve">
+    <value>Koeajo</value>
+    <comment>Title when nothing was run because of dry-run mode.</comment>
+  </data>
+  <data name="Uninstall_DryRun" xml:space="preserve">
+    <value>Koeajo: sovelluksen {0} asennuksenpoisto-ohjelmaa ei käynnistetty.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RestartRequired" xml:space="preserve">
+    <value>Viimeistele käynnistämällä Windows uudelleen.</value>
+    <comment>Appended when the uninstaller asks for a restart.</comment>
+  </data>
+  <data name="Uninstall_Error" xml:space="preserve">
+    <value>Asennuksen poistaminen epäonnistui. Katso lisätiedot lokista.</value>
+    <comment>Shown when uninstalling fails unexpectedly.</comment>
+  </data>
+  <data name="Leftovers_Title" xml:space="preserve">
+    <value>Sovelluksen {0} jäänteet</value>
+    <comment>Title of the leftovers screen. {0} is the app name.</comment>
+  </data>
+  <data name="Leftovers_Hint" xml:space="preserve">
+    <value>Tarkista, mitä sovellus jätti jälkeensä. Suurella varmuudella löydetyt kohteet on valittu.</value>
+    <comment>Hint above the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Jäänteet</value>
+    <comment>Accessible name of the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_Scanning.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Etsitään jäänteitä</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Leftovers_ScanningText.Text" xml:space="preserve">
+    <value>Etsitään jäänteitä…</value>
+    <comment>Shown while scanning.</comment>
+  </data>
+  <data name="Leftovers_Empty.Text" xml:space="preserve">
+    <value>Mitään ei jäänyt jälkeen.</value>
+    <comment>Shown when no leftovers were found.</comment>
+  </data>
+  <data name="Leftovers_Error.Title" xml:space="preserve">
+    <value>Jokin meni pieleen</value>
+    <comment>Title of the scan error.</comment>
+  </data>
+  <data name="Leftovers_Error.Message" xml:space="preserve">
+    <value>Jäänteiden etsiminen epäonnistui. Katso lisätiedot lokista.</value>
+    <comment>Shown when scanning fails.</comment>
+  </data>
+  <data name="Leftovers_Done.Content" xml:space="preserve">
+    <value>Valmis</value>
+    <comment>Button that returns to the home screen.</comment>
+  </data>
+  <data name="Leftovers_GroupFiles" xml:space="preserve">
+    <value>Kansiot ja tiedostot</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupShortcuts" xml:space="preserve">
+    <value>Pikakuvakkeet</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupRegistry" xml:space="preserve">
+    <value>Rekisteri</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceHigh" xml:space="preserve">
+    <value>Korkea</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceMedium" xml:space="preserve">
+    <value>Keskitaso</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceLow" xml:space="preserve">
+    <value>Matala</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ReasonInstallFolder" xml:space="preserve">
+    <value>Sovelluksen asennuskansio</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterApp" xml:space="preserve">
+    <value>Nimetty sovelluksen mukaan</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterAppVersion" xml:space="preserve">
+    <value>Nimetty sovelluksen ja version mukaan</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonPublisherFolder" xml:space="preserve">
+    <value>Julkaisijan kansio; muita tämän julkaisijan sovelluksia ei ole asennettuna</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonShortcutToApp" xml:space="preserve">
+    <value>Pikakuvake sovellukseen</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenShortcut" xml:space="preserve">
+    <value>Sovelluksen mukaan nimetty pikakuvake; sen kohdetta ei enää ole</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonUninstallEntry" xml:space="preserve">
+    <value>Sovelluksen asennuksenpoistokohde</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Processes_RunningTitle" xml:space="preserve">
+    <value>{0} on käynnissä</value>
+    <comment>Title when the app has running processes. {0} is the app name.</comment>
+  </data>
+  <data name="Processes_RunningMessage" xml:space="preserve">
+    <value>Sulje se ennen asennuksen poistamista. Tallenna ensin työsi. Seuraavia ohjelmia pyydetään sulkeutumaan:</value>
+    <comment>Body of the running-app dialog; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_CloseButton" xml:space="preserve">
+    <value>Sulje sovellukset</value>
+    <comment>Asks the running programs to close.</comment>
+  </data>
+  <data name="Processes_StillRunningTitle" xml:space="preserve">
+    <value>Jotkin ohjelmat ovat vielä käynnissä</value>
+    <comment>Title when programs did not close.</comment>
+  </data>
+  <data name="Processes_ForceMessage" xml:space="preserve">
+    <value>Nämä ohjelmat eivät sulkeutuneet. Pakotettu sulkeminen lopettaa ne heti: niiden tallentamaton työ menetetään.</value>
+    <comment>Warning before force closing; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_ForceButton" xml:space="preserve">
+    <value>Pakota sulkeminen</value>
+    <comment>Ends the programs at once.</comment>
+  </data>
+  <data name="Processes_CouldNotClose" xml:space="preserve">
+    <value>Näitä ohjelmia ei voitu sulkea, joten sovelluksen asennusta ei poistettu. Sulje ne ja yritä uudelleen.</value>
+    <comment>Shown when programs survive force closing; a list follows.</comment>
+  </data>
+  <data name="Processes_OkButton" xml:space="preserve">
+    <value>OK</value>
+    <comment>Closes an information dialog.</comment>
+  </data>
+  <data name="Leftovers_Remove.Content" xml:space="preserve">
+    <value>Poista valitut</value>
+    <comment>Removes the selected leftovers.</comment>
+  </data>
+  <data name="Cleanup_ConfirmButton" xml:space="preserve">
+    <value>Poista</value>
+    <comment>Confirms the cleanup.</comment>
+  </data>
+  <data name="Cleanup_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Poistetaan jäänteitä</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Cleanup_ProgressText.Text" xml:space="preserve">
+    <value>Poistetaan jäänteitä…</value>
+    <comment>Shown while removing.</comment>
+  </data>
+  <data name="Cleanup_DoneTitle" xml:space="preserve">
+    <value>Siivottu</value>
+    <comment>Title after a successful cleanup.</comment>
+  </data>
+  <data name="Cleanup_PartlyDoneTitle" xml:space="preserve">
+    <value>Siivottu osittain</value>
+    <comment>Title when some items could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailedTitle" xml:space="preserve">
+    <value>Siivous epäonnistui</value>
+    <comment>Title when the cleanup failed.</comment>
+  </data>
+  <data name="Cleanup_DryRunTitle" xml:space="preserve">
+    <value>Koeajo</value>
+    <comment>Title after a dry run.</comment>
+  </data>
+  <data name="Cleanup_Error" xml:space="preserve">
+    <value>Jäänteiden poistaminen epäonnistui. Katso lisätiedot lokista.</value>
+    <comment>Shown when the cleanup fails unexpectedly.</comment>
+  </data>
+  <data name="Cleanup_OpenBackup.Content" xml:space="preserve">
+    <value>Avaa rekisterin varmuuskopiokansio</value>
+    <comment>Opens the folder with the .reg backups.</comment>
+  </data>
+  <data name="Cleanup_Failures.Title" xml:space="preserve">
+    <value>Joitakin kohteita ei voitu poistaa</value>
+    <comment>Title of the list of items that could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureInUse" xml:space="preserve">
+    <value>toisen ohjelman käytössä</value>
+    <comment>Why an item could not be removed; followed by file names.</comment>
+  </data>
+  <data name="Cleanup_FailureAccessDenied" xml:space="preserve">
+    <value>käyttö estetty</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureBackupFailed" xml:space="preserve">
+    <value>ei voitu varmuuskopioida, joten se säilytettiin</value>
+    <comment>Why a registry key was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureProtected" xml:space="preserve">
+    <value>suojattu; ei koskaan poisteta</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureOther" xml:space="preserve">
+    <value>ei voitu poistaa</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Asetukset</value>
+    <comment>Accessible name of the settings button.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Asetukset</value>
+    <comment>Tooltip of the settings button.</comment>
+  </data>
+  <data name="Home_DryRun.Title" xml:space="preserve">
+    <value>Koeajo on käytössä</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Home_DryRun.Message" xml:space="preserve">
+    <value>Asennuksenpoisto-ohjelmia ei käynnistetä eikä mitään poisteta. Poista se käytöstä Asetuksissa.</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Settings_Title.Text" xml:space="preserve">
+    <value>Asetukset</value>
+    <comment>Settings page title.</comment>
+  </data>
+  <data name="Settings_Appearance.Text" xml:space="preserve">
+    <value>Ulkoasu</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Theme.Text" xml:space="preserve">
+    <value>Teema</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_ThemeHint.Text" xml:space="preserve">
+    <value>Vaalea, tumma tai sama kuin Windowsissa</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Teema</value>
+    <comment>Accessible name of the theme box.</comment>
+  </data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve">
+    <value>Käytä Windowsin asetusta</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve">
+    <value>Vaalea</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve">
+    <value>Tumma</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_Safety.Text" xml:space="preserve">
+    <value>Turvallisuus</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_DryRun.Text" xml:space="preserve">
+    <value>Koeajo</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_DryRunHint.Text" xml:space="preserve">
+    <value>Näytä, mitä tapahtuisi, käynnistämättä asennuksenpoisto-ohjelmia tai poistamatta mitään.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_DryRunSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Koeajo</value>
+    <comment>Accessible name of the dry-run switch.</comment>
+  </data>
+  <data name="Settings_SafetyNote.Text" xml:space="preserve">
+    <value>Valitsit täällä mitä tahansa, järjestelmän osia, ajonaikaisia komponentteja, ohjaimia ja jaettuja järjestelmäkansioita ei koskaan ehdoteta poistettaviksi, eikä mitään poisteta ilman vahvistustasi.</value>
+    <comment>Explains the fixed safety rules.</comment>
+  </data>
+  <data name="Settings_Files.Text" xml:space="preserve">
+    <value>Lokit ja varmuuskopiot</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_OpenLogs.Content" xml:space="preserve">
+    <value>Avaa lokikansio</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_OpenBackups.Content" xml:space="preserve">
+    <value>Avaa rekisterin varmuuskopiokansio</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_About.Text" xml:space="preserve">
+    <value>Tietoja</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Version.Text" xml:space="preserve">
+    <value>Versio</value>
+    <comment>Label before the version number.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFiles" xml:space="preserve">
+    <value>Tiedostot ja kansiot siirretään roskakoriin.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFilesDeleted" xml:space="preserve">
+    <value>Tiedostot ja kansiot poistetaan pysyvästi, eikä niitä voi palauttaa, koska roskakori on poistettu käytöstä Asetuksissa.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeys" xml:space="preserve">
+    <value>Rekisteriavaimet varmuuskopioidaan .reg-tiedostoina ennen poistamista.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeysNoBackup" xml:space="preserve">
+    <value>Rekisteriavaimet poistetaan ilman varmuuskopiota, koska rekisterin varmuuskopiointi on poistettu käytöstä Asetuksissa.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_RestoreFiles" xml:space="preserve">
+    <value>Tiedostot ja kansiot voi palauttaa roskakorista.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_FilesDeleted" xml:space="preserve">
+    <value>Tiedostot ja kansiot poistettiin pysyvästi.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_RestoreKeys" xml:space="preserve">
+    <value>Rekisteriavaimet voi palauttaa niiden varmuuskopiosta.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_KeysNotBackedUp" xml:space="preserve">
+    <value>Rekisteriavaimia ei varmuuskopioitu.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Settings_RecycleBin.Text" xml:space="preserve">
+    <value>Siirrä poistetut tiedostot roskakoriin</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_RecycleBinHint.Text" xml:space="preserve">
+    <value>Poistamasi tiedostot ja kansiot voi palauttaa roskakorista.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_RecycleBinSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Siirrä poistetut tiedostot roskakoriin</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Title" xml:space="preserve">
+    <value>Poistetut tiedostot poistetaan pysyvästi</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Message" xml:space="preserve">
+    <value>Poistamiasi tiedostoja ja kansioita ei voi palauttaa.</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmTitle" xml:space="preserve">
+    <value>Poistetaanko tiedostot pysyvästi?</value>
+    <comment>Title of the warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmMessage" xml:space="preserve">
+    <value>Poistamasi tiedostot ja kansiot poistetaan pysyvästi roskakoriin siirtämisen sijaan. Et voi palauttaa niitä.</value>
+    <comment>Warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_Backup.Text" xml:space="preserve">
+    <value>Varmuuskopioi rekisteriavaimet ennen poistamista</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_BackupHint.Text" xml:space="preserve">
+    <value>Jokainen avain tallennetaan ensin .reg-tiedostona, jotta se voidaan palauttaa.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_BackupSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Varmuuskopioi rekisteriavaimet ennen poistamista</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_BackupOff.Title" xml:space="preserve">
+    <value>Rekisteriavaimet poistetaan ilman varmuuskopiota</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupOff.Message" xml:space="preserve">
+    <value>Poistamiasi rekisteriavaimia ei voi palauttaa.</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupConfirmTitle" xml:space="preserve">
+    <value>Poistetaanko rekisteriavaimet ilman varmuuskopiota?</value>
+    <comment>Title of the warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_BackupConfirmMessage" xml:space="preserve">
+    <value>Poistamiasi rekisteriavaimia ei tallenneta ensin .reg-tiedostoina. Et voi palauttaa niitä.</value>
+    <comment>Warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_TurnOffButton" xml:space="preserve">
+    <value>Poista käytöstä</value>
+    <comment>Button that confirms turning off a safety setting.</comment>
+  </data>
+  <data name="Settings_KeepOnButton" xml:space="preserve">
+    <value>Pidä käytössä</value>
+    <comment>Button that keeps a safety setting on.</comment>
+  </data>
+  <data name="Settings_Protected.Text" xml:space="preserve">
+    <value>Suojatut sovellukset</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_ProtectedHint.Text" xml:space="preserve">
+    <value>Unclutter ei koskaan poista sovellusta, jonka nimi sisältää jonkin näistä nimistä. Järjestelmän osat, Microsoftin ajonaikaiset komponentit ja Windowsin osat sekä ohjaimet on aina suojattu, eikä niitä luetella tässä.</value>
+    <comment>Explains the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.PlaceholderText" xml:space="preserve">
+    <value>Sovelluksen nimi, esimerkiksi osa siitä</value>
+    <comment>Placeholder of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Suojattavan sovelluksen nimi</value>
+    <comment>Accessible name of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedAdd.Content" xml:space="preserve">
+    <value>Suojaa</value>
+    <comment>Button that adds a protected app.</comment>
+  </data>
+  <data name="Settings_ProtectedEmpty.Text" xml:space="preserve">
+    <value>Et ole vielä suojannut yhtään sovellusta.</value>
+    <comment>Shown when the protected apps list is empty.</comment>
+  </data>
+  <data name="Settings_ProtectedList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Suojatut sovellukset</value>
+    <comment>Accessible name of the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedRemove" xml:space="preserve">
+    <value>Lopeta kohteen {0} suojaaminen</value>
+    <comment>Accessible name and tooltip of the remove button. {0} is the name.</comment>
+  </data>
+  <data name="Cleanup_FailureList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Kohteet, joita ei voitu poistaa</value>
+    <comment>Accessible name of the list of failed items.</comment>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Jokin meni pieleen</value>
+    <comment>Title of the dialog shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Unclutter kohtasi odottamattoman ongelman. Tiedot tallennettiin lokiin. Voit jatkaa sovelluksen käyttöä; käynnistä se uudelleen, jos jokin näyttää väärältä.</value>
+    <comment>Shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_OpenLogs" xml:space="preserve">
+    <value>Avaa lokikansio</value>
+    <comment>Button in the error dialog.</comment>
+  </data>
+  <data name="Error_Continue" xml:space="preserve">
+    <value>Jatka</value>
+    <comment>Button that closes the error dialog.</comment>
+  </data>
+  <data name="AppList_Count_One" xml:space="preserve">
+    <value>{0} sovellus</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Count_Other" xml:space="preserve">
+    <value>{0} sovellusta</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="Leftovers_Selection_One" xml:space="preserve">
+    <value>{0}/{1} valittu · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Leftovers_Selection_Other" xml:space="preserve">
+    <value>{0}/{1} valittu · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_One" xml:space="preserve">
+    <value>Poistetaanko {0} kohde?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_Other" xml:space="preserve">
+    <value>Poistetaanko {0} kohdetta?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_Done_One" xml:space="preserve">
+    <value>{0} kohde poistettu · {1}.</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_Done_Other" xml:space="preserve">
+    <value>{0} kohdetta poistettu · {1}.</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_DryRun_One" xml:space="preserve">
+    <value>Koeajo: {0} kohde olisi poistettu. Mitään ei muutettu.</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Cleanup_DryRun_Other" xml:space="preserve">
+    <value>Koeajo: {0} kohdetta olisi poistettu. Mitään ei muutettu.</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Settings_Language.Text" xml:space="preserve">
+    <value>Kieli</value>
+    <comment>Settings row title.</comment>
+  </data>
+  <data name="Settings_LanguageHint.Text" xml:space="preserve">
+    <value>Unclutterin kieli</value>
+    <comment>Settings row description.</comment>
+  </data>
+  <data name="Settings_LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Kieli</value>
+    <comment>Accessible name of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageSystem" xml:space="preserve">
+    <value>Käytä Windowsin asetusta</value>
+    <comment>First item of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Title" xml:space="preserve">
+    <value>Vaihda kieli käynnistämällä uudelleen</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Message" xml:space="preserve">
+    <value>Uusi kieli otetaan käyttöön, kun Unclutter on käynnistetty uudelleen.</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_RestartButton.Content" xml:space="preserve">
+    <value>Käynnistä uudelleen nyt</value>
+    <comment>Button that restarts the app.</comment>
+  </data>
+  <data name="AppList_Kind.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sovellustyyppi</value>
+    <comment>Accessible name of the app type filter.</comment>
+  </data>
+  <data name="AppList_KindAll.Content" xml:space="preserve">
+    <value>Kaikki sovellukset</value>
+    <comment>App type filter: every app.</comment>
+  </data>
+  <data name="AppList_KindDesktop.Content" xml:space="preserve">
+    <value>Työpöytäsovellukset</value>
+    <comment>App type filter: classic desktop apps.</comment>
+  </data>
+  <data name="AppList_KindStore.Content" xml:space="preserve">
+    <value>Store-sovellukset</value>
+    <comment>App type filter: Microsoft Store and other app packages.</comment>
+  </data>
+  <data name="Uninstall_ConfirmPackageMessage" xml:space="preserve">
+    <value>Windows poistaa sovelluksen ja sen tiedot tililtäsi. Sitten Unclutter etsii jäljelle jääneet kohteet.</value>
+    <comment>Confirmation text before Windows removes an app package.</comment>
+  </data>
+  <data name="Uninstall_RunningPackage" xml:space="preserve">
+    <value>Poistetaan {0}…</value>
+    <comment>Shown while Windows removes an app package; {0} is the app.</comment>
+  </data>
+  <data name="Uninstall_DryRunPackage" xml:space="preserve">
+    <value>Koeajo: kohdetta {0} ei poistettu.</value>
+    <comment>{0} is the app.</comment>
+  </data>
+  <data name="Uninstall_PackageFailed" xml:space="preserve">
+    <value>Windows ei voinut poistaa kohdetta {0}.</value>
+    <comment>{0} is the app; the reason from Windows follows.</comment>
+  </data>
+  <data name="Leftovers_ReasonPackageData" xml:space="preserve">
+    <value>Sovelluksen tietokansio</value>
+    <comment>Why a folder was found: the data folder of a removed app package.</comment>
+  </data>
+  <data name="AppList_SelectMode.Content" xml:space="preserve">
+    <value>Valitse sovelluksia</value>
+    <comment>Toggle button that lets the user check several apps to uninstall at once.</comment>
+  </data>
+  <data name="AppList_UninstallChecked.Content" xml:space="preserve">
+    <value>Poista valittujen asennus</value>
+    <comment>Button that uninstalls every checked app.</comment>
+  </data>
+  <data name="AppList_Checked_One" xml:space="preserve">
+    <value>{0} sovellus valittu</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Checked_Other" xml:space="preserve">
+    <value>{0} sovellusta valittu</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_One" xml:space="preserve">
+    <value>Poistetaanko {0} sovelluksen asennus?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_Other" xml:space="preserve">
+    <value>Poistetaanko {0} sovelluksen asennus?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmMessage" xml:space="preserve">
+    <value>Niiden asennuksenpoisto-ohjelmat suoritetaan yksi kerrallaan, ja jotkin voivat esittää kysymyksiä. Sitten Unclutter etsii, mitä ne jättivät jälkeensä.</value>
+    <comment>Confirmation text before several apps are uninstalled; the app names follow.</comment>
+  </data>
+  <data name="Batch_Title.Text" xml:space="preserve">
+    <value>Poistetaan sovellusten asennuksia</value>
+    <comment>Title of the page that uninstalls several apps.</comment>
+  </data>
+  <data name="Batch_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Poistettavat sovellukset</value>
+    <comment>Accessible name of the list of apps being uninstalled.</comment>
+  </data>
+  <data name="Batch_Progress" xml:space="preserve">
+    <value>Poistetaan sovellusta {0}/{1}…</value>
+    <comment>{0} is the position of the current app, {1} the number of apps.</comment>
+  </data>
+  <data name="Batch_Summary" xml:space="preserve">
+    <value>Poistettu: {0}. Ei poistettu: {1}.</value>
+    <comment>Shown when the batch is finished; {0} and {1} are numbers of apps.</comment>
+  </data>
+  <data name="Batch_Stop.Content" xml:space="preserve">
+    <value>Pysäytä</value>
+    <comment>Stops waiting for the current uninstaller and skips the apps not started yet.</comment>
+  </data>
+  <data name="Batch_Review.Content" xml:space="preserve">
+    <value>Tarkista jäänteet</value>
+    <comment>Opens the combined list of what the removed apps left behind.</comment>
+  </data>
+  <data name="Batch_StatusWaiting" xml:space="preserve">
+    <value>Odottaa</value>
+    <comment>Status of an app that has not been uninstalled yet.</comment>
+  </data>
+  <data name="Batch_StatusRunning" xml:space="preserve">
+    <value>Poistetaan asennusta…</value>
+    <comment>Status of the app being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusRemoved" xml:space="preserve">
+    <value>Poistettu</value>
+    <comment>Status of an app that was uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusNotRemoved" xml:space="preserve">
+    <value>Edelleen asennettuna. Asennuksenpoisto-ohjelma on saatettu peruuttaa.</value>
+    <comment>Status of an app whose uninstaller finished without removing it.</comment>
+  </data>
+  <data name="Batch_StatusCancelled" xml:space="preserve">
+    <value>Odottaminen lopetettu. Asennuksenpoisto-ohjelma voi olla vielä käynnissä.</value>
+    <comment>Status after the user stopped the batch while this app was being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusTimedOut" xml:space="preserve">
+    <value>Asennuksenpoisto-ohjelma ei valmistunut ajoissa. Se voi olla vielä käynnissä.</value>
+    <comment>Status of an app whose uninstaller took too long.</comment>
+  </data>
+  <data name="Batch_StatusFailed" xml:space="preserve">
+    <value>Asennusta ei voitu poistaa.</value>
+    <comment>Status of an app that could not be uninstalled; a reason from Windows may follow.</comment>
+  </data>
+  <data name="Batch_StatusNoUninstaller" xml:space="preserve">
+    <value>Asennuksenpoisto-ohjelmaa ei löytynyt.</value>
+    <comment>Status of an app that has no uninstaller.</comment>
+  </data>
+  <data name="Batch_StatusDryRun" xml:space="preserve">
+    <value>Koeajo: ei poistettu.</value>
+    <comment>Status of an app in dry-run mode.</comment>
+  </data>
+  <data name="Batch_StatusProtected" xml:space="preserve">
+    <value>Suojattu, joten asennusta ei poistettu.</value>
+    <comment>Status of a protected app.</comment>
+  </data>
+  <data name="Batch_StatusSkipped" xml:space="preserve">
+    <value>Ohitettu.</value>
+    <comment>Status of an app that was not started: the batch was stopped or the app was not closed.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_One" xml:space="preserve">
+    <value>{0} sovelluksen jäänteet</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_Other" xml:space="preserve">
+    <value>{0} sovelluksen jäänteet</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Settings_Quiet.Text" xml:space="preserve">
+    <value>Hiljainen asennuksen poisto</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_QuietHint.Text" xml:space="preserve">
+    <value>Poista asennus ilman asennuksenpoisto-ohjelman omia ikkunoita, kun Unclutter osaa. Jos hiljainen poisto ei poista sovellusta, voit yrittää uudelleen asennuksenpoisto-ohjelman ikkunalla.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_QuietSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Hiljainen asennuksen poisto</value>
+    <comment>Accessible name of the quiet uninstall switch.</comment>
+  </data>
+  <data name="Uninstall_ConfirmQuietMessage" xml:space="preserve">
+    <value>Unclutter poistaa sovelluksen hiljaa, ilman asennuksenpoisto-ohjelman omia ikkunoita, ja etsii sitten jäljelle jääneet kohteet.</value>
+    <comment>Confirmation text when the uninstaller will run quietly.</comment>
+  </data>
+  <data name="Uninstall_RunningQuiet" xml:space="preserve">
+    <value>Poistetaan kohdetta {0} hiljaa…</value>
+    <comment>Shown while an uninstaller runs quietly; {0} is the app.</comment>
+  </data>
+  <data name="Home_Orphans.Content" xml:space="preserve">
+    <value>Etsi jäänteet</value>
+    <comment>Button that looks for what apps that are no longer installed left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansTitle" xml:space="preserve">
+    <value>Poistettujen sovellusten jäänteet</value>
+    <comment>Title of the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansHint" xml:space="preserve">
+    <value>Nämä kohteet eivät kuulu mihinkään asennettuun sovellukseen. Mitään ei ole valittu: valitse vain se, minkä tiedät olevan tarpeeton.</value>
+    <comment>Hint above the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_ReasonMissingTarget" xml:space="preserve">
+    <value>Pikakuvake, jonka kohdetta ei enää ole</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyFolder" xml:space="preserve">
+    <value>Tyhjä kansio, jota mikään asennettu sovellus ei käytä</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyKey" xml:space="preserve">
+    <value>Tyhjä rekisteriavain, jota mikään asennettu sovellus ei käytä</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNoOwner" xml:space="preserve">
+    <value>Mikään asennettu sovellus ei käytä tätä kansiota, eikä siinä ole ohjelmia</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenUninstallEntry" xml:space="preserve">
+    <value>Asennuksenpoistokohde, jonka asennuksenpoisto-ohjelmaa ja kansiota ei enää ole</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonOrphanedPackageData" xml:space="preserve">
+    <value>Sovelluspaketin tiedot, jota ei enää ole asennettuna</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Uninstall_RetryTitle" xml:space="preserve">
+    <value>{0} on edelleen asennettuna</value>
+    <comment>Title when a quiet uninstall did not remove the app. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryMessage" xml:space="preserve">
+    <value>Hiljainen poisto ei poistanut kohdetta {0}. Haluatko suorittaa sen asennuksenpoisto-ohjelman uudelleen ikkunan kanssa, jotta voit nähdä sen kysymykset ja vastata niihin?</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryButton" xml:space="preserve">
+    <value>Yritä asennuksenpoisto-ohjelman ikkunalla</value>
+    <comment>Button that runs the uninstaller again with its window.</comment>
+  </data>
+  <data name="Uninstall_ElevationDeclined" xml:space="preserve">
+    <value>Kohteen {0} asennusta ei poistettu, koska järjestelmänvalvojan lupaa ei annettu.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Batch_StatusElevationDeclined" xml:space="preserve">
+    <value>Ei poistettu: järjestelmänvalvojan lupaa ei annettu.</value>
+    <comment>Status of an app in a batch uninstall.</comment>
+  </data>
+  <data name="Cleanup_FailureElevationDeclined" xml:space="preserve">
+    <value>järjestelmänvalvojan lupaa ei annettu</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="AppDetails_Panel.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sovelluksen tiedot</value>
+    <comment>Accessible name of the side panel that shows an app's details.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sulje</value>
+    <comment>Accessible name of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Sulje</value>
+    <comment>Tooltip of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Hint.Text" xml:space="preserve">
+    <value>Tämän Unclutter löysi tälle sovellukselle tältä tietokoneelta. Asennuksen poistamisen jälkeen valitset, mitä poistetaan.</value>
+    <comment>Explains the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Empty.Text" xml:space="preserve">
+    <value>Tälle sovellukselle ei löytynyt mitään.</value>
+    <comment>Shown when nothing was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Uninstall.Content" xml:space="preserve">
+    <value>Poista asennus</value>
+    <comment>Button in the side panel that uninstalls the app.</comment>
+  </data>
+  <data name="AppDetails_Cancel.Content" xml:space="preserve">
+    <value>Peruuta</value>
+    <comment>Button in the side panel that closes it without uninstalling.</comment>
+  </data>
+  <data name="AppDetails_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Tämän sovelluksen tiedostot ja merkinnät</value>
+    <comment>Accessible name of the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Total_One" xml:space="preserve">
+    <value>{0} kohde · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_Total_Other" xml:space="preserve">
+    <value>{0} kohdetta · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_GroupApp" xml:space="preserve">
+    <value>Sovellus</value>
+    <comment>Group header in the app details panel for the app itself.</comment>
+  </data>
+  <data name="AppDetails_AppSize" xml:space="preserve">
+    <value>Asennusohjelman ilmoittama koko</value>
+    <comment>Explains that the size shown for the app comes from its installer.</comment>
+  </data>
+  <data name="Onboarding_Progress" xml:space="preserve">
+    <value>Vaihe {0}/{1}</value>
+    <comment>Step counter of the first-run tour; {0} is the current step, {1} the number of steps.</comment>
+  </data>
+  <data name="Onboarding_Skip.Content" xml:space="preserve">
+    <value>Ohita</value>
+    <comment>Button that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Next" xml:space="preserve">
+    <value>Seuraava</value>
+    <comment>Button that shows the next step of the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Done" xml:space="preserve">
+    <value>Valmis</value>
+    <comment>Button on the last step that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_List_Title" xml:space="preserve">
+    <value>Asennetut sovelluksesi</value>
+    <comment>Text of the first-run tour: list title.</comment>
+  </data>
+  <data name="Onboarding_List_Body" xml:space="preserve">
+    <value>Tähän on listattu kaikki tähän tietokoneeseen asennettu. Napsauta sovellusta nähdäksesi, mitä sillä on tietokoneellasi, ja poista se sivupaneelista.</value>
+    <comment>Text of the first-run tour: list body.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Title" xml:space="preserve">
+    <value>Muita tapoja löytää sovellus</value>
+    <comment>Text of the first-run tour: buttons title.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Body" xml:space="preserve">
+    <value>Vedä ohjelma, pikakuvake tai asennuskansio ikkunaan tai selaa sitä. Voit myös etsiä, mitä jo poistetut sovellukset jättivät jälkeensä.</value>
+    <comment>Text of the first-run tour: buttons body.</comment>
+  </data>
+  <data name="Onboarding_Safety_Title" xml:space="preserve">
+    <value>Turvallinen oletuksena</value>
+    <comment>Text of the first-run tour: safety title.</comment>
+  </data>
+  <data name="Onboarding_Safety_Body" xml:space="preserve">
+    <value>Mitään ei poisteta ilman vahvistustasi, ja poistetut tiedostot siirtyvät roskakoriin. Voit muuttaa tätä ja muuta Asetuksissa.</value>
+    <comment>Text of the first-run tour: safety body.</comment>
+  </data>
+  <data name="Update_Bar.Title" xml:space="preserve">
+    <value>Päivitys saatavilla</value>
+    <comment>Title of the bar shown when a newer version is available.</comment>
+  </data>
+  <data name="Update_Available" xml:space="preserve">
+    <value>Unclutter {0} on saatavilla. Sinulla on {1}.</value>
+    <comment>Update bar text and Settings status. {0} is the new version, {1} the running one.</comment>
+  </data>
+  <data name="Update_Install.Content" xml:space="preserve">
+    <value>Lataa ja asenna</value>
+    <comment>Button in the update bar; downloads and starts the installer.</comment>
+  </data>
+  <data name="Update_ReleasePage.Content" xml:space="preserve">
+    <value>Katso uutuudet</value>
+    <comment>Link in the update bar to the release page on GitHub.</comment>
+  </data>
+  <data name="Update_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ladataan päivitystä</value>
+    <comment>Accessible name of the download progress bar.</comment>
+  </data>
+  <data name="Update_Downloading" xml:space="preserve">
+    <value>Ladataan Unclutter {0}…</value>
+    <comment>Update bar text while downloading. {0} is the new version.</comment>
+  </data>
+  <data name="Update_InstallFailed" xml:space="preserve">
+    <value>Päivitystä ei voitu ladata tai käynnistää. Yritä myöhemmin uudelleen tai lataa se julkaisusivulta.</value>
+    <comment>Update bar text when the download or installer failed.</comment>
+  </data>
+  <data name="Update_Checking" xml:space="preserve">
+    <value>Etsitään päivityksiä…</value>
+    <comment>Settings status while checking for updates.</comment>
+  </data>
+  <data name="Update_UpToDate" xml:space="preserve">
+    <value>Unclutter on ajan tasalla.</value>
+    <comment>Settings status when no newer version exists.</comment>
+  </data>
+  <data name="Update_CheckFailed" xml:space="preserve">
+    <value>Päivityksiä ei voitu etsiä. Tarkista internetyhteys ja yritä uudelleen.</value>
+    <comment>Settings status when the update check failed.</comment>
+  </data>
+  <data name="Settings_Updates.Text" xml:space="preserve">
+    <value>Etsi päivityksiä</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_UpdatesHint.Text" xml:space="preserve">
+    <value>Käynnistyessään Unclutter kysyy GitHubilta, onko uudempaa versiota. Mitään ei ladata tai asenneta ennen kuin valitset niin.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_UpdatesSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Etsi päivityksiä</value>
+    <comment>Accessible name of the update check switch.</comment>
+  </data>
+  <data name="Settings_CheckNow.Content" xml:space="preserve">
+    <value>Tarkista nyt</value>
+    <comment>Button.</comment>
+  </data>
+</root>

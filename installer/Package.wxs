@@ -1,0 +1,36 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <!--
+    Installs Unclutter for all users in Program Files\Unclutter, with a Start menu shortcut. A newer version replaces
+    an older one. Uninstalling removes only what was installed: settings, logs and registry backups in the user's
+    %LocalAppData%\Unclutter stay.
+  -->
+  <Package
+    Name="$(var.ProductName)"
+    Manufacturer="Unclutter contributors"
+    Version="$(var.ProductVersion)"
+    UpgradeCode="{6E1B2C9A-4F3D-4B7E-9A51-2C8D0F6B3E47}"
+    Scope="perMachine">
+
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Unclutter is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Icon Id="Unclutter.ico" SourceFile="..\src\Unclutter.App\Assets\Unclutter.ico" />
+    <Property Id="ARPPRODUCTICON" Value="Unclutter.ico" />
+
+    <WixVariable Id="WixUILicenseRtf" Value="License.rtf" />
+    <ui:WixUI Id="WixUI_Minimal" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Unclutter">
+        <Component Id="MainProgram">
+          <File Id="UnclutterExe" Source="$(var.PublishDir)Unclutter.exe" KeyPath="yes">
+            <Shortcut Id="UnclutterShortcut" Directory="ProgramMenuFolder" Name="Unclutter" WorkingDirectory="INSTALLFOLDER" Advertise="yes" Icon="Unclutter.ico" />
+          </File>
+        </Component>
+        <Files Include="$(var.PublishDir)**">
+          <Exclude Files="$(var.PublishDir)Unclutter.exe" />
+        </Files>
+      </Directory>
+    </StandardDirectory>
+  </Package>
+</Wix>

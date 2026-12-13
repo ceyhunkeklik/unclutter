@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="Unclutter.App.Views.OnboardingOverlay"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Microsoft.UI.Xaml.Controls"
+    HorizontalContentAlignment="Stretch"
+    VerticalContentAlignment="Stretch"
+    SizeChanged="OnSizeChanged"
+    Visibility="Collapsed">
+
+    <Grid x:Name="Root" KeyboardAcceleratorPlacementMode="Hidden">
+        <Grid.KeyboardAccelerators>
+            <KeyboardAccelerator Key="Escape" Invoked="OnEscapeInvoked" />
+        </Grid.KeyboardAccelerators>
+
+        <!--  Swallows input outside the card so the page behind cannot be used during the tour  -->
+        <Rectangle Fill="Transparent" />
+
+        <!--  The window is dimmed except for a hole over the explained element  -->
+        <Path x:Name="Dim" Fill="{ThemeResource SmokeFillColorDefaultBrush}" IsHitTestVisible="False">
+            <Path.Data>
+                <GeometryGroup FillRule="EvenOdd">
+                    <RectangleGeometry x:Name="DimOuter" />
+                    <RectangleGeometry x:Name="DimHole" />
+                </GeometryGroup>
+            </Path.Data>
+        </Path>
+        <Border
+            x:Name="Ring"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            BorderBrush="{ThemeResource AccentFillColorDefaultBrush}"
+            BorderThickness="2"
+            IsHitTestVisible="False" />
+
+        <Border
+            x:Name="Card"
+            Width="340"
+            Padding="16"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Background="{ThemeResource AcrylicInAppFillColorDefaultBrush}"
+            BorderBrush="{ThemeResource SurfaceStrokeColorDefaultBrush}"
+            BorderThickness="1"
+            CornerRadius="8"
+            Translation="0,0,32">
+            <Border.Shadow>
+                <ThemeShadow />
+            </Border.Shadow>
+            <StackPanel Spacing="8">
+                <TextBlock
+                    x:Name="Progress"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    Style="{ThemeResource CaptionTextBlockStyle}" />
+                <TextBlock
+                    x:Name="Title"
+                    Style="{ThemeResource SubtitleTextBlockStyle}"
+                    TextWrapping="Wrap" />
+                <TextBlock x:Name="Body" Style="{ThemeResource BodyTextBlockStyle}" TextWrapping="Wrap" />
+                <Grid Margin="0,8,0,0" ColumnSpacing="8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Button x:Name="SkipButton" x:Uid="Onboarding_Skip" Click="OnSkipClick" />
+                    <Button
+                        x:Name="NextButton"
+                        Grid.Column="1"
+                        Click="OnNextClick"
+                        Style="{ThemeResource AccentButtonStyle}" />
+                </Grid>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Unclutter.App.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Unclutter.App.ViewModels">
+
+    <ScrollViewer>
+        <StackPanel
+            MaxWidth="720"
+            Padding="24,8,24,24"
+            Spacing="8">
+            <TextBlock
+                x:Uid="Settings_Title"
+                Margin="0,0,0,8"
+                Style="{ThemeResource SubtitleTextBlockStyle}" />
+
+            <!--  Appearance  -->
+            <TextBlock x:Uid="Settings_Appearance" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+            <Grid
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                ColumnSpacing="16"
+                CornerRadius="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Uid="Settings_Theme" />
+                    <TextBlock
+                        x:Uid="Settings_ThemeHint"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                        Style="{ThemeResource CaptionTextBlockStyle}" />
+                </StackPanel>
+                <ComboBox
+                    x:Uid="Settings_ThemeBox"
+                    Grid.Column="1"
+                    MinWidth="160"
+                    VerticalAlignment="Center"
+                    SelectedIndex="{x:Bind ViewModel.ThemeIndex, Mode=TwoWay}">
+                    <ComboBoxItem x:Uid="Settings_ThemeSystem" />
+                    <ComboBoxItem x:Uid="Settings_ThemeLight" />
+                    <ComboBoxItem x:Uid="Settings_ThemeDark" />
+                </ComboBox>
+            </Grid>
+            <Grid
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                ColumnSpacing="16"
+                CornerRadius="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Uid="Settings_Language" />
+                    <TextBlock
+                        x:Uid="Settings_LanguageHint"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                        Style="{ThemeResource CaptionTextBlockStyle}" />
+                </StackPanel>
+                <ComboBox
+                    x:Uid="Settings_LanguageBox"
+                    Grid.Column="1"
+                    MinWidth="160"
+                    VerticalAlignment="Center"
+                    DisplayMemberPath="Name"
+                    ItemsSource="{x:Bind ViewModel.Languages}"
+                    SelectedIndex="{x:Bind ViewModel.LanguageIndex, Mode=TwoWay}" />
+            </Grid>
+            <InfoBar
+                x:Uid="Settings_LanguageRestart"
+                IsClosable="False"
+                IsOpen="{x:Bind ViewModel.NeedsRestart, Mode=OneWay}"
+                Severity="Informational"
+                Visibility="{x:Bind ViewModel.NeedsRestart, Mode=OneWay}">
+                <InfoBar.ActionButton>
+                    <Button x:Uid="Settings_RestartButton" Click="OnRestartClick" />
+                </InfoBar.ActionButton>
+            </InfoBar>
+
+            <!--  Safety  -->
+            <TextBlock
+                x:Uid="Settings_Safety"
+                Margin="0,8,0,0"
+                Style="{ThemeResource BodyStrongTextBlockStyle}" />
+            <Grid
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                ColumnSpacing="16"
+                CornerRadius="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Uid="Settings_DryRun" />
+                    <TextBlock
+                        x:Uid="Settings_DryRunHint"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                        Style="{ThemeResource CaptionTextBlockStyle}"
+                        TextWrapping="Wrap" />
+                </StackPanel>
+                <ToggleSwitch
+                    x:Uid="Settings_DryRunSwitch"
+                    Grid.Column="1"
+                    MinWidth="0"
+                    IsOn="{x:Bind ViewModel.DryRun, Mode=TwoWay}" />
+            </Grid>
+            <Grid
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                ColumnSpacing="16"
+                CornerRadius="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Uid="Settings_Quiet" />
+                    <TextBlock
+                        x:Uid="Settings_QuietHint"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                        Style="{ThemeResource CaptionTextBlockStyle}"
+                        TextWrapping="Wrap" />
+                </StackPanel>
+                <ToggleSwitch
+                    x:Uid="Settings_QuietSwitch"
+                    Grid.Column="1"
+                    MinWidth="0"
+                    IsOn="{x:Bind ViewModel.QuietUninstall, Mode=TwoWay}" />
+            </Grid>
+            <Grid
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                ColumnSpacing="16"
+                CornerRadius="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Uid="Settings_RecycleBin" />
+                    <TextBlock
+                        x:Uid="Settings_RecycleBinHint"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                        Style="{ThemeResource CaptionTextBlockStyle}"
+                        TextWrapping="Wrap" />
+                </StackPanel>
+                <ToggleSwitch
+                    x:Name="RecycleBinSwitch"
+                    x:Uid="Settings_RecycleBinSwitch"
+                    Grid.Column="1"
+                    MinWidth="0"
+                    Toggled="OnRecycleBinToggled" />
+            </Grid>
+            <InfoBar
+                x:Uid="Settings_RecycleBinOff"
+                IsClosable="False"
+                IsOpen="{x:Bind ViewModel.IsRecycleBinOff, Mode=OneWay}"
+                Severity="Warning"
+                Visibility="{x:Bind ViewModel.IsRecycleBinOff, Mode=OneWay}" />
+            <Grid
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                ColumnSpacing="16"
+                CornerRadius="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Uid="Settings_Backup" />
+                    <TextBlock
+                        x:Uid="Settings_BackupHint"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                        Style="{ThemeResource CaptionTextBlockStyle}"
+                        TextWrapping="Wrap" />
+                </StackPanel>
+                <ToggleSwitch
+                    x:Name="BackupSwitch"
+                    x:Uid="Settings_BackupSwitch"
+                    Grid.Column="1"
+                    MinWidth="0"
+                    Toggled="OnBackupToggled" />
+            </Grid>
+            <InfoBar
+                x:Uid="Settings_BackupOff"
+                IsClosable="False"
+                IsOpen="{x:Bind ViewModel.IsBackupOff, Mode=OneWay}"
+                Severity="Warning"
+                Visibility="{x:Bind ViewModel.IsBackupOff, Mode=OneWay}" />
+            <TextBlock
+                x:Uid="Settings_SafetyNote"
+                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                Style="{ThemeResource CaptionTextBlockStyle}"
+                TextWrapping="Wrap" />
+
+            <!--  Protected apps  -->
+            <TextBlock
+                x:Uid="Settings_Protected"
+                Margin="0,8,0,0"
+                Style="{ThemeResource BodyStrongTextBlockStyle}" />
+            <StackPanel
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                CornerRadius="8"
+                Spacing="12">
+                <TextBlock
+                    x:Uid="Settings_ProtectedHint"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    Style="{ThemeResource CaptionTextBlockStyle}"
+                    TextWrapping="Wrap" />
+                <Grid ColumnSpacing="8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <AutoSuggestBox
+                        x:Name="ProtectedBox"
+                        x:Uid="Settings_ProtectedBox"
+                        QuerySubmitted="OnProtectedQuerySubmitted"
+                        TextChanged="OnProtectedTextChanged" />
+                    <Button
+                        x:Uid="Settings_ProtectedAdd"
+                        Grid.Column="1"
+                        Click="OnProtectedAddClick" />
+                </Grid>
+                <TextBlock
+                    x:Uid="Settings_ProtectedEmpty"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    Visibility="{x:Bind ViewModel.HasNoProtectedApps, Mode=OneWay}" />
+                <ItemsControl x:Uid="Settings_ProtectedList" ItemsSource="{x:Bind ViewModel.ProtectedApps}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:ProtectedAppItem">
+                            <Grid Padding="0,4" ColumnSpacing="8">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <FontIcon
+                                    FontSize="16"
+                                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                    Glyph="&#xE72E;" />
+                                <TextBlock
+                                    Grid.Column="1"
+                                    VerticalAlignment="Center"
+                                    Text="{x:Bind Name}"
+                                    TextTrimming="CharacterEllipsis" />
+                                <Button
+                                    Grid.Column="2"
+                                    AutomationProperties.Name="{x:Bind RemoveLabel}"
+                                    Click="OnProtectedRemoveClick"
+                                    Style="{ThemeResource SubtleButtonStyle}"
+                                    Tag="{x:Bind Name}"
+                                    ToolTipService.ToolTip="{x:Bind RemoveLabel}">
+                                    <FontIcon FontSize="14" Glyph="&#xE711;" />
+                                </Button>
+                            </Grid>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <!--  Files  -->
+            <TextBlock
+                x:Uid="Settings_Files"
+                Margin="0,8,0,0"
+                Style="{ThemeResource BodyStrongTextBlockStyle}" />
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button x:Uid="Settings_OpenLogs" Click="OnOpenLogsClick" />
+                <Button x:Uid="Settings_OpenBackups" Click="OnOpenBackupsClick" />
+            </StackPanel>
+
+            <!--  About  -->
+            <TextBlock
+                x:Uid="Settings_About"
+                Margin="0,8,0,0"
+                Style="{ThemeResource BodyStrongTextBlockStyle}" />
+            <Grid
+                Padding="16"
+                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                ColumnSpacing="16"
+                CornerRadius="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Uid="Settings_Updates" />
+                    <TextBlock
+                        x:Uid="Settings_UpdatesHint"
+                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                        Style="{ThemeResource CaptionTextBlockStyle}"
+                        TextWrapping="Wrap" />
+                </StackPanel>
+                <ToggleSwitch
+                    x:Uid="Settings_UpdatesSwitch"
+                    Grid.Column="1"
+                    MinWidth="0"
+                    IsOn="{x:Bind Updates.CheckForUpdates, Mode=TwoWay}" />
+            </Grid>
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Button
+                    x:Uid="Settings_CheckNow"
+                    Click="OnCheckNowClick"
+                    IsEnabled="{x:Bind Updates.IsIdle, Mode=OneWay}" />
+                <TextBlock
+                    Grid.Column="1"
+                    VerticalAlignment="Center"
+                    AutomationProperties.LiveSetting="Polite"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    Text="{x:Bind Updates.Status, Mode=OneWay}"
+                    TextWrapping="Wrap" />
+            </Grid>
+            <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}">
+                <Run x:Uid="Settings_Version" />
+                <Run Text="{x:Bind ViewModel.Version}" />
+            </TextBlock>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

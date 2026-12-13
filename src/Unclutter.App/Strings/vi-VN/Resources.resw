@@ -1,0 +1,1078 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Application name shown in the window title and taskbar.</comment>
+  </data>
+  <data name="AppTitleBar.Title" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Text in the custom title bar.</comment>
+  </data>
+  <data name="AppTitleBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Accessible name of the custom title bar.</comment>
+  </data>
+  <data name="AppList_Title.Text" xml:space="preserve">
+    <value>Ứng dụng đã cài đặt</value>
+    <comment>Heading of the installed apps list.</comment>
+  </data>
+  <data name="AppList_Search.PlaceholderText" xml:space="preserve">
+    <value>Tìm kiếm</value>
+    <comment>Placeholder of the search box.</comment>
+  </data>
+  <data name="AppList_Search.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Tìm ứng dụng</value>
+    <comment>Accessible name of the search box.</comment>
+  </data>
+  <data name="AppList_Sort.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sắp xếp theo</value>
+    <comment>Accessible name of the sort menu.</comment>
+  </data>
+  <data name="AppList_Sort.PlaceholderText" xml:space="preserve">
+    <value>Sắp xếp theo</value>
+    <comment>Placeholder of the sort menu.</comment>
+  </data>
+  <data name="AppList_SortName.Content" xml:space="preserve">
+    <value>Tên</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortSize.Content" xml:space="preserve">
+    <value>Kích thước</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortDate.Content" xml:space="preserve">
+    <value>Ngày cài đặt</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_ShowProtected.Content" xml:space="preserve">
+    <value>Hiện thành phần hệ thống</value>
+    <comment>Check box that also lists protected apps such as runtimes and drivers.</comment>
+  </data>
+  <data name="AppList_Error.Title" xml:space="preserve">
+    <value>Không thể đọc danh sách ứng dụng đã cài đặt</value>
+    <comment>Title of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Error.Message" xml:space="preserve">
+    <value>Xem nhật ký để biết chi tiết, rồi thử lại.</value>
+    <comment>Message of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Retry.Content" xml:space="preserve">
+    <value>Thử lại</value>
+    <comment>Button that reloads the app list after an error.</comment>
+  </data>
+  <data name="AppList_ColumnName.Text" xml:space="preserve">
+    <value>Tên</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnVersion.Text" xml:space="preserve">
+    <value>Phiên bản</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnSize.Text" xml:space="preserve">
+    <value>Kích thước</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnDate.Text" xml:space="preserve">
+    <value>Đã cài đặt</value>
+    <comment>Column header for the install date.</comment>
+  </data>
+  <data name="AppList_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ứng dụng đã cài đặt</value>
+    <comment>Accessible name of the app list.</comment>
+  </data>
+  <data name="AppList_Loading.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Đang tải ứng dụng đã cài đặt</value>
+    <comment>Accessible name of the loading indicator.</comment>
+  </data>
+  <data name="AppList_Empty.Text" xml:space="preserve">
+    <value>Không có ứng dụng nào khớp với tìm kiếm.</value>
+    <comment>Shown when the list is empty.</comment>
+  </data>
+  <data name="Home_DropZone.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Vùng thả: kéo ứng dụng vào đây để gỡ cài đặt</value>
+    <comment>Accessible name of the drop area.</comment>
+  </data>
+  <data name="Home_DropTitle.Text" xml:space="preserve">
+    <value>Kéo ứng dụng vào đây để gỡ cài đặt</value>
+    <comment>Main text of the drop area.</comment>
+  </data>
+  <data name="Home_DropHint.Text" xml:space="preserve">
+    <value>Chương trình, lối tắt hoặc thư mục cài đặt của ứng dụng</value>
+    <comment>Hint below the main text of the drop area.</comment>
+  </data>
+  <data name="Home_Choose.Content" xml:space="preserve">
+    <value>Chọn mục khác</value>
+    <comment>Button that opens a file picker for a program or shortcut.</comment>
+  </data>
+  <data name="Match_FailedTitle" xml:space="preserve">
+    <value>Không tìm thấy ứng dụng</value>
+    <comment>Title shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_NoMatch" xml:space="preserve">
+    <value>Mục này không thuộc ứng dụng đã cài đặt nào. Hãy thử chương trình chính của ứng dụng, lối tắt hoặc thư mục cài đặt của nó, hoặc duyệt các ứng dụng đã cài đặt.</value>
+    <comment>Shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_ShortcutNotResolved" xml:space="preserve">
+    <value>Không đọc được lối tắt này hoặc nó không trỏ đến một chương trình.</value>
+    <comment>Shown when a dropped shortcut can't be resolved.</comment>
+  </data>
+  <data name="Match_Unsupported" xml:space="preserve">
+    <value>Hãy thả một chương trình (.exe), lối tắt (.lnk) hoặc thư mục.</value>
+    <comment>Shown when the dropped item is not supported.</comment>
+  </data>
+  <data name="Match_ProtectedTitle" xml:space="preserve">
+    <value>Ứng dụng được bảo vệ</value>
+    <comment>Title shown when the dropped item belongs to a protected app.</comment>
+  </data>
+  <data name="Match_Protected" xml:space="preserve">
+    <value>{0} được bảo vệ. Unclutter không gỡ bỏ thành phần hệ thống, thư viện runtime, trình điều khiển hoặc ứng dụng bạn đã bảo vệ trong Cài đặt.</value>
+    <comment>Shown when the dropped item belongs to a protected app. {0} is the app name.</comment>
+  </data>
+  <data name="Match_ErrorTitle" xml:space="preserve">
+    <value>Đã xảy ra sự cố</value>
+    <comment>Title of an unexpected error.</comment>
+  </data>
+  <data name="Match_Error" xml:space="preserve">
+    <value>Không tìm được ứng dụng. Xem nhật ký để biết chi tiết.</value>
+    <comment>Shown when matching fails unexpectedly.</comment>
+  </data>
+  <data name="Home_StopWaiting.Content" xml:space="preserve">
+    <value>Ngừng chờ</value>
+    <comment>Button that stops waiting for an app's uninstaller.</comment>
+  </data>
+  <data name="Home_UninstallProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Đang gỡ cài đặt</value>
+    <comment>Accessible name of the progress ring while an uninstaller runs.</comment>
+  </data>
+  <data name="Uninstall_ConfirmTitle" xml:space="preserve">
+    <value>Gỡ cài đặt {0}?</value>
+    <comment>Title of the uninstall confirmation. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_ConfirmMessage" xml:space="preserve">
+    <value>Unclutter sẽ chạy trình gỡ cài đặt riêng của ứng dụng. Hãy làm theo các bước của nó; Unclutter chờ đến khi hoàn tất.</value>
+    <comment>Body of the uninstall confirmation.</comment>
+  </data>
+  <data name="Uninstall_ConfirmButton" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+    <comment>Confirms uninstalling.</comment>
+  </data>
+  <data name="Uninstall_CancelButton" xml:space="preserve">
+    <value>Hủy</value>
+    <comment>Closes the confirmation without uninstalling.</comment>
+  </data>
+  <data name="Uninstall_Running" xml:space="preserve">
+    <value>Đang chờ trình gỡ cài đặt của {0} hoàn tất…</value>
+    <comment>Shown while the uninstaller runs. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RemovedTitle" xml:space="preserve">
+    <value>Đã gỡ cài đặt</value>
+    <comment>Title when the app was removed.</comment>
+  </data>
+  <data name="Uninstall_Removed" xml:space="preserve">
+    <value>Đã gỡ cài đặt {0}.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NotRemovedTitle" xml:space="preserve">
+    <value>Vẫn còn được cài đặt</value>
+    <comment>Title when the app is still installed after its uninstaller ran.</comment>
+  </data>
+  <data name="Uninstall_NotRemoved" xml:space="preserve">
+    <value>Trình gỡ cài đặt đã kết thúc nhưng {0} vẫn còn được cài đặt. Có thể nó đã bị hủy.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_StoppedTitle" xml:space="preserve">
+    <value>Đã ngừng chờ</value>
+    <comment>Title when Unclutter stopped waiting for the uninstaller.</comment>
+  </data>
+  <data name="Uninstall_Stopped" xml:space="preserve">
+    <value>Unclutter đã ngừng chờ trình gỡ cài đặt của {0}. Nó có thể vẫn đang chạy.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_TimedOut" xml:space="preserve">
+    <value>Trình gỡ cài đặt của {0} không hoàn tất kịp thời. Nó có thể vẫn đang chạy.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_FailedTitle" xml:space="preserve">
+    <value>Không thể gỡ cài đặt</value>
+    <comment>Title when the uninstaller could not run.</comment>
+  </data>
+  <data name="Uninstall_Failed" xml:space="preserve">
+    <value>Không thể khởi chạy trình gỡ cài đặt của {0}.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NoUninstaller" xml:space="preserve">
+    <value>{0} không có trình gỡ cài đặt.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_DryRunTitle" xml:space="preserve">
+    <value>Chạy thử</value>
+    <comment>Title when nothing was run because of dry-run mode.</comment>
+  </data>
+  <data name="Uninstall_DryRun" xml:space="preserve">
+    <value>Chạy thử: trình gỡ cài đặt của {0} không được khởi chạy.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RestartRequired" xml:space="preserve">
+    <value>Hãy khởi động lại Windows để hoàn tất.</value>
+    <comment>Appended when the uninstaller asks for a restart.</comment>
+  </data>
+  <data name="Uninstall_Error" xml:space="preserve">
+    <value>Gỡ cài đặt không thành công. Xem nhật ký để biết chi tiết.</value>
+    <comment>Shown when uninstalling fails unexpectedly.</comment>
+  </data>
+  <data name="Leftovers_Title" xml:space="preserve">
+    <value>Mục còn sót của {0}</value>
+    <comment>Title of the leftovers screen. {0} is the app name.</comment>
+  </data>
+  <data name="Leftovers_Hint" xml:space="preserve">
+    <value>Xem lại những gì ứng dụng để lại. Các mục tìm thấy với độ tin cậy cao đã được chọn.</value>
+    <comment>Hint above the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Mục còn sót</value>
+    <comment>Accessible name of the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_Scanning.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Đang tìm mục còn sót</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Leftovers_ScanningText.Text" xml:space="preserve">
+    <value>Đang tìm mục còn sót…</value>
+    <comment>Shown while scanning.</comment>
+  </data>
+  <data name="Leftovers_Empty.Text" xml:space="preserve">
+    <value>Không còn gì sót lại.</value>
+    <comment>Shown when no leftovers were found.</comment>
+  </data>
+  <data name="Leftovers_Error.Title" xml:space="preserve">
+    <value>Đã xảy ra sự cố</value>
+    <comment>Title of the scan error.</comment>
+  </data>
+  <data name="Leftovers_Error.Message" xml:space="preserve">
+    <value>Tìm mục còn sót không thành công. Xem nhật ký để biết chi tiết.</value>
+    <comment>Shown when scanning fails.</comment>
+  </data>
+  <data name="Leftovers_Done.Content" xml:space="preserve">
+    <value>Xong</value>
+    <comment>Button that returns to the home screen.</comment>
+  </data>
+  <data name="Leftovers_GroupFiles" xml:space="preserve">
+    <value>Thư mục và tệp</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupShortcuts" xml:space="preserve">
+    <value>Lối tắt</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupRegistry" xml:space="preserve">
+    <value>Registry</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceHigh" xml:space="preserve">
+    <value>Cao</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceMedium" xml:space="preserve">
+    <value>Trung bình</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceLow" xml:space="preserve">
+    <value>Thấp</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ReasonInstallFolder" xml:space="preserve">
+    <value>Thư mục cài đặt của ứng dụng</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterApp" xml:space="preserve">
+    <value>Đặt tên theo ứng dụng</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterAppVersion" xml:space="preserve">
+    <value>Đặt tên theo ứng dụng và phiên bản</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonPublisherFolder" xml:space="preserve">
+    <value>Thư mục của nhà phát hành; không còn ứng dụng nào khác của nhà phát hành này được cài đặt</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonShortcutToApp" xml:space="preserve">
+    <value>Lối tắt đến ứng dụng</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenShortcut" xml:space="preserve">
+    <value>Lối tắt đặt tên theo ứng dụng; đích của nó không còn</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonUninstallEntry" xml:space="preserve">
+    <value>Mục gỡ cài đặt của ứng dụng</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Processes_RunningTitle" xml:space="preserve">
+    <value>{0} đang chạy</value>
+    <comment>Title when the app has running processes. {0} is the app name.</comment>
+  </data>
+  <data name="Processes_RunningMessage" xml:space="preserve">
+    <value>Hãy đóng nó trước khi gỡ cài đặt. Lưu công việc của bạn trước. Các chương trình sau sẽ được yêu cầu đóng:</value>
+    <comment>Body of the running-app dialog; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_CloseButton" xml:space="preserve">
+    <value>Đóng ứng dụng</value>
+    <comment>Asks the running programs to close.</comment>
+  </data>
+  <data name="Processes_StillRunningTitle" xml:space="preserve">
+    <value>Một số chương trình vẫn đang chạy</value>
+    <comment>Title when programs did not close.</comment>
+  </data>
+  <data name="Processes_ForceMessage" xml:space="preserve">
+    <value>Các chương trình này chưa đóng. Buộc đóng sẽ kết thúc chúng ngay lập tức: mọi công việc chưa lưu trong đó sẽ bị mất.</value>
+    <comment>Warning before force closing; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_ForceButton" xml:space="preserve">
+    <value>Buộc đóng</value>
+    <comment>Ends the programs at once.</comment>
+  </data>
+  <data name="Processes_CouldNotClose" xml:space="preserve">
+    <value>Không thể đóng các chương trình này nên ứng dụng chưa được gỡ cài đặt. Hãy đóng chúng và thử lại.</value>
+    <comment>Shown when programs survive force closing; a list follows.</comment>
+  </data>
+  <data name="Processes_OkButton" xml:space="preserve">
+    <value>OK</value>
+    <comment>Closes an information dialog.</comment>
+  </data>
+  <data name="Leftovers_Remove.Content" xml:space="preserve">
+    <value>Xóa mục đã chọn</value>
+    <comment>Removes the selected leftovers.</comment>
+  </data>
+  <data name="Cleanup_ConfirmButton" xml:space="preserve">
+    <value>Xóa</value>
+    <comment>Confirms the cleanup.</comment>
+  </data>
+  <data name="Cleanup_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Đang xóa mục còn sót</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Cleanup_ProgressText.Text" xml:space="preserve">
+    <value>Đang xóa mục còn sót…</value>
+    <comment>Shown while removing.</comment>
+  </data>
+  <data name="Cleanup_DoneTitle" xml:space="preserve">
+    <value>Đã dọn dẹp</value>
+    <comment>Title after a successful cleanup.</comment>
+  </data>
+  <data name="Cleanup_PartlyDoneTitle" xml:space="preserve">
+    <value>Đã dọn dẹp một phần</value>
+    <comment>Title when some items could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailedTitle" xml:space="preserve">
+    <value>Dọn dẹp không thành công</value>
+    <comment>Title when the cleanup failed.</comment>
+  </data>
+  <data name="Cleanup_DryRunTitle" xml:space="preserve">
+    <value>Chạy thử</value>
+    <comment>Title after a dry run.</comment>
+  </data>
+  <data name="Cleanup_Error" xml:space="preserve">
+    <value>Xóa mục còn sót không thành công. Xem nhật ký để biết chi tiết.</value>
+    <comment>Shown when the cleanup fails unexpectedly.</comment>
+  </data>
+  <data name="Cleanup_OpenBackup.Content" xml:space="preserve">
+    <value>Mở thư mục sao lưu registry</value>
+    <comment>Opens the folder with the .reg backups.</comment>
+  </data>
+  <data name="Cleanup_Failures.Title" xml:space="preserve">
+    <value>Không thể xóa một số mục</value>
+    <comment>Title of the list of items that could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureInUse" xml:space="preserve">
+    <value>đang được chương trình khác sử dụng</value>
+    <comment>Why an item could not be removed; followed by file names.</comment>
+  </data>
+  <data name="Cleanup_FailureAccessDenied" xml:space="preserve">
+    <value>bị từ chối truy cập</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureBackupFailed" xml:space="preserve">
+    <value>không thể sao lưu nên được giữ lại</value>
+    <comment>Why a registry key was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureProtected" xml:space="preserve">
+    <value>được bảo vệ; không bao giờ bị xóa</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureOther" xml:space="preserve">
+    <value>không thể xóa</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Cài đặt</value>
+    <comment>Accessible name of the settings button.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Cài đặt</value>
+    <comment>Tooltip of the settings button.</comment>
+  </data>
+  <data name="Home_DryRun.Title" xml:space="preserve">
+    <value>Chạy thử đang bật</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Home_DryRun.Message" xml:space="preserve">
+    <value>Trình gỡ cài đặt không được khởi chạy và không có gì bị xóa. Hãy tắt trong Cài đặt.</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Settings_Title.Text" xml:space="preserve">
+    <value>Cài đặt</value>
+    <comment>Settings page title.</comment>
+  </data>
+  <data name="Settings_Appearance.Text" xml:space="preserve">
+    <value>Giao diện</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Theme.Text" xml:space="preserve">
+    <value>Chủ đề</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_ThemeHint.Text" xml:space="preserve">
+    <value>Sáng, tối hoặc giống Windows</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Chủ đề</value>
+    <comment>Accessible name of the theme box.</comment>
+  </data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve">
+    <value>Dùng cài đặt Windows</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve">
+    <value>Sáng</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve">
+    <value>Tối</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_Safety.Text" xml:space="preserve">
+    <value>An toàn</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_DryRun.Text" xml:space="preserve">
+    <value>Chạy thử</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_DryRunHint.Text" xml:space="preserve">
+    <value>Hiển thị những gì sẽ xảy ra mà không khởi chạy trình gỡ cài đặt hay xóa bất cứ thứ gì.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_DryRunSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Chạy thử</value>
+    <comment>Accessible name of the dry-run switch.</comment>
+  </data>
+  <data name="Settings_SafetyNote.Text" xml:space="preserve">
+    <value>Dù bạn chọn gì ở đây, thành phần hệ thống, runtime, trình điều khiển và thư mục hệ thống dùng chung sẽ không bao giờ được đề xuất xóa, và không có gì bị xóa khi chưa có xác nhận của bạn.</value>
+    <comment>Explains the fixed safety rules.</comment>
+  </data>
+  <data name="Settings_Files.Text" xml:space="preserve">
+    <value>Nhật ký và bản sao lưu</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_OpenLogs.Content" xml:space="preserve">
+    <value>Mở thư mục nhật ký</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_OpenBackups.Content" xml:space="preserve">
+    <value>Mở thư mục sao lưu registry</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_About.Text" xml:space="preserve">
+    <value>Giới thiệu</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Version.Text" xml:space="preserve">
+    <value>Phiên bản</value>
+    <comment>Label before the version number.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFiles" xml:space="preserve">
+    <value>Tệp và thư mục được chuyển vào Thùng rác.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFilesDeleted" xml:space="preserve">
+    <value>Tệp và thư mục bị xóa vĩnh viễn và không thể khôi phục, vì Thùng rác đã bị tắt trong Cài đặt.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeys" xml:space="preserve">
+    <value>Khóa registry được sao lưu thành tệp .reg trước khi xóa.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeysNoBackup" xml:space="preserve">
+    <value>Khóa registry bị xóa mà không sao lưu, vì sao lưu registry đã bị tắt trong Cài đặt.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_RestoreFiles" xml:space="preserve">
+    <value>Có thể khôi phục tệp và thư mục từ Thùng rác.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_FilesDeleted" xml:space="preserve">
+    <value>Tệp và thư mục đã bị xóa vĩnh viễn.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_RestoreKeys" xml:space="preserve">
+    <value>Có thể khôi phục khóa registry từ bản sao lưu.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_KeysNotBackedUp" xml:space="preserve">
+    <value>Khóa registry không được sao lưu.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Settings_RecycleBin.Text" xml:space="preserve">
+    <value>Chuyển tệp đã xóa vào Thùng rác</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_RecycleBinHint.Text" xml:space="preserve">
+    <value>Tệp và thư mục bạn xóa có thể được khôi phục từ Thùng rác.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_RecycleBinSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Chuyển tệp đã xóa vào Thùng rác</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Title" xml:space="preserve">
+    <value>Tệp đã xóa bị xóa vĩnh viễn</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Message" xml:space="preserve">
+    <value>Không thể khôi phục tệp và thư mục bạn xóa.</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmTitle" xml:space="preserve">
+    <value>Xóa vĩnh viễn tệp?</value>
+    <comment>Title of the warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmMessage" xml:space="preserve">
+    <value>Tệp và thư mục bạn xóa sẽ bị xóa vĩnh viễn thay vì vào Thùng rác. Bạn sẽ không thể khôi phục chúng.</value>
+    <comment>Warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_Backup.Text" xml:space="preserve">
+    <value>Sao lưu khóa registry trước khi xóa</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_BackupHint.Text" xml:space="preserve">
+    <value>Mỗi khóa được lưu thành tệp .reg trước, để có thể khôi phục.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_BackupSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sao lưu khóa registry trước khi xóa</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_BackupOff.Title" xml:space="preserve">
+    <value>Khóa registry bị xóa mà không sao lưu</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupOff.Message" xml:space="preserve">
+    <value>Không thể khôi phục khóa registry bạn xóa.</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupConfirmTitle" xml:space="preserve">
+    <value>Xóa khóa registry mà không sao lưu?</value>
+    <comment>Title of the warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_BackupConfirmMessage" xml:space="preserve">
+    <value>Khóa registry bạn xóa sẽ không được lưu thành tệp .reg trước. Bạn sẽ không thể khôi phục chúng.</value>
+    <comment>Warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_TurnOffButton" xml:space="preserve">
+    <value>Tắt</value>
+    <comment>Button that confirms turning off a safety setting.</comment>
+  </data>
+  <data name="Settings_KeepOnButton" xml:space="preserve">
+    <value>Giữ bật</value>
+    <comment>Button that keeps a safety setting on.</comment>
+  </data>
+  <data name="Settings_Protected.Text" xml:space="preserve">
+    <value>Ứng dụng được bảo vệ</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_ProtectedHint.Text" xml:space="preserve">
+    <value>Unclutter không bao giờ gỡ cài đặt ứng dụng có tên chứa một trong các tên này. Thành phần hệ thống, runtime của Microsoft, các phần của Windows và trình điều khiển luôn được bảo vệ và không được liệt kê ở đây.</value>
+    <comment>Explains the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.PlaceholderText" xml:space="preserve">
+    <value>Tên ứng dụng, ví dụ một phần của tên</value>
+    <comment>Placeholder of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Tên ứng dụng cần bảo vệ</value>
+    <comment>Accessible name of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedAdd.Content" xml:space="preserve">
+    <value>Bảo vệ</value>
+    <comment>Button that adds a protected app.</comment>
+  </data>
+  <data name="Settings_ProtectedEmpty.Text" xml:space="preserve">
+    <value>Bạn chưa bảo vệ ứng dụng nào.</value>
+    <comment>Shown when the protected apps list is empty.</comment>
+  </data>
+  <data name="Settings_ProtectedList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ứng dụng được bảo vệ</value>
+    <comment>Accessible name of the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedRemove" xml:space="preserve">
+    <value>Ngừng bảo vệ {0}</value>
+    <comment>Accessible name and tooltip of the remove button. {0} is the name.</comment>
+  </data>
+  <data name="Cleanup_FailureList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Các mục không thể xóa</value>
+    <comment>Accessible name of the list of failed items.</comment>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Đã xảy ra sự cố</value>
+    <comment>Title of the dialog shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Unclutter gặp sự cố không mong muốn. Chi tiết đã được lưu trong nhật ký. Bạn có thể tiếp tục dùng ứng dụng; nếu có gì bất thường, hãy khởi động lại.</value>
+    <comment>Shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_OpenLogs" xml:space="preserve">
+    <value>Mở thư mục nhật ký</value>
+    <comment>Button in the error dialog.</comment>
+  </data>
+  <data name="Error_Continue" xml:space="preserve">
+    <value>Tiếp tục</value>
+    <comment>Button that closes the error dialog.</comment>
+  </data>
+  <data name="AppList_Count_Other" xml:space="preserve">
+    <value>{0} ứng dụng</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="Leftovers_Selection_Other" xml:space="preserve">
+    <value>Đã chọn {0}/{1} · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_Other" xml:space="preserve">
+    <value>Xóa {0} mục?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_Done_Other" xml:space="preserve">
+    <value>Đã xóa {0} mục · {1}.</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_DryRun_Other" xml:space="preserve">
+    <value>Chạy thử: {0} mục lẽ ra đã bị xóa. Không có gì thay đổi.</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Settings_Language.Text" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+    <comment>Settings row title.</comment>
+  </data>
+  <data name="Settings_LanguageHint.Text" xml:space="preserve">
+    <value>Ngôn ngữ của Unclutter</value>
+    <comment>Settings row description.</comment>
+  </data>
+  <data name="Settings_LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+    <comment>Accessible name of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageSystem" xml:space="preserve">
+    <value>Dùng cài đặt Windows</value>
+    <comment>First item of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Title" xml:space="preserve">
+    <value>Khởi động lại để đổi ngôn ngữ</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Message" xml:space="preserve">
+    <value>Ngôn ngữ mới được dùng sau khi Unclutter khởi động lại.</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_RestartButton.Content" xml:space="preserve">
+    <value>Khởi động lại ngay</value>
+    <comment>Button that restarts the app.</comment>
+  </data>
+  <data name="AppList_Kind.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Loại ứng dụng</value>
+    <comment>Accessible name of the app type filter.</comment>
+  </data>
+  <data name="AppList_KindAll.Content" xml:space="preserve">
+    <value>Tất cả ứng dụng</value>
+    <comment>App type filter: every app.</comment>
+  </data>
+  <data name="AppList_KindDesktop.Content" xml:space="preserve">
+    <value>Ứng dụng máy tính</value>
+    <comment>App type filter: classic desktop apps.</comment>
+  </data>
+  <data name="AppList_KindStore.Content" xml:space="preserve">
+    <value>Ứng dụng Store</value>
+    <comment>App type filter: Microsoft Store and other app packages.</comment>
+  </data>
+  <data name="Uninstall_ConfirmPackageMessage" xml:space="preserve">
+    <value>Windows sẽ gỡ ứng dụng và dữ liệu của nó cho tài khoản của bạn. Sau đó Unclutter tìm những gì còn sót lại.</value>
+    <comment>Confirmation text before Windows removes an app package.</comment>
+  </data>
+  <data name="Uninstall_RunningPackage" xml:space="preserve">
+    <value>Đang gỡ {0}…</value>
+    <comment>Shown while Windows removes an app package; {0} is the app.</comment>
+  </data>
+  <data name="Uninstall_DryRunPackage" xml:space="preserve">
+    <value>Chạy thử: {0} không bị gỡ bỏ.</value>
+    <comment>{0} is the app.</comment>
+  </data>
+  <data name="Uninstall_PackageFailed" xml:space="preserve">
+    <value>Windows không thể gỡ {0}.</value>
+    <comment>{0} is the app; the reason from Windows follows.</comment>
+  </data>
+  <data name="Leftovers_ReasonPackageData" xml:space="preserve">
+    <value>Thư mục dữ liệu của ứng dụng</value>
+    <comment>Why a folder was found: the data folder of a removed app package.</comment>
+  </data>
+  <data name="AppList_SelectMode.Content" xml:space="preserve">
+    <value>Chọn ứng dụng</value>
+    <comment>Toggle button that lets the user check several apps to uninstall at once.</comment>
+  </data>
+  <data name="AppList_UninstallChecked.Content" xml:space="preserve">
+    <value>Gỡ cài đặt mục đã chọn</value>
+    <comment>Button that uninstalls every checked app.</comment>
+  </data>
+  <data name="AppList_Checked_Other" xml:space="preserve">
+    <value>Đã chọn {0} ứng dụng</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_Other" xml:space="preserve">
+    <value>Gỡ cài đặt {0} ứng dụng?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmMessage" xml:space="preserve">
+    <value>Các trình gỡ cài đặt chạy lần lượt, và một số có thể đặt câu hỏi cho bạn. Sau đó Unclutter tìm những gì chúng để lại.</value>
+    <comment>Confirmation text before several apps are uninstalled; the app names follow.</comment>
+  </data>
+  <data name="Batch_Title.Text" xml:space="preserve">
+    <value>Đang gỡ cài đặt ứng dụng</value>
+    <comment>Title of the page that uninstalls several apps.</comment>
+  </data>
+  <data name="Batch_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ứng dụng cần gỡ cài đặt</value>
+    <comment>Accessible name of the list of apps being uninstalled.</comment>
+  </data>
+  <data name="Batch_Progress" xml:space="preserve">
+    <value>Đang gỡ cài đặt ứng dụng {0}/{1}…</value>
+    <comment>{0} is the position of the current app, {1} the number of apps.</comment>
+  </data>
+  <data name="Batch_Summary" xml:space="preserve">
+    <value>Đã gỡ: {0}. Chưa gỡ: {1}.</value>
+    <comment>Shown when the batch is finished; {0} and {1} are numbers of apps.</comment>
+  </data>
+  <data name="Batch_Stop.Content" xml:space="preserve">
+    <value>Dừng</value>
+    <comment>Stops waiting for the current uninstaller and skips the apps not started yet.</comment>
+  </data>
+  <data name="Batch_Review.Content" xml:space="preserve">
+    <value>Xem lại mục còn sót</value>
+    <comment>Opens the combined list of what the removed apps left behind.</comment>
+  </data>
+  <data name="Batch_StatusWaiting" xml:space="preserve">
+    <value>Đang chờ</value>
+    <comment>Status of an app that has not been uninstalled yet.</comment>
+  </data>
+  <data name="Batch_StatusRunning" xml:space="preserve">
+    <value>Đang gỡ cài đặt…</value>
+    <comment>Status of the app being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusRemoved" xml:space="preserve">
+    <value>Đã gỡ</value>
+    <comment>Status of an app that was uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusNotRemoved" xml:space="preserve">
+    <value>Vẫn còn được cài đặt. Trình gỡ cài đặt có thể đã bị hủy.</value>
+    <comment>Status of an app whose uninstaller finished without removing it.</comment>
+  </data>
+  <data name="Batch_StatusCancelled" xml:space="preserve">
+    <value>Đã ngừng chờ. Trình gỡ cài đặt có thể vẫn đang chạy.</value>
+    <comment>Status after the user stopped the batch while this app was being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusTimedOut" xml:space="preserve">
+    <value>Trình gỡ cài đặt không hoàn tất kịp thời. Nó có thể vẫn đang chạy.</value>
+    <comment>Status of an app whose uninstaller took too long.</comment>
+  </data>
+  <data name="Batch_StatusFailed" xml:space="preserve">
+    <value>Không thể gỡ cài đặt.</value>
+    <comment>Status of an app that could not be uninstalled; a reason from Windows may follow.</comment>
+  </data>
+  <data name="Batch_StatusNoUninstaller" xml:space="preserve">
+    <value>Không tìm thấy trình gỡ cài đặt.</value>
+    <comment>Status of an app that has no uninstaller.</comment>
+  </data>
+  <data name="Batch_StatusDryRun" xml:space="preserve">
+    <value>Chạy thử: không bị gỡ.</value>
+    <comment>Status of an app in dry-run mode.</comment>
+  </data>
+  <data name="Batch_StatusProtected" xml:space="preserve">
+    <value>Được bảo vệ nên không bị gỡ cài đặt.</value>
+    <comment>Status of a protected app.</comment>
+  </data>
+  <data name="Batch_StatusSkipped" xml:space="preserve">
+    <value>Đã bỏ qua.</value>
+    <comment>Status of an app that was not started: the batch was stopped or the app was not closed.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_Other" xml:space="preserve">
+    <value>Mục còn sót của {0} ứng dụng</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Settings_Quiet.Text" xml:space="preserve">
+    <value>Gỡ cài đặt âm thầm</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_QuietHint.Text" xml:space="preserve">
+    <value>Gỡ cài đặt mà không hiện cửa sổ của trình gỡ cài đặt khi Unclutter biết cách. Nếu gỡ âm thầm không xóa được ứng dụng, bạn có thể thử lại với cửa sổ của trình gỡ cài đặt.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_QuietSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Gỡ cài đặt âm thầm</value>
+    <comment>Accessible name of the quiet uninstall switch.</comment>
+  </data>
+  <data name="Uninstall_ConfirmQuietMessage" xml:space="preserve">
+    <value>Unclutter sẽ gỡ cài đặt ứng dụng âm thầm, không hiện cửa sổ của trình gỡ cài đặt, rồi tìm những gì còn sót lại.</value>
+    <comment>Confirmation text when the uninstaller will run quietly.</comment>
+  </data>
+  <data name="Uninstall_RunningQuiet" xml:space="preserve">
+    <value>Đang gỡ cài đặt {0} âm thầm…</value>
+    <comment>Shown while an uninstaller runs quietly; {0} is the app.</comment>
+  </data>
+  <data name="Home_Orphans.Content" xml:space="preserve">
+    <value>Tìm mục còn sót</value>
+    <comment>Button that looks for what apps that are no longer installed left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansTitle" xml:space="preserve">
+    <value>Mục còn sót của ứng dụng đã gỡ</value>
+    <comment>Title of the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansHint" xml:space="preserve">
+    <value>Các mục này không thuộc ứng dụng đã cài đặt nào. Không có gì được chọn: chỉ chọn những gì bạn chắc là không còn cần.</value>
+    <comment>Hint above the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_ReasonMissingTarget" xml:space="preserve">
+    <value>Lối tắt có đích không còn</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyFolder" xml:space="preserve">
+    <value>Thư mục trống mà không ứng dụng đã cài đặt nào dùng</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyKey" xml:space="preserve">
+    <value>Khóa registry trống mà không ứng dụng đã cài đặt nào dùng</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNoOwner" xml:space="preserve">
+    <value>Không ứng dụng đã cài đặt nào dùng thư mục này, và nó không chứa chương trình</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenUninstallEntry" xml:space="preserve">
+    <value>Mục gỡ cài đặt mà trình gỡ cài đặt và thư mục đều không còn</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonOrphanedPackageData" xml:space="preserve">
+    <value>Dữ liệu của gói ứng dụng không còn được cài đặt</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Uninstall_RetryTitle" xml:space="preserve">
+    <value>{0} vẫn còn được cài đặt</value>
+    <comment>Title when a quiet uninstall did not remove the app. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryMessage" xml:space="preserve">
+    <value>Gỡ cài đặt âm thầm không xóa được {0}. Bạn có muốn chạy lại trình gỡ cài đặt của nó với cửa sổ, để xem và trả lời các câu hỏi của nó không?</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryButton" xml:space="preserve">
+    <value>Thử với cửa sổ của trình gỡ cài đặt</value>
+    <comment>Button that runs the uninstaller again with its window.</comment>
+  </data>
+  <data name="Uninstall_ElevationDeclined" xml:space="preserve">
+    <value>{0} chưa được gỡ cài đặt vì chưa được cấp quyền quản trị viên.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Batch_StatusElevationDeclined" xml:space="preserve">
+    <value>Chưa gỡ: chưa được cấp quyền quản trị viên.</value>
+    <comment>Status of an app in a batch uninstall.</comment>
+  </data>
+  <data name="Cleanup_FailureElevationDeclined" xml:space="preserve">
+    <value>chưa được cấp quyền quản trị viên</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="AppDetails_Panel.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Chi tiết ứng dụng</value>
+    <comment>Accessible name of the side panel that shows an app's details.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Đóng</value>
+    <comment>Accessible name of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Đóng</value>
+    <comment>Tooltip of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Hint.Text" xml:space="preserve">
+    <value>Đây là những gì Unclutter tìm thấy cho ứng dụng này trên PC này. Sau khi gỡ cài đặt, bạn chọn mục cần xóa.</value>
+    <comment>Explains the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Empty.Text" xml:space="preserve">
+    <value>Không tìm thấy gì cho ứng dụng này.</value>
+    <comment>Shown when nothing was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Uninstall.Content" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+    <comment>Button in the side panel that uninstalls the app.</comment>
+  </data>
+  <data name="AppDetails_Cancel.Content" xml:space="preserve">
+    <value>Hủy</value>
+    <comment>Button in the side panel that closes it without uninstalling.</comment>
+  </data>
+  <data name="AppDetails_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Tệp và mục của ứng dụng này</value>
+    <comment>Accessible name of the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Total_Other" xml:space="preserve">
+    <value>{0} mục · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_GroupApp" xml:space="preserve">
+    <value>Ứng dụng</value>
+    <comment>Group header in the app details panel for the app itself.</comment>
+  </data>
+  <data name="AppDetails_AppSize" xml:space="preserve">
+    <value>Kích thước do trình cài đặt báo cáo</value>
+    <comment>Explains that the size shown for the app comes from its installer.</comment>
+  </data>
+  <data name="Onboarding_Progress" xml:space="preserve">
+    <value>Bước {0}/{1}</value>
+    <comment>Step counter of the first-run tour; {0} is the current step, {1} the number of steps.</comment>
+  </data>
+  <data name="Onboarding_Skip.Content" xml:space="preserve">
+    <value>Bỏ qua</value>
+    <comment>Button that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Next" xml:space="preserve">
+    <value>Tiếp theo</value>
+    <comment>Button that shows the next step of the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Done" xml:space="preserve">
+    <value>Xong</value>
+    <comment>Button on the last step that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_List_Title" xml:space="preserve">
+    <value>Ứng dụng đã cài đặt của bạn</value>
+    <comment>Text of the first-run tour: list title.</comment>
+  </data>
+  <data name="Onboarding_List_Body" xml:space="preserve">
+    <value>Mọi thứ được cài đặt trên máy tính này đều có ở đây. Nhấp vào một ứng dụng để xem nó có gì trên máy và gỡ cài đặt từ bảng bên.</value>
+    <comment>Text of the first-run tour: list body.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Title" xml:space="preserve">
+    <value>Các cách khác để tìm ứng dụng</value>
+    <comment>Text of the first-run tour: buttons title.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Body" xml:space="preserve">
+    <value>Kéo chương trình, lối tắt hoặc thư mục cài đặt vào cửa sổ, hoặc duyệt tìm. Bạn cũng có thể tìm những gì các ứng dụng đã gỡ để lại.</value>
+    <comment>Text of the first-run tour: buttons body.</comment>
+  </data>
+  <data name="Onboarding_Safety_Title" xml:space="preserve">
+    <value>An toàn theo mặc định</value>
+    <comment>Text of the first-run tour: safety title.</comment>
+  </data>
+  <data name="Onboarding_Safety_Body" xml:space="preserve">
+    <value>Không có gì bị xóa nếu bạn chưa xác nhận, và các tệp đã xóa sẽ vào Thùng rác. Bạn có thể thay đổi điều này và hơn thế trong Cài đặt.</value>
+    <comment>Text of the first-run tour: safety body.</comment>
+  </data>
+  <data name="Update_Bar.Title" xml:space="preserve">
+    <value>Có bản cập nhật</value>
+    <comment>Title of the bar shown when a newer version is available.</comment>
+  </data>
+  <data name="Update_Available" xml:space="preserve">
+    <value>Đã có Unclutter {0}. Bạn đang dùng {1}.</value>
+    <comment>Update bar text and Settings status. {0} is the new version, {1} the running one.</comment>
+  </data>
+  <data name="Update_Install.Content" xml:space="preserve">
+    <value>Tải xuống và cài đặt</value>
+    <comment>Button in the update bar; downloads and starts the installer.</comment>
+  </data>
+  <data name="Update_ReleasePage.Content" xml:space="preserve">
+    <value>Xem có gì mới</value>
+    <comment>Link in the update bar to the release page on GitHub.</comment>
+  </data>
+  <data name="Update_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Đang tải bản cập nhật</value>
+    <comment>Accessible name of the download progress bar.</comment>
+  </data>
+  <data name="Update_Downloading" xml:space="preserve">
+    <value>Đang tải Unclutter {0}…</value>
+    <comment>Update bar text while downloading. {0} is the new version.</comment>
+  </data>
+  <data name="Update_InstallFailed" xml:space="preserve">
+    <value>Không thể tải xuống hoặc khởi chạy bản cập nhật. Hãy thử lại sau hoặc tải xuống từ trang phát hành.</value>
+    <comment>Update bar text when the download or installer failed.</comment>
+  </data>
+  <data name="Update_Checking" xml:space="preserve">
+    <value>Đang kiểm tra bản cập nhật…</value>
+    <comment>Settings status while checking for updates.</comment>
+  </data>
+  <data name="Update_UpToDate" xml:space="preserve">
+    <value>Unclutter đã là phiên bản mới nhất.</value>
+    <comment>Settings status when no newer version exists.</comment>
+  </data>
+  <data name="Update_CheckFailed" xml:space="preserve">
+    <value>Không thể kiểm tra bản cập nhật. Hãy kiểm tra kết nối Internet rồi thử lại.</value>
+    <comment>Settings status when the update check failed.</comment>
+  </data>
+  <data name="Settings_Updates.Text" xml:space="preserve">
+    <value>Kiểm tra bản cập nhật</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_UpdatesHint.Text" xml:space="preserve">
+    <value>Khi khởi động, Unclutter hỏi GitHub xem có phiên bản mới hơn không. Không có gì được tải xuống hoặc cài đặt cho đến khi bạn chọn.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_UpdatesSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Kiểm tra bản cập nhật</value>
+    <comment>Accessible name of the update check switch.</comment>
+  </data>
+  <data name="Settings_CheckNow.Content" xml:space="preserve">
+    <value>Kiểm tra ngay</value>
+    <comment>Button.</comment>
+  </data>
+</root>

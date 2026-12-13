@@ -1,0 +1,1114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Application name shown in the window title and taskbar.</comment>
+  </data>
+  <data name="AppTitleBar.Title" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Text in the custom title bar.</comment>
+  </data>
+  <data name="AppTitleBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Unclutter</value>
+    <comment>Accessible name of the custom title bar.</comment>
+  </data>
+  <data name="AppList_Title.Text" xml:space="preserve">
+    <value>Installerede apps</value>
+    <comment>Heading of the installed apps list.</comment>
+  </data>
+  <data name="AppList_Search.PlaceholderText" xml:space="preserve">
+    <value>Søg</value>
+    <comment>Placeholder of the search box.</comment>
+  </data>
+  <data name="AppList_Search.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Søg efter apps</value>
+    <comment>Accessible name of the search box.</comment>
+  </data>
+  <data name="AppList_Sort.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sortér efter</value>
+    <comment>Accessible name of the sort menu.</comment>
+  </data>
+  <data name="AppList_Sort.PlaceholderText" xml:space="preserve">
+    <value>Sortér efter</value>
+    <comment>Placeholder of the sort menu.</comment>
+  </data>
+  <data name="AppList_SortName.Content" xml:space="preserve">
+    <value>Navn</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortSize.Content" xml:space="preserve">
+    <value>Størrelse</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_SortDate.Content" xml:space="preserve">
+    <value>Installationsdato</value>
+    <comment>Sort option.</comment>
+  </data>
+  <data name="AppList_ShowProtected.Content" xml:space="preserve">
+    <value>Vis systemkomponenter</value>
+    <comment>Check box that also lists protected apps such as runtimes and drivers.</comment>
+  </data>
+  <data name="AppList_Error.Title" xml:space="preserve">
+    <value>De installerede apps kunne ikke læses</value>
+    <comment>Title of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Error.Message" xml:space="preserve">
+    <value>Se loggen for detaljer, og prøv derefter igen.</value>
+    <comment>Message of the error shown when the app list cannot be loaded.</comment>
+  </data>
+  <data name="AppList_Retry.Content" xml:space="preserve">
+    <value>Prøv igen</value>
+    <comment>Button that reloads the app list after an error.</comment>
+  </data>
+  <data name="AppList_ColumnName.Text" xml:space="preserve">
+    <value>Navn</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnVersion.Text" xml:space="preserve">
+    <value>Version</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnSize.Text" xml:space="preserve">
+    <value>Størrelse</value>
+    <comment>Column header.</comment>
+  </data>
+  <data name="AppList_ColumnDate.Text" xml:space="preserve">
+    <value>Installeret</value>
+    <comment>Column header for the install date.</comment>
+  </data>
+  <data name="AppList_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Installerede apps</value>
+    <comment>Accessible name of the app list.</comment>
+  </data>
+  <data name="AppList_Loading.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Indlæser installerede apps</value>
+    <comment>Accessible name of the loading indicator.</comment>
+  </data>
+  <data name="AppList_Empty.Text" xml:space="preserve">
+    <value>Ingen apps matcher din søgning.</value>
+    <comment>Shown when the list is empty.</comment>
+  </data>
+  <data name="Home_DropZone.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Slipområde: træk en app hertil for at afinstallere den</value>
+    <comment>Accessible name of the drop area.</comment>
+  </data>
+  <data name="Home_DropTitle.Text" xml:space="preserve">
+    <value>Træk en app hertil for at afinstallere den</value>
+    <comment>Main text of the drop area.</comment>
+  </data>
+  <data name="Home_DropHint.Text" xml:space="preserve">
+    <value>Dens program, en genvej til det eller dens installationsmappe</value>
+    <comment>Hint below the main text of the drop area.</comment>
+  </data>
+  <data name="Home_Choose.Content" xml:space="preserve">
+    <value>Vælg anden</value>
+    <comment>Button that opens a file picker for a program or shortcut.</comment>
+  </data>
+  <data name="Match_FailedTitle" xml:space="preserve">
+    <value>Ingen app fundet</value>
+    <comment>Title shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_NoMatch" xml:space="preserve">
+    <value>Dette hører ikke til nogen installeret app. Prøv appens hovedprogram, en genvej til det eller dens installationsmappe, eller gennemse de installerede apps.</value>
+    <comment>Shown when a dropped item matches no installed app.</comment>
+  </data>
+  <data name="Match_ShortcutNotResolved" xml:space="preserve">
+    <value>Genvejen kan ikke læses eller peger ikke på et program.</value>
+    <comment>Shown when a dropped shortcut can't be resolved.</comment>
+  </data>
+  <data name="Match_Unsupported" xml:space="preserve">
+    <value>Slip et program (.exe), en genvej (.lnk) eller en mappe.</value>
+    <comment>Shown when the dropped item is not supported.</comment>
+  </data>
+  <data name="Match_ProtectedTitle" xml:space="preserve">
+    <value>Beskyttet app</value>
+    <comment>Title shown when the dropped item belongs to a protected app.</comment>
+  </data>
+  <data name="Match_Protected" xml:space="preserve">
+    <value>{0} er beskyttet. Unclutter fjerner ikke systemkomponenter, runtimes, drivere eller apps, du har beskyttet i Indstillinger.</value>
+    <comment>Shown when the dropped item belongs to a protected app. {0} is the app name.</comment>
+  </data>
+  <data name="Match_ErrorTitle" xml:space="preserve">
+    <value>Noget gik galt</value>
+    <comment>Title of an unexpected error.</comment>
+  </data>
+  <data name="Match_Error" xml:space="preserve">
+    <value>Det lykkedes ikke at finde appen. Se loggen for detaljer.</value>
+    <comment>Shown when matching fails unexpectedly.</comment>
+  </data>
+  <data name="Home_StopWaiting.Content" xml:space="preserve">
+    <value>Stop med at vente</value>
+    <comment>Button that stops waiting for an app's uninstaller.</comment>
+  </data>
+  <data name="Home_UninstallProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Afinstallerer</value>
+    <comment>Accessible name of the progress ring while an uninstaller runs.</comment>
+  </data>
+  <data name="Uninstall_ConfirmTitle" xml:space="preserve">
+    <value>Afinstallér {0}?</value>
+    <comment>Title of the uninstall confirmation. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_ConfirmMessage" xml:space="preserve">
+    <value>Unclutter starter appens egen afinstallationsprogram. Følg dets trin; Unclutter venter, til det er færdigt.</value>
+    <comment>Body of the uninstall confirmation.</comment>
+  </data>
+  <data name="Uninstall_ConfirmButton" xml:space="preserve">
+    <value>Afinstallér</value>
+    <comment>Confirms uninstalling.</comment>
+  </data>
+  <data name="Uninstall_CancelButton" xml:space="preserve">
+    <value>Annullér</value>
+    <comment>Closes the confirmation without uninstalling.</comment>
+  </data>
+  <data name="Uninstall_Running" xml:space="preserve">
+    <value>Venter på, at afinstallationsprogrammet for {0} bliver færdigt…</value>
+    <comment>Shown while the uninstaller runs. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RemovedTitle" xml:space="preserve">
+    <value>Afinstalleret</value>
+    <comment>Title when the app was removed.</comment>
+  </data>
+  <data name="Uninstall_Removed" xml:space="preserve">
+    <value>{0} blev afinstalleret.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NotRemovedTitle" xml:space="preserve">
+    <value>Stadig installeret</value>
+    <comment>Title when the app is still installed after its uninstaller ran.</comment>
+  </data>
+  <data name="Uninstall_NotRemoved" xml:space="preserve">
+    <value>Afinstallationsprogrammet blev færdigt, men {0} er stadig installeret. Det kan være blevet annulleret.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_StoppedTitle" xml:space="preserve">
+    <value>Holdt op med at vente</value>
+    <comment>Title when Unclutter stopped waiting for the uninstaller.</comment>
+  </data>
+  <data name="Uninstall_Stopped" xml:space="preserve">
+    <value>Unclutter holdt op med at vente på afinstallationsprogrammet for {0}. Det kører måske stadig.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_TimedOut" xml:space="preserve">
+    <value>Afinstallationsprogrammet for {0} blev ikke færdigt i tide. Det kører måske stadig.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_FailedTitle" xml:space="preserve">
+    <value>Kunne ikke afinstallere</value>
+    <comment>Title when the uninstaller could not run.</comment>
+  </data>
+  <data name="Uninstall_Failed" xml:space="preserve">
+    <value>Afinstallationsprogrammet for {0} kunne ikke startes.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_NoUninstaller" xml:space="preserve">
+    <value>{0} har intet afinstallationsprogram.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_DryRunTitle" xml:space="preserve">
+    <value>Prøvekørsel</value>
+    <comment>Title when nothing was run because of dry-run mode.</comment>
+  </data>
+  <data name="Uninstall_DryRun" xml:space="preserve">
+    <value>Prøvekørsel: afinstallationsprogrammet for {0} blev ikke startet.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RestartRequired" xml:space="preserve">
+    <value>Genstart Windows for at gøre det færdigt.</value>
+    <comment>Appended when the uninstaller asks for a restart.</comment>
+  </data>
+  <data name="Uninstall_Error" xml:space="preserve">
+    <value>Afinstallationen mislykkedes. Se loggen for detaljer.</value>
+    <comment>Shown when uninstalling fails unexpectedly.</comment>
+  </data>
+  <data name="Leftovers_Title" xml:space="preserve">
+    <value>Rester af {0}</value>
+    <comment>Title of the leftovers screen. {0} is the app name.</comment>
+  </data>
+  <data name="Leftovers_Hint" xml:space="preserve">
+    <value>Gennemgå, hvad appen har efterladt. Elementer, der er fundet med høj sikkerhed, er markeret.</value>
+    <comment>Hint above the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Rester</value>
+    <comment>Accessible name of the leftovers list.</comment>
+  </data>
+  <data name="Leftovers_Scanning.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Leder efter rester</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Leftovers_ScanningText.Text" xml:space="preserve">
+    <value>Leder efter rester…</value>
+    <comment>Shown while scanning.</comment>
+  </data>
+  <data name="Leftovers_Empty.Text" xml:space="preserve">
+    <value>Der blev ikke efterladt noget.</value>
+    <comment>Shown when no leftovers were found.</comment>
+  </data>
+  <data name="Leftovers_Error.Title" xml:space="preserve">
+    <value>Noget gik galt</value>
+    <comment>Title of the scan error.</comment>
+  </data>
+  <data name="Leftovers_Error.Message" xml:space="preserve">
+    <value>Det lykkedes ikke at lede efter rester. Se loggen for detaljer.</value>
+    <comment>Shown when scanning fails.</comment>
+  </data>
+  <data name="Leftovers_Done.Content" xml:space="preserve">
+    <value>Færdig</value>
+    <comment>Button that returns to the home screen.</comment>
+  </data>
+  <data name="Leftovers_GroupFiles" xml:space="preserve">
+    <value>Mapper og filer</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupShortcuts" xml:space="preserve">
+    <value>Genveje</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_GroupRegistry" xml:space="preserve">
+    <value>Registreringsdatabase</value>
+    <comment>Group header.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceHigh" xml:space="preserve">
+    <value>Høj</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceMedium" xml:space="preserve">
+    <value>Middel</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ConfidenceLow" xml:space="preserve">
+    <value>Lav</value>
+    <comment>Confidence badge.</comment>
+  </data>
+  <data name="Leftovers_ReasonInstallFolder" xml:space="preserve">
+    <value>Appens installationsmappe</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterApp" xml:space="preserve">
+    <value>Opkaldt efter appen</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNamedAfterAppVersion" xml:space="preserve">
+    <value>Opkaldt efter appen og en version</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonPublisherFolder" xml:space="preserve">
+    <value>Udgiverens mappe; ingen anden app fra denne udgiver er installeret</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonShortcutToApp" xml:space="preserve">
+    <value>Genvej til appen</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenShortcut" xml:space="preserve">
+    <value>Genvej opkaldt efter appen; dens mål findes ikke mere</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonUninstallEntry" xml:space="preserve">
+    <value>Appens afinstallationspost</value>
+    <comment>Why the item was found.</comment>
+  </data>
+  <data name="Processes_RunningTitle" xml:space="preserve">
+    <value>{0} kører</value>
+    <comment>Title when the app has running processes. {0} is the app name.</comment>
+  </data>
+  <data name="Processes_RunningMessage" xml:space="preserve">
+    <value>Luk den, før du afinstallerer. Gem dit arbejde først. Disse programmer bliver bedt om at lukke:</value>
+    <comment>Body of the running-app dialog; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_CloseButton" xml:space="preserve">
+    <value>Luk apps</value>
+    <comment>Asks the running programs to close.</comment>
+  </data>
+  <data name="Processes_StillRunningTitle" xml:space="preserve">
+    <value>Nogle programmer kører stadig</value>
+    <comment>Title when programs did not close.</comment>
+  </data>
+  <data name="Processes_ForceMessage" xml:space="preserve">
+    <value>Disse programmer blev ikke lukket. Tvungen lukning afslutter dem med det samme: ikke-gemt arbejde i dem går tabt.</value>
+    <comment>Warning before force closing; a list of programs follows.</comment>
+  </data>
+  <data name="Processes_ForceButton" xml:space="preserve">
+    <value>Tving lukning</value>
+    <comment>Ends the programs at once.</comment>
+  </data>
+  <data name="Processes_CouldNotClose" xml:space="preserve">
+    <value>Disse programmer kunne ikke lukkes, så appen blev ikke afinstalleret. Luk dem, og prøv igen.</value>
+    <comment>Shown when programs survive force closing; a list follows.</comment>
+  </data>
+  <data name="Processes_OkButton" xml:space="preserve">
+    <value>OK</value>
+    <comment>Closes an information dialog.</comment>
+  </data>
+  <data name="Leftovers_Remove.Content" xml:space="preserve">
+    <value>Fjern valgte</value>
+    <comment>Removes the selected leftovers.</comment>
+  </data>
+  <data name="Cleanup_ConfirmButton" xml:space="preserve">
+    <value>Fjern</value>
+    <comment>Confirms the cleanup.</comment>
+  </data>
+  <data name="Cleanup_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Fjerner rester</value>
+    <comment>Accessible name of the progress ring.</comment>
+  </data>
+  <data name="Cleanup_ProgressText.Text" xml:space="preserve">
+    <value>Fjerner rester…</value>
+    <comment>Shown while removing.</comment>
+  </data>
+  <data name="Cleanup_DoneTitle" xml:space="preserve">
+    <value>Ryddet op</value>
+    <comment>Title after a successful cleanup.</comment>
+  </data>
+  <data name="Cleanup_PartlyDoneTitle" xml:space="preserve">
+    <value>Delvist ryddet op</value>
+    <comment>Title when some items could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailedTitle" xml:space="preserve">
+    <value>Oprydningen mislykkedes</value>
+    <comment>Title when the cleanup failed.</comment>
+  </data>
+  <data name="Cleanup_DryRunTitle" xml:space="preserve">
+    <value>Prøvekørsel</value>
+    <comment>Title after a dry run.</comment>
+  </data>
+  <data name="Cleanup_Error" xml:space="preserve">
+    <value>Det lykkedes ikke at fjerne resterne. Se loggen for detaljer.</value>
+    <comment>Shown when the cleanup fails unexpectedly.</comment>
+  </data>
+  <data name="Cleanup_OpenBackup.Content" xml:space="preserve">
+    <value>Åbn mappen med sikkerhedskopier af registreringsdatabasen</value>
+    <comment>Opens the folder with the .reg backups.</comment>
+  </data>
+  <data name="Cleanup_Failures.Title" xml:space="preserve">
+    <value>Nogle elementer kunne ikke fjernes</value>
+    <comment>Title of the list of items that could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureInUse" xml:space="preserve">
+    <value>bruges af et andet program</value>
+    <comment>Why an item could not be removed; followed by file names.</comment>
+  </data>
+  <data name="Cleanup_FailureAccessDenied" xml:space="preserve">
+    <value>adgang nægtet</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Cleanup_FailureBackupFailed" xml:space="preserve">
+    <value>kunne ikke sikkerhedskopieres, så den blev beholdt</value>
+    <comment>Why a registry key was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureProtected" xml:space="preserve">
+    <value>beskyttet; fjernes aldrig</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="Cleanup_FailureOther" xml:space="preserve">
+    <value>kunne ikke fjernes</value>
+    <comment>Why an item could not be removed.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Indstillinger</value>
+    <comment>Accessible name of the settings button.</comment>
+  </data>
+  <data name="Home_Settings.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Indstillinger</value>
+    <comment>Tooltip of the settings button.</comment>
+  </data>
+  <data name="Home_DryRun.Title" xml:space="preserve">
+    <value>Prøvekørsel er slået til</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Home_DryRun.Message" xml:space="preserve">
+    <value>Afinstallationsprogrammer startes ikke, og intet fjernes. Slå det fra i Indstillinger.</value>
+    <comment>Shown on the home screen in dry-run mode.</comment>
+  </data>
+  <data name="Settings_Title.Text" xml:space="preserve">
+    <value>Indstillinger</value>
+    <comment>Settings page title.</comment>
+  </data>
+  <data name="Settings_Appearance.Text" xml:space="preserve">
+    <value>Udseende</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Theme.Text" xml:space="preserve">
+    <value>Tema</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_ThemeHint.Text" xml:space="preserve">
+    <value>Lyst, mørkt eller det samme som Windows</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Tema</value>
+    <comment>Accessible name of the theme box.</comment>
+  </data>
+  <data name="Settings_ThemeSystem.Content" xml:space="preserve">
+    <value>Brug Windows-indstillingen</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeLight.Content" xml:space="preserve">
+    <value>Lyst</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_ThemeDark.Content" xml:space="preserve">
+    <value>Mørkt</value>
+    <comment>Theme option.</comment>
+  </data>
+  <data name="Settings_Safety.Text" xml:space="preserve">
+    <value>Sikkerhed</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_DryRun.Text" xml:space="preserve">
+    <value>Prøvekørsel</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_DryRunHint.Text" xml:space="preserve">
+    <value>Vis, hvad der ville ske, uden at starte afinstallationsprogrammer eller fjerne noget.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_DryRunSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Prøvekørsel</value>
+    <comment>Accessible name of the dry-run switch.</comment>
+  </data>
+  <data name="Settings_SafetyNote.Text" xml:space="preserve">
+    <value>Uanset hvad du vælger her, tilbydes systemkomponenter, runtimes, drivere og delte systemmapper aldrig til fjernelse, og intet fjernes uden din bekræftelse.</value>
+    <comment>Explains the fixed safety rules.</comment>
+  </data>
+  <data name="Settings_Files.Text" xml:space="preserve">
+    <value>Logfiler og sikkerhedskopier</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_OpenLogs.Content" xml:space="preserve">
+    <value>Åbn logmappen</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_OpenBackups.Content" xml:space="preserve">
+    <value>Åbn mappen med sikkerhedskopier af registreringsdatabasen</value>
+    <comment>Button.</comment>
+  </data>
+  <data name="Settings_About.Text" xml:space="preserve">
+    <value>Om</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_Version.Text" xml:space="preserve">
+    <value>Version</value>
+    <comment>Label before the version number.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFiles" xml:space="preserve">
+    <value>Filer og mapper flyttes til papirkurven.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmFilesDeleted" xml:space="preserve">
+    <value>Filer og mapper slettes permanent og kan ikke gendannes, fordi papirkurven er slået fra i Indstillinger.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeys" xml:space="preserve">
+    <value>Registreringsnøgler sikkerhedskopieres som .reg-filer, før de fjernes.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_ConfirmKeysNoBackup" xml:space="preserve">
+    <value>Registreringsnøgler fjernes uden sikkerhedskopi, fordi sikkerhedskopiering af registreringsdatabasen er slået fra i Indstillinger.</value>
+    <comment>Part of the cleanup confirmation.</comment>
+  </data>
+  <data name="Cleanup_RestoreFiles" xml:space="preserve">
+    <value>Filer og mapper kan gendannes fra papirkurven.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_FilesDeleted" xml:space="preserve">
+    <value>Filer og mapper blev slettet permanent.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_RestoreKeys" xml:space="preserve">
+    <value>Registreringsnøgler kan gendannes fra deres sikkerhedskopi.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Cleanup_KeysNotBackedUp" xml:space="preserve">
+    <value>Registreringsnøgler blev ikke sikkerhedskopieret.</value>
+    <comment>Part of the cleanup result.</comment>
+  </data>
+  <data name="Settings_RecycleBin.Text" xml:space="preserve">
+    <value>Flyt fjernede filer til papirkurven</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_RecycleBinHint.Text" xml:space="preserve">
+    <value>Filer og mapper, du fjerner, kan gendannes fra papirkurven.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_RecycleBinSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Flyt fjernede filer til papirkurven</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Title" xml:space="preserve">
+    <value>Fjernede filer slettes permanent</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinOff.Message" xml:space="preserve">
+    <value>Filer og mapper, du fjerner, kan ikke gendannes.</value>
+    <comment>Warning while the Recycle Bin setting is off.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmTitle" xml:space="preserve">
+    <value>Slet filer permanent?</value>
+    <comment>Title of the warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_RecycleBinConfirmMessage" xml:space="preserve">
+    <value>Filer og mapper, du fjerner, slettes permanent i stedet for at komme i papirkurven. Du kan ikke gendanne dem.</value>
+    <comment>Warning before turning off the Recycle Bin.</comment>
+  </data>
+  <data name="Settings_Backup.Text" xml:space="preserve">
+    <value>Sikkerhedskopiér registreringsnøgler, før de fjernes</value>
+    <comment>Setting name.</comment>
+  </data>
+  <data name="Settings_BackupHint.Text" xml:space="preserve">
+    <value>Hver nøgle gemmes først som en .reg-fil, så den kan gendannes.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_BackupSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sikkerhedskopiér registreringsnøgler, før de fjernes</value>
+    <comment>Accessible name of the switch.</comment>
+  </data>
+  <data name="Settings_BackupOff.Title" xml:space="preserve">
+    <value>Registreringsnøgler fjernes uden sikkerhedskopi</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupOff.Message" xml:space="preserve">
+    <value>Registreringsnøgler, du fjerner, kan ikke gendannes.</value>
+    <comment>Warning while registry backups are off.</comment>
+  </data>
+  <data name="Settings_BackupConfirmTitle" xml:space="preserve">
+    <value>Fjern registreringsnøgler uden sikkerhedskopi?</value>
+    <comment>Title of the warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_BackupConfirmMessage" xml:space="preserve">
+    <value>Registreringsnøgler, du fjerner, gemmes ikke først som .reg-filer. Du kan ikke gendanne dem.</value>
+    <comment>Warning before turning off registry backups.</comment>
+  </data>
+  <data name="Settings_TurnOffButton" xml:space="preserve">
+    <value>Slå fra</value>
+    <comment>Button that confirms turning off a safety setting.</comment>
+  </data>
+  <data name="Settings_KeepOnButton" xml:space="preserve">
+    <value>Behold slået til</value>
+    <comment>Button that keeps a safety setting on.</comment>
+  </data>
+  <data name="Settings_Protected.Text" xml:space="preserve">
+    <value>Beskyttede apps</value>
+    <comment>Section header.</comment>
+  </data>
+  <data name="Settings_ProtectedHint.Text" xml:space="preserve">
+    <value>Unclutter afinstallerer aldrig en app, hvis navn indeholder et af disse navne. Systemkomponenter, Microsoft-runtimes og Windows-dele samt drivere er altid beskyttet og vises ikke her.</value>
+    <comment>Explains the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.PlaceholderText" xml:space="preserve">
+    <value>Appens navn, f.eks. en del af det</value>
+    <comment>Placeholder of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Navn på app, der skal beskyttes</value>
+    <comment>Accessible name of the protected app box.</comment>
+  </data>
+  <data name="Settings_ProtectedAdd.Content" xml:space="preserve">
+    <value>Beskyt</value>
+    <comment>Button that adds a protected app.</comment>
+  </data>
+  <data name="Settings_ProtectedEmpty.Text" xml:space="preserve">
+    <value>Du har ikke beskyttet nogen apps endnu.</value>
+    <comment>Shown when the protected apps list is empty.</comment>
+  </data>
+  <data name="Settings_ProtectedList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Beskyttede apps</value>
+    <comment>Accessible name of the protected apps list.</comment>
+  </data>
+  <data name="Settings_ProtectedRemove" xml:space="preserve">
+    <value>Stop med at beskytte {0}</value>
+    <comment>Accessible name and tooltip of the remove button. {0} is the name.</comment>
+  </data>
+  <data name="Cleanup_FailureList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Elementer, der ikke kunne fjernes</value>
+    <comment>Accessible name of the list of failed items.</comment>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Noget gik galt</value>
+    <comment>Title of the dialog shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Unclutter stødte på et uventet problem. Detaljerne er gemt i loggen. Du kan fortsætte med at bruge appen; genstart den, hvis noget ser forkert ud.</value>
+    <comment>Shown after an unexpected error.</comment>
+  </data>
+  <data name="Error_OpenLogs" xml:space="preserve">
+    <value>Åbn logmappen</value>
+    <comment>Button in the error dialog.</comment>
+  </data>
+  <data name="Error_Continue" xml:space="preserve">
+    <value>Fortsæt</value>
+    <comment>Button that closes the error dialog.</comment>
+  </data>
+  <data name="AppList_Count_One" xml:space="preserve">
+    <value>{0} app</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Count_Other" xml:space="preserve">
+    <value>{0} apps</value>
+    <comment>Number of apps in the list; {0} is the count.</comment>
+  </data>
+  <data name="Leftovers_Selection_One" xml:space="preserve">
+    <value>{0} af {1} valgt · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Leftovers_Selection_Other" xml:space="preserve">
+    <value>{0} af {1} valgt · {2}</value>
+    <comment>{0} selected items, {1} all items, {2} total size.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_One" xml:space="preserve">
+    <value>Fjern {0} element?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_ConfirmTitle_Other" xml:space="preserve">
+    <value>Fjern {0} elementer?</value>
+    <comment>Title of the confirmation; {0} is the count.</comment>
+  </data>
+  <data name="Cleanup_Done_One" xml:space="preserve">
+    <value>{0} element fjernet · {1}.</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_Done_Other" xml:space="preserve">
+    <value>{0} elementer fjernet · {1}.</value>
+    <comment>{0} is the count, {1} the total size.</comment>
+  </data>
+  <data name="Cleanup_DryRun_One" xml:space="preserve">
+    <value>Prøvekørsel: {0} element ville være blevet fjernet. Intet blev ændret.</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Cleanup_DryRun_Other" xml:space="preserve">
+    <value>Prøvekørsel: {0} elementer ville være blevet fjernet. Intet blev ændret.</value>
+    <comment>{0} is the count.</comment>
+  </data>
+  <data name="Settings_Language.Text" xml:space="preserve">
+    <value>Sprog</value>
+    <comment>Settings row title.</comment>
+  </data>
+  <data name="Settings_LanguageHint.Text" xml:space="preserve">
+    <value>Sproget i Unclutter</value>
+    <comment>Settings row description.</comment>
+  </data>
+  <data name="Settings_LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sprog</value>
+    <comment>Accessible name of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageSystem" xml:space="preserve">
+    <value>Brug Windows-indstillingen</value>
+    <comment>First item of the language list.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Title" xml:space="preserve">
+    <value>Genstart for at skifte sprog</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_LanguageRestart.Message" xml:space="preserve">
+    <value>Det nye sprog bruges, når Unclutter er genstartet.</value>
+    <comment>Shown after the language was changed.</comment>
+  </data>
+  <data name="Settings_RestartButton.Content" xml:space="preserve">
+    <value>Genstart nu</value>
+    <comment>Button that restarts the app.</comment>
+  </data>
+  <data name="AppList_Kind.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Apptype</value>
+    <comment>Accessible name of the app type filter.</comment>
+  </data>
+  <data name="AppList_KindAll.Content" xml:space="preserve">
+    <value>Alle apps</value>
+    <comment>App type filter: every app.</comment>
+  </data>
+  <data name="AppList_KindDesktop.Content" xml:space="preserve">
+    <value>Skrivebordsapps</value>
+    <comment>App type filter: classic desktop apps.</comment>
+  </data>
+  <data name="AppList_KindStore.Content" xml:space="preserve">
+    <value>Store-apps</value>
+    <comment>App type filter: Microsoft Store and other app packages.</comment>
+  </data>
+  <data name="Uninstall_ConfirmPackageMessage" xml:space="preserve">
+    <value>Windows fjerner appen og dens data for din konto. Derefter leder Unclutter efter det, der blev efterladt.</value>
+    <comment>Confirmation text before Windows removes an app package.</comment>
+  </data>
+  <data name="Uninstall_RunningPackage" xml:space="preserve">
+    <value>Fjerner {0}…</value>
+    <comment>Shown while Windows removes an app package; {0} is the app.</comment>
+  </data>
+  <data name="Uninstall_DryRunPackage" xml:space="preserve">
+    <value>Prøvekørsel: {0} blev ikke fjernet.</value>
+    <comment>{0} is the app.</comment>
+  </data>
+  <data name="Uninstall_PackageFailed" xml:space="preserve">
+    <value>Windows kunne ikke fjerne {0}.</value>
+    <comment>{0} is the app; the reason from Windows follows.</comment>
+  </data>
+  <data name="Leftovers_ReasonPackageData" xml:space="preserve">
+    <value>Appens datamappe</value>
+    <comment>Why a folder was found: the data folder of a removed app package.</comment>
+  </data>
+  <data name="AppList_SelectMode.Content" xml:space="preserve">
+    <value>Vælg apps</value>
+    <comment>Toggle button that lets the user check several apps to uninstall at once.</comment>
+  </data>
+  <data name="AppList_UninstallChecked.Content" xml:space="preserve">
+    <value>Afinstallér valgte</value>
+    <comment>Button that uninstalls every checked app.</comment>
+  </data>
+  <data name="AppList_Checked_One" xml:space="preserve">
+    <value>{0} app valgt</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="AppList_Checked_Other" xml:space="preserve">
+    <value>{0} apps valgt</value>
+    <comment>Number of checked apps; {0} is the count.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_One" xml:space="preserve">
+    <value>Afinstallér {0} app?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmTitle_Other" xml:space="preserve">
+    <value>Afinstallér {0} apps?</value>
+    <comment>Confirmation title; {0} is the number of apps.</comment>
+  </data>
+  <data name="Batch_ConfirmMessage" xml:space="preserve">
+    <value>Deres afinstallationsprogrammer kører et ad gangen, og nogle stiller måske spørgsmål. Derefter leder Unclutter efter det, de efterlod.</value>
+    <comment>Confirmation text before several apps are uninstalled; the app names follow.</comment>
+  </data>
+  <data name="Batch_Title.Text" xml:space="preserve">
+    <value>Afinstallerer apps</value>
+    <comment>Title of the page that uninstalls several apps.</comment>
+  </data>
+  <data name="Batch_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Apps, der skal afinstalleres</value>
+    <comment>Accessible name of the list of apps being uninstalled.</comment>
+  </data>
+  <data name="Batch_Progress" xml:space="preserve">
+    <value>Afinstallerer app {0} af {1}…</value>
+    <comment>{0} is the position of the current app, {1} the number of apps.</comment>
+  </data>
+  <data name="Batch_Summary" xml:space="preserve">
+    <value>Fjernet: {0}. Ikke fjernet: {1}.</value>
+    <comment>Shown when the batch is finished; {0} and {1} are numbers of apps.</comment>
+  </data>
+  <data name="Batch_Stop.Content" xml:space="preserve">
+    <value>Stop</value>
+    <comment>Stops waiting for the current uninstaller and skips the apps not started yet.</comment>
+  </data>
+  <data name="Batch_Review.Content" xml:space="preserve">
+    <value>Gennemgå rester</value>
+    <comment>Opens the combined list of what the removed apps left behind.</comment>
+  </data>
+  <data name="Batch_StatusWaiting" xml:space="preserve">
+    <value>Venter</value>
+    <comment>Status of an app that has not been uninstalled yet.</comment>
+  </data>
+  <data name="Batch_StatusRunning" xml:space="preserve">
+    <value>Afinstallerer…</value>
+    <comment>Status of the app being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusRemoved" xml:space="preserve">
+    <value>Fjernet</value>
+    <comment>Status of an app that was uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusNotRemoved" xml:space="preserve">
+    <value>Stadig installeret. Afinstallationsprogrammet kan være blevet annulleret.</value>
+    <comment>Status of an app whose uninstaller finished without removing it.</comment>
+  </data>
+  <data name="Batch_StatusCancelled" xml:space="preserve">
+    <value>Holdt op med at vente. Afinstallationsprogrammet kører måske stadig.</value>
+    <comment>Status after the user stopped the batch while this app was being uninstalled.</comment>
+  </data>
+  <data name="Batch_StatusTimedOut" xml:space="preserve">
+    <value>Afinstallationsprogrammet blev ikke færdigt i tide. Det kører måske stadig.</value>
+    <comment>Status of an app whose uninstaller took too long.</comment>
+  </data>
+  <data name="Batch_StatusFailed" xml:space="preserve">
+    <value>Kunne ikke afinstalleres.</value>
+    <comment>Status of an app that could not be uninstalled; a reason from Windows may follow.</comment>
+  </data>
+  <data name="Batch_StatusNoUninstaller" xml:space="preserve">
+    <value>Intet afinstallationsprogram fundet.</value>
+    <comment>Status of an app that has no uninstaller.</comment>
+  </data>
+  <data name="Batch_StatusDryRun" xml:space="preserve">
+    <value>Prøvekørsel: ikke fjernet.</value>
+    <comment>Status of an app in dry-run mode.</comment>
+  </data>
+  <data name="Batch_StatusProtected" xml:space="preserve">
+    <value>Beskyttet, så den blev ikke afinstalleret.</value>
+    <comment>Status of a protected app.</comment>
+  </data>
+  <data name="Batch_StatusSkipped" xml:space="preserve">
+    <value>Sprunget over.</value>
+    <comment>Status of an app that was not started: the batch was stopped or the app was not closed.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_One" xml:space="preserve">
+    <value>Rester af {0} app</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Leftovers_TitleMany_Other" xml:space="preserve">
+    <value>Rester af {0} apps</value>
+    <comment>Title of the combined leftovers review; {0} is the number of apps.</comment>
+  </data>
+  <data name="Settings_Quiet.Text" xml:space="preserve">
+    <value>Lydløs afinstallation</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_QuietHint.Text" xml:space="preserve">
+    <value>Afinstallér uden afinstallationsprogrammets egne vinduer, når Unclutter ved hvordan. Hvis en lydløs afinstallation ikke fjerner en app, kan du prøve igen med afinstallationsprogrammets vindue.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_QuietSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Lydløs afinstallation</value>
+    <comment>Accessible name of the quiet uninstall switch.</comment>
+  </data>
+  <data name="Uninstall_ConfirmQuietMessage" xml:space="preserve">
+    <value>Unclutter afinstallerer appen lydløst, uden afinstallationsprogrammets egne vinduer, og leder derefter efter det, der blev efterladt.</value>
+    <comment>Confirmation text when the uninstaller will run quietly.</comment>
+  </data>
+  <data name="Uninstall_RunningQuiet" xml:space="preserve">
+    <value>Afinstallerer {0} lydløst…</value>
+    <comment>Shown while an uninstaller runs quietly; {0} is the app.</comment>
+  </data>
+  <data name="Home_Orphans.Content" xml:space="preserve">
+    <value>Find rester</value>
+    <comment>Button that looks for what apps that are no longer installed left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansTitle" xml:space="preserve">
+    <value>Rester af fjernede apps</value>
+    <comment>Title of the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_OrphansHint" xml:space="preserve">
+    <value>Disse elementer hører ikke til nogen installeret app. Intet er valgt: markér kun det, du er sikker på, at du ikke har brug for længere.</value>
+    <comment>Hint above the review of what removed apps left behind.</comment>
+  </data>
+  <data name="Leftovers_ReasonMissingTarget" xml:space="preserve">
+    <value>Genvej, hvis mål ikke findes mere</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyFolder" xml:space="preserve">
+    <value>Tom mappe, som ingen installeret app bruger</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonEmptyKey" xml:space="preserve">
+    <value>Tom registreringsnøgle, som ingen installeret app bruger</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonNoOwner" xml:space="preserve">
+    <value>Ingen installeret app bruger denne mappe, og den indeholder ingen programmer</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonBrokenUninstallEntry" xml:space="preserve">
+    <value>Afinstallationspost, hvis afinstallationsprogram og mappe ikke findes mere</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Leftovers_ReasonOrphanedPackageData" xml:space="preserve">
+    <value>Data fra en apppakke, der ikke længere er installeret</value>
+    <comment>Why an item was found.</comment>
+  </data>
+  <data name="Uninstall_RetryTitle" xml:space="preserve">
+    <value>{0} er stadig installeret</value>
+    <comment>Title when a quiet uninstall did not remove the app. {0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryMessage" xml:space="preserve">
+    <value>Den lydløse afinstallation fjernede ikke {0}. Vil du køre afinstallationsprogrammet igen med dets vindue, så du kan se og besvare dets spørgsmål?</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Uninstall_RetryButton" xml:space="preserve">
+    <value>Prøv med afinstallationsprogrammets vindue</value>
+    <comment>Button that runs the uninstaller again with its window.</comment>
+  </data>
+  <data name="Uninstall_ElevationDeclined" xml:space="preserve">
+    <value>{0} blev ikke afinstalleret, fordi der ikke blev givet administratortilladelse.</value>
+    <comment>{0} is the app name.</comment>
+  </data>
+  <data name="Batch_StatusElevationDeclined" xml:space="preserve">
+    <value>Ikke fjernet: der blev ikke givet administratortilladelse.</value>
+    <comment>Status of an app in a batch uninstall.</comment>
+  </data>
+  <data name="Cleanup_FailureElevationDeclined" xml:space="preserve">
+    <value>der blev ikke givet administratortilladelse</value>
+    <comment>Why an item was not removed.</comment>
+  </data>
+  <data name="AppDetails_Panel.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Appoplysninger</value>
+    <comment>Accessible name of the side panel that shows an app's details.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Luk</value>
+    <comment>Accessible name of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Close.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Luk</value>
+    <comment>Tooltip of the button that closes the side panel.</comment>
+  </data>
+  <data name="AppDetails_Hint.Text" xml:space="preserve">
+    <value>Det er det, Unclutter har fundet for denne app på denne pc. Efter afinstallationen vælger du, hvad der skal fjernes.</value>
+    <comment>Explains the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Empty.Text" xml:space="preserve">
+    <value>Der blev ikke fundet noget for denne app.</value>
+    <comment>Shown when nothing was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Uninstall.Content" xml:space="preserve">
+    <value>Afinstallér</value>
+    <comment>Button in the side panel that uninstalls the app.</comment>
+  </data>
+  <data name="AppDetails_Cancel.Content" xml:space="preserve">
+    <value>Annullér</value>
+    <comment>Button in the side panel that closes it without uninstalling.</comment>
+  </data>
+  <data name="AppDetails_List.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Appens filer og poster</value>
+    <comment>Accessible name of the list of what was found for the selected app.</comment>
+  </data>
+  <data name="AppDetails_Total_One" xml:space="preserve">
+    <value>{0} element · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_Total_Other" xml:space="preserve">
+    <value>{0} elementer · {1}</value>
+    <comment>{0} items found, {1} total size.</comment>
+  </data>
+  <data name="AppDetails_GroupApp" xml:space="preserve">
+    <value>App</value>
+    <comment>Group header in the app details panel for the app itself.</comment>
+  </data>
+  <data name="AppDetails_AppSize" xml:space="preserve">
+    <value>Størrelse angivet af installationsprogrammet</value>
+    <comment>Explains that the size shown for the app comes from its installer.</comment>
+  </data>
+  <data name="Onboarding_Progress" xml:space="preserve">
+    <value>Trin {0} af {1}</value>
+    <comment>Step counter of the first-run tour; {0} is the current step, {1} the number of steps.</comment>
+  </data>
+  <data name="Onboarding_Skip.Content" xml:space="preserve">
+    <value>Spring over</value>
+    <comment>Button that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Next" xml:space="preserve">
+    <value>Næste</value>
+    <comment>Button that shows the next step of the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_Done" xml:space="preserve">
+    <value>Færdig</value>
+    <comment>Button on the last step that ends the first-run tour.</comment>
+  </data>
+  <data name="Onboarding_List_Title" xml:space="preserve">
+    <value>Dine installerede apps</value>
+    <comment>Text of the first-run tour: list title.</comment>
+  </data>
+  <data name="Onboarding_List_Body" xml:space="preserve">
+    <value>Alt, der er installeret på denne pc, vises her. Klik på en app for at se, hvad den har på din pc, og afinstaller den fra sidepanelet.</value>
+    <comment>Text of the first-run tour: list body.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Title" xml:space="preserve">
+    <value>Andre måder at finde en app på</value>
+    <comment>Text of the first-run tour: buttons title.</comment>
+  </data>
+  <data name="Onboarding_Buttons_Body" xml:space="preserve">
+    <value>Træk et program, en genvej eller en installationsmappe over på vinduet, eller find den. Du kan også søge efter det, apps du allerede har fjernet, har efterladt.</value>
+    <comment>Text of the first-run tour: buttons body.</comment>
+  </data>
+  <data name="Onboarding_Safety_Title" xml:space="preserve">
+    <value>Sikker som standard</value>
+    <comment>Text of the first-run tour: safety title.</comment>
+  </data>
+  <data name="Onboarding_Safety_Body" xml:space="preserve">
+    <value>Intet fjernes uden din bekræftelse, og fjernede filer havner i Papirkurven. Du kan ændre det og mere i Indstillinger.</value>
+    <comment>Text of the first-run tour: safety body.</comment>
+  </data>
+  <data name="Update_Bar.Title" xml:space="preserve">
+    <value>Opdatering tilgængelig</value>
+    <comment>Title of the bar shown when a newer version is available.</comment>
+  </data>
+  <data name="Update_Available" xml:space="preserve">
+    <value>Unclutter {0} er tilgængelig. Du har {1}.</value>
+    <comment>Update bar text and Settings status. {0} is the new version, {1} the running one.</comment>
+  </data>
+  <data name="Update_Install.Content" xml:space="preserve">
+    <value>Download og installer</value>
+    <comment>Button in the update bar; downloads and starts the installer.</comment>
+  </data>
+  <data name="Update_ReleasePage.Content" xml:space="preserve">
+    <value>Se nyheder</value>
+    <comment>Link in the update bar to the release page on GitHub.</comment>
+  </data>
+  <data name="Update_Progress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Downloader opdateringen</value>
+    <comment>Accessible name of the download progress bar.</comment>
+  </data>
+  <data name="Update_Downloading" xml:space="preserve">
+    <value>Downloader Unclutter {0}…</value>
+    <comment>Update bar text while downloading. {0} is the new version.</comment>
+  </data>
+  <data name="Update_InstallFailed" xml:space="preserve">
+    <value>Opdateringen kunne ikke downloades eller startes. Prøv igen senere, eller download den fra udgivelsessiden.</value>
+    <comment>Update bar text when the download or installer failed.</comment>
+  </data>
+  <data name="Update_Checking" xml:space="preserve">
+    <value>Søger efter opdateringer…</value>
+    <comment>Settings status while checking for updates.</comment>
+  </data>
+  <data name="Update_UpToDate" xml:space="preserve">
+    <value>Unclutter er opdateret.</value>
+    <comment>Settings status when no newer version exists.</comment>
+  </data>
+  <data name="Update_CheckFailed" xml:space="preserve">
+    <value>Der kunne ikke søges efter opdateringer. Tjek din internetforbindelse, og prøv igen.</value>
+    <comment>Settings status when the update check failed.</comment>
+  </data>
+  <data name="Settings_Updates.Text" xml:space="preserve">
+    <value>Søg efter opdateringer</value>
+    <comment>Setting title.</comment>
+  </data>
+  <data name="Settings_UpdatesHint.Text" xml:space="preserve">
+    <value>Når Unclutter starter, spørger det GitHub, om der findes en nyere version. Intet downloades eller installeres, før du vælger det.</value>
+    <comment>Setting description.</comment>
+  </data>
+  <data name="Settings_UpdatesSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Søg efter opdateringer</value>
+    <comment>Accessible name of the update check switch.</comment>
+  </data>
+  <data name="Settings_CheckNow.Content" xml:space="preserve">
+    <value>Søg nu</value>
+    <comment>Button.</comment>
+  </data>
+</root>

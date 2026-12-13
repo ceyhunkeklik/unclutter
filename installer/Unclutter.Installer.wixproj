@@ -1,0 +1,48 @@
+<Project Sdk="WixToolset.Sdk/5.0.2">
+
+  <!--
+    The Windows Installer package. WiX 5 is used on purpose: later WiX versions ask projects that earn money to
+    accept a maintenance fee agreement. Build it after publishing the app:
+      dotnet publish src/Unclutter.App -c Release -p:Platform=x64 -r win-x64 -o publish/win-x64
+      dotnet build installer/Unclutter.Installer.wixproj -c Release -p:Platform=x64 -p:PublishDir=<full path>\publish\win-x64\
+  -->
+  <PropertyGroup>
+    <OutputName Condition="'$(OutputName)' == ''">Unclutter-setup</OutputName>
+    <PublishDir Condition="'$(PublishDir)' == ''">$(MSBuildThisFileDirectory)..\publish\win-$(Platform.ToLowerInvariant())\</PublishDir>
+    <!--
+      Windows Installer compares only the first three numbers of ProductVersion and cannot store a pre-release label,
+      so the SemVer version is mapped to keep upgrades in order (see docs/versioning.md):
+        X.Y.Z-rc.N  becomes  X.Y.(Z*100 + N)    N from 1 to 98
+        X.Y.Z       becomes  X.Y.(Z*100 + 99)
+      For example 1.0.0-rc.1 is 1.0.1, 1.0.0-rc.2 is 1.0.2, 1.0.0 is 1.0.99 and 1.0.1 is 1.0.199.
+    -->
+    <SemVerPattern>^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(-rc\.([1-9]|[1-8]\d|9[0-8]))?$</SemVerPattern>
+    <VersionIsMappable>$([System.Text.RegularExpressions.Regex]::IsMatch($(Version), $(SemVerPattern)))</VersionIsMappable>
+    <VersionMajor Condition="'$(VersionIsMappable)' == 'True'">$([System.Text.RegularExpressions.Regex]::Replace($(Version), $(SemVerPattern), '$1'))</VersionMajor>
+    <VersionMinor Condition="'$(VersionIsMappable)' == 'True'">$([System.Text.RegularExpressions.Regex]::Replace($(Version), $(SemVerPattern), '$2'))</VersionMinor>
+    <VersionPatch Condition="'$(VersionIsMappable)' == 'True'">$([System.Text.RegularExpressions.Regex]::Replace($(Version), $(SemVerPattern), '$3'))</VersionPatch>
+    <VersionRc Condition="'$(VersionIsMappable)' == 'True'">$([System.Text.RegularExpressions.Regex]::Replace($(Version), $(SemVerPattern), '$5'))</VersionRc>
+    <VersionRc Condition="'$(VersionRc)' == ''">99</VersionRc>
+    <VersionMajor Condition="'$(VersionMajor)' == ''">0</VersionMajor>
+    <VersionMinor Condition="'$(VersionMinor)' == ''">0</VersionMinor>
+    <VersionPatch Condition="'$(VersionPatch)' == ''">0</VersionPatch>
+    <ProductVersion>$(VersionMajor).$(VersionMinor).$([MSBuild]::Add($([MSBuild]::Multiply($(VersionPatch), 100)), $(VersionRc)))</ProductVersion>
+    <!-- A pre-release shows its full version in its name, since Apps and Features shows the mapped number. -->
+    <ProductName>Unclutter</ProductName>
+    <ProductName Condition="$(Version.Contains('-'))">Unclutter $(Version)</ProductName>
+    <!-- Some runtime files carry a language list in their version information that Windows Installer cannot store. -->
+    <SuppressIces>ICE03</SuppressIces>
+    <DefineConstants>PublishDir=$(PublishDir);ProductVersion=$(ProductVersion);ProductName=$(ProductName)</DefineConstants>
+  </PropertyGroup>
+
+  <Target Name="CheckVersion" BeforeTargets="BeforeBuild">
+    <Error Condition="'$(VersionIsMappable)' != 'True'" Text="The installer needs a version like 1.2.3 or 1.2.3-rc.4 (rc.1 to rc.98, patch up to 654), not '$(Version)'." />
+    <Error Condition="$(VersionMajor) &gt; 255 Or $(VersionMinor) &gt; 255 Or $(VersionPatch) &gt; 654" Text="Version '$(Version)' is too large for Windows Installer." />
+    <Message Importance="high" Text="Installer version: $(Version) is ProductVersion $(ProductVersion)" />
+  </Target>
+
+  <ItemGroup>
+    <PackageReference Include="WixToolset.UI.wixext" />
+  </ItemGroup>
+
+</Project>

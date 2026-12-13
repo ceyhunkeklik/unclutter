@@ -1,0 +1,84 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    env:
+      DOTNET_NOLOGO: true
+      DOTNET_CLI_TELEMETRY_OPTOUT: true
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - name: Version from tag
+        shell: pwsh
+        run: |
+          # Tags are v plus a Semantic Versioning 2.0.0 version (the regular expression from semver.org).
+          $tag = '${{ github.ref_name }}'
+          $semver = '^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+([0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*))?$'
+          if (-not $tag.StartsWith('v') -or $tag.Substring(1) -cnotmatch $semver) { throw "Tag '$tag' is not v plus a SemVer 2.0.0 version, such as v1.0.0 or v1.0.0-rc.1" }
+          $version = $tag.Substring(1)
+          # Directory.Build.props is the one place the version is set; the tag must match it.
+          $props = ([xml](Get-Content Directory.Build.props)).Project.PropertyGroup.Version | Where-Object { $_ } | Select-Object -First 1
+          if ($props -ne $version) { throw "Tag '$tag' does not match the version in Directory.Build.props ('$props')" }
+          "VERSION=$version" >> $env:GITHUB_ENV
+          # A version with a pre-release label, such as 1.0.0-rc.1, is published as a pre-release.
+          "PRERELEASE=$($version.Contains('-'))" >> $env:GITHUB_ENV
+
+      - name: Test
+        run: dotnet test -c Release -p:Platform=x64
+
+      - name: Publish and zip
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          foreach ($pair in @(@{ Rid = 'win-x64'; Platform = 'x64' }, @{ Rid = 'win-arm64'; Platform = 'ARM64' })) {
+            # Portable: extract the zip anywhere and run Unclutter.exe.
+            $name = "Unclutter-$env:VERSION-$($pair.Rid)-portable"
+            $out = "publish/$name"
+            # Self-contained .NET and Windows App SDK: nothing needs to be installed to run it.
+            dotnet publish src/Unclutter.App/Unclutter.App.csproj -c Release `
+              -p:Platform=$($pair.Platform) -r $($pair.Rid) --self-contained true `
+              -p:Version=$env:VERSION -o $out
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            Copy-Item LICENSE, THIRD-PARTY-NOTICES.md $out
+            Compress-Archive -Path $out -DestinationPath "dist/$name.zip"
+
+            # Setup: installs the same files in Program Files\Unclutter, with a Start menu shortcut.
+            $setup = "Unclutter-$env:VERSION-$($pair.Rid)-setup"
+            dotnet build installer/Unclutter.Installer.wixproj -c Release `
+              -p:Platform=$($pair.Platform) -p:Version=$env:VERSION `
+              -p:PublishDir="$((Resolve-Path $out).Path)\" -p:OutputName=$setup
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            Copy-Item "installer/bin/$($pair.Platform)/Release/$setup.msi" dist/
+          }
+
+      - name: Release notes from the changelog
+        shell: pwsh
+        run: |
+          $lines = Get-Content CHANGELOG.md
+          $start = [Array]::FindIndex($lines, [Predicate[string]] { param($l) $l -like "## ``[$env:VERSION``]*" })
+          if ($start -lt 0) { throw "CHANGELOG.md has no section for $env:VERSION" }
+          $end = [Array]::FindIndex($lines, $start + 1, [Predicate[string]] { param($l) $l -like '## *' -or $l -like '`[*`]: *' })
+          if ($end -lt 0) { $end = $lines.Length }
+          $notes = $lines[($start + 1)..($end - 1)] -join "`n"
+          $notes += "`n`nThe app is not code-signed yet, so Windows SmartScreen may warn before the first start: choose **More info**, then **Run anyway**."
+          Set-Content -Path notes.md -Value $notes.Trim()
+
+      - name: Create the GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $flags = if ($env:PRERELEASE -eq 'True') { @('--prerelease', '--latest=false') } else { @('--latest') }
+          gh release create '${{ github.ref_name }}' (Get-ChildItem dist/*.zip, dist/*.msi).FullName --title "Unclutter $env:VERSION" --notes-file notes.md --verify-tag @flags
