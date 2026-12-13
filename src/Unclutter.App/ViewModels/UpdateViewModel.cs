@@ -34,7 +34,15 @@ public partial class UpdateViewModel : ObservableObject
         Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "Unclutter"),
         StringComparison.OrdinalIgnoreCase);
 
-    public bool IsPortable => !IsInstalled;
+    public bool IsPortable => !IsInstalled && !IsStoreManaged;
+
+    /// <summary>
+    /// Whether the Microsoft Store installed this copy. The Store updates it, so the app does not check GitHub and
+    /// Settings hides the update options.
+    /// </summary>
+    public bool IsStoreManaged { get; } = PackageIdentity.IsPackaged;
+
+    public bool CanCheckForUpdates => !IsStoreManaged;
 
     public bool CheckForUpdates
     {
@@ -74,7 +82,7 @@ public partial class UpdateViewModel : ObservableObject
     /// <summary>Checks once at start when the user has not turned update checks off. Errors are only logged.</summary>
     public async Task CheckAtStartAsync()
     {
-        if (_settings.CheckForUpdates)
+        if (_settings.CheckForUpdates && !IsStoreManaged)
         {
             await CheckAsync();
         }

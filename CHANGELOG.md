@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- A Microsoft Store package (MSIX) can be built for final releases. A Store copy is updated by the Store, so it
+  does not check GitHub for updates and Settings hides the update options.
+
 ### Fixed
 
 - Cleanup no longer reports a failure for a registry key that was already removed together with its parent key,
