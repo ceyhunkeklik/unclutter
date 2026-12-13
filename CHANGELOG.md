@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Releases include `SHA256SUMS.txt` and a build provenance attestation for every download, so you can check that
+  a file was built from this repository by GitHub Actions.
+
 ## [1.0.0-rc.1] - 2026-12-13
 
 The first release candidate.
