@@ -62,6 +62,13 @@ public sealed class CleanupService(
             {
                 if (item.RegistryKey is { } key)
                 {
+                    // Removing a parent key also removes its subkeys, so a key can already be gone when its turn comes.
+                    if (!registry.KeyExists(key))
+                    {
+                        removed.Add(item);
+                        continue;
+                    }
+
                     if (backUpRegistry)
                     {
                         backupFolder ??= CreateBackupFolder();

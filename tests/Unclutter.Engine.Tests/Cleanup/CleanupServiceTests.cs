@@ -61,6 +61,18 @@ public class CleanupServiceTests
     }
 
     [Fact]
+    public void Counts_a_key_as_removed_when_removing_its_parent_already_removed_it()
+    {
+        var result = Clean(false, Key(@"Software\Contoso"), Key(@"Software\Contoso\Paint"));
+
+        _targets.Log.Should().HaveCount(2)
+            .And.Contain(entry => entry.StartsWith(@"export HKEY_CURRENT_USER\Software\Contoso >"))
+            .And.Contain(@"delete HKEY_CURRENT_USER\Software\Contoso");
+        result.Removed.Should().HaveCount(2);
+        result.Failed.Should().BeEmpty();
+    }
+
+    [Fact]
     public void Keeps_refusing_protected_items_with_both_safety_settings_off()
     {
         var options = new UnclutterOptions { BackupFolder = Backups, UseRecycleBin = false, BackUpRegistry = false };
