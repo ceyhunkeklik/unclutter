@@ -7,18 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.0.0-rc.2] - 2026-12-13
-
-The second release candidate. It adds an update check, so later releases can be installed from inside the app.
-
-### Added
-
-- **Update check** (Settings, on by default): when Unclutter starts, it asks GitHub whether a newer version exists and,
-  if so, shows a bar at the top of the window. An installed copy downloads the new installer, checks it against the
-  SHA-256 hash GitHub lists, and starts it; Windows asks for approval and Unclutter closes so the installer can replace
-  its files. A portable copy links to the release page. Nothing is downloaded until you choose to. **Check now** in
-  Settings checks on demand. Pre-releases are not offered.
-
 ## [1.0.0-rc.1] - 2026-12-13
 
 The first release candidate.
@@ -73,8 +61,12 @@ The first release candidate.
   install.
 - **Logging:** every operation is logged to `%LocalAppData%\Unclutter\Logs`. Unexpected errors are logged and
   shown, not hidden.
-- **Privacy:** no telemetry and no network connections.
+- **Update check** (Settings, on by default): when Unclutter starts, it asks GitHub whether a newer version exists and,
+  if so, shows a bar at the top of the window. An installed copy downloads the new installer, checks it against the
+  SHA-256 hash GitHub lists, and starts it; Windows asks for approval and Unclutter closes so the installer can replace
+  its files. A portable copy links to the release page. Nothing is downloaded until you choose to. **Check now** in
+  Settings checks on demand. Pre-releases are not offered.
+- **Privacy:** no telemetry. The only network connection is the optional update check, which you can turn off in Settings.
 
-[Unreleased]: https://github.com/ceyhunkeklik/unclutter/compare/v1.0.0-rc.2...HEAD
-[1.0.0-rc.2]: https://github.com/ceyhunkeklik/unclutter/compare/v1.0.0-rc.1...v1.0.0-rc.2
+[Unreleased]: https://github.com/ceyhunkeklik/unclutter/compare/v1.0.0-rc.1...HEAD
 [1.0.0-rc.1]: https://github.com/ceyhunkeklik/unclutter/releases/tag/v1.0.0-rc.1
