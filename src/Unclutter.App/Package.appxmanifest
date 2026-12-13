@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  The package manifest for the Microsoft Store build. The Identity and PublisherDisplayName values are the ones Partner
-  Center shows under Product identity for the reserved name; the Store rejects a package whose identity differs.
+  The package manifest for the Microsoft Store build. The Identity values are the ones Partner Center shows under
+  Product identity for the reserved name. PublisherDisplayName is the publisher display name of the Partner Center
+  account (its spelling differs from the Product identity page); the Store rejects a package where either differs.
   They are public: they are in every package. See docs/msix.md.
 -->
 <Package
@@ -16,7 +17,7 @@
 
   <Properties>
     <DisplayName>Unclutter</DisplayName>
-    <PublisherDisplayName>Ceyhun KEKLİK</PublisherDisplayName>
+    <PublisherDisplayName>Ceyhun Keklik</PublisherDisplayName>
     <Logo>Assets\Package\StoreLogo.png</Logo>
     <!-- Unclutter removes other apps' registry keys and files, so its writes must reach the real registry and disk. -->
     <desktop6:RegistryWriteVirtualization>disabled</desktop6:RegistryWriteVirtualization>

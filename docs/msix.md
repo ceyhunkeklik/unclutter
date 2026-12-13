@@ -31,8 +31,9 @@ number to be zero and no pre-release label, so only final releases can be submit
 ## Before the first submission
 
 The name **Unclutter** is reserved in Partner Center, and `src/Unclutter.App/Package.appxmanifest` carries its
-**Product identity** values: `Identity` `Name` and `Publisher`, and `PublisherDisplayName`. The Store rejects a
-package whose identity differs, so change them only if the reserved name changes. They are not secrets: every package
+**Product identity** values: `Identity` `Name` and `Publisher`. `PublisherDisplayName` is the publisher display name
+of the Partner Center account, whose spelling can differ from the Product identity page. The Store rejects a
+package whose identity or publisher name differs, so change them only if the reserved name or the account changes. They are not secrets: every package
 contains them. Keep secrets such as submission API client secrets out of the repository.
 
 1. Build the packages for the final release and upload the `.msixbundle`.
