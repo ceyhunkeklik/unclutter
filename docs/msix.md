@@ -13,6 +13,9 @@ zip and the installer, with these differences:
 - The elevated helper starts through the execution alias `Unclutter.exe` (see `PackageIdentity.ExecutionAlias`),
   because Windows does not start a program inside a package by its path.
 
+The package is self-contained: it carries the .NET runtime and the Windows App SDK, so it needs nothing installed
+and the listing does not have to disclose a dependency (Store policy 10.2.4.1).
+
 ## Build the packages
 
 ```powershell
