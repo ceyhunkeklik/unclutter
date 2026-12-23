@@ -8,6 +8,7 @@ on:
     paths:
       - installer/msix/**
       - src/Unclutter.App/Package.appxmanifest
+      - src/Unclutter.App/Unclutter.App.csproj
       - src/Unclutter.App/Assets/Package/**
       - .github/workflows/msix.yml
 
@@ -34,6 +35,22 @@ jobs:
       - name: Build the packages
         shell: pwsh
         run: ./installer/msix/New-Msix.ps1 -OutputDirectory dist
+
+      - name: Check the package carries the .NET runtime
+        shell: pwsh
+        run: |
+          # The Store refuses a package that depends on a separately installed runtime (policy 10.2.4.1).
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          foreach ($msix in Get-ChildItem dist -Filter *.msix) {
+            $zip = [IO.Compression.ZipFile]::OpenRead($msix.FullName)
+            try {
+              $names = $zip.Entries.FullName
+              foreach ($required in 'System.Private.CoreLib.dll', 'hostfxr.dll') {
+                if (-not ($names | Where-Object { $_ -like "*$required" })) { throw "$($msix.Name) has no $required." }
+              }
+            }
+            finally { $zip.Dispose() }
+          }
 
       - uses: actions/upload-artifact@v7
         with:
