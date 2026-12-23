@@ -16,6 +16,8 @@
     <WindowsPackageType>None</WindowsPackageType>
     <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
     <EnableMsixTooling>true</EnableMsixTooling>
+    <!-- The Store package carries the .NET runtime too: the Store does not install it, and a package that needs it must say so. -->
+    <SelfContained Condition="'$(WindowsPackageType)' == 'MSIX'">true</SelfContained>
     <!-- Program.Main starts either the window or the elevated helper. -->
     <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
   </PropertyGroup>
