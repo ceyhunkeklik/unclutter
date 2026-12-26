@@ -17,7 +17,7 @@ entries. You decide what goes, and everything it removes can be restored.
   <img src="docs/images/settings.png" width="32%" alt="Settings with theme, language, dry run, quiet uninstall, Recycle Bin and registry backup options" />
 </p>
 
-https://github.com/user-attachments/assets/566f7885-554b-42fe-a882-46eab1f2258b
+https://github.com/user-attachments/assets/66750efe-0729-48d6-b56f-61cba0475f4f
 
 ## A native Windows app
 
