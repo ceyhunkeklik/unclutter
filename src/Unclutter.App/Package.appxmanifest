@@ -19,9 +19,6 @@
     <DisplayName>Unclutter</DisplayName>
     <PublisherDisplayName>Ceyhun Keklik</PublisherDisplayName>
     <Logo>Assets\Package\StoreLogo.png</Logo>
-    <!-- Unclutter removes other apps' registry keys and files, so its writes must reach the real registry and disk. -->
-    <desktop6:RegistryWriteVirtualization>disabled</desktop6:RegistryWriteVirtualization>
-    <desktop6:FileSystemWriteVirtualization>disabled</desktop6:FileSystemWriteVirtualization>
   </Properties>
 
   <Dependencies>
@@ -81,6 +78,5 @@
 
   <Capabilities>
     <rescap:Capability Name="runFullTrust" />
-    <rescap:Capability Name="unvirtualizedResources" />
   </Capabilities>
 </Package>
