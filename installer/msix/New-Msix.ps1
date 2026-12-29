@@ -5,7 +5,7 @@
 .DESCRIPTION
     Builds src/Unclutter.App as an MSIX package (see src/Unclutter.App/Package.appxmanifest) for x64 and ARM64,
     then bundles them. The Store signs the package after certification, so nothing is signed here. An unsigned package
-    cannot be installed by double-clicking it; see docs/msix.md for how to try it on a PC.
+    cannot be installed by double-clicking it.
 
     The package version is four numbers with a zero last number for a final release (1.0.0 is 1.0.0.0), as the Store
     requires. A release candidate (1.0.0-rc.2) becomes 1.0.0.2: that is only for testing and the Store refuses it.

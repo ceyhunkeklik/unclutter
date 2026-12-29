@@ -37,8 +37,7 @@ helper and shows a UAC prompt; see docs/privilege-separation.md.
 The version follows SemVer 2.0.0 and is set only in `Directory.Build.props`. Release candidates are `X.Y.Z-rc.N`.
 A release is made by pushing a matching tag, such as `v1.0.0-rc.1`. Only a maintainer pushes tags.
 
-The installer maps the version to a numeric Windows Installer version that keeps upgrades in order. MSIX (the
-Microsoft Store, for final 1.x releases only) needs a four-number version with no pre-release label. See
+The installer maps the version to a numeric Windows Installer version that keeps upgrades in order. See
 docs/versioning.md.
 
 After a final release, `installer/winget/New-WingetManifest.ps1` writes its winget manifest (see docs/winget.md).
