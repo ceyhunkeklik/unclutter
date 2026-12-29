@@ -122,7 +122,6 @@ dotnet test -c Release -p:Platform=x64
 ## Roadmap
 
 - Code-signed builds
-- Microsoft Store release with the final 1.x version
 - More languages and leftover rules, driven by feedback
 
 ## Contributing
