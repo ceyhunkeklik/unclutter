@@ -7,12 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Fixed
-
-- The Microsoft Store package uses the publisher display name of the Partner Center account, which the Store
-  checks when a package is uploaded.
-- The Microsoft Store package includes the .NET runtime, so it runs on a PC that has no .NET installed.
-
 ## [1.0.0] - 2026-12-13
 
 The first stable release, with the same code as the third release candidate (`1.0.0-rc.3`).

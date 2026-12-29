@@ -17,7 +17,7 @@ entries. You decide what goes, and everything it removes can be restored.
   <img src="docs/images/settings.png" width="32%" alt="Settings with theme, language, dry run, quiet uninstall, Recycle Bin and registry backup options" />
 </p>
 
-https://github.com/user-attachments/assets/66750efe-0729-48d6-b56f-61cba0475f4f
+https://github.com/user-attachments/assets/dbbd5b96-c42a-46a7-85bf-61213f506973
 
 ## A native Windows app
 
@@ -122,7 +122,6 @@ dotnet test -c Release -p:Platform=x64
 ## Roadmap
 
 - Code-signed builds
-- Microsoft Store release with the final 1.x version
 - More languages and leftover rules, driven by feedback
 
 ## Contributing
